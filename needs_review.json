@@ -1,3 +1,20 @@
 {
-  "review": []
+  "review": [
+    {
+      "id": "34fd57390cd1",
+      "status": "published",
+      "title": "CentreStage Weekend",
+      "date": "2026-11-28",
+      "confidence": "high",
+      "reasons": [
+        "possible duplicate of 'Umang Utsav 2026' (387b76cd4cf2): same date and venue but different start time (18:00 and 18:30)"
+      ],
+      "poster": "posters/a8669c518028.jpg",
+      "thumb": "thumbs/a8669c518028.jpg",
+      "source_files": [
+        "done/IMG-20261128-WA0028.jpg",
+        "done/IMG_20261128_203844.jpg"
+      ]
+    }
+  ]
 }

@@ -7474,6 +7474,77 @@
       ],
       "rung": "haiku-low",
       "added": "2026-11-28"
+    },
+    {
+      "id": "b66b805cac09",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bharathanatyam Recital by Akmaral Kainazarova",
+      "category": "Dance",
+      "organiser": "Delhi Tamil Sangam",
+      "description": "A Bharathanatyam recital by Akmaral Kainazarova, the first alumna of both ICCR and Kalakshetra Foundation (Chennai) from Kazakhstan and an Honoured Artist of the Republic of Kazakhstan. The performance celebrates Indian Classical Dance and the friendship between Kazakhstan and India.",
+      "details": null,
+      "date": "2026-11-28",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Thiruvalluvar Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c641c8e6a8b2.jpg",
+      "thumb": "thumbs/c641c8e6a8b2.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAfABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIBAwQF/8QAKhAAAgIBAQYEBwAAAAAAAAAAAQIDEQBBBBIhIjGxBRMjgTJCUVJhcdH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgMA/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDt+YiCieb60T2yRtCfMTV/a2JtG0HZzAWS43bdLVdG9fbL5OWU9ABoEGTilJykkoTu6Xhjv8ZoV+PbDEFi8XjeXwtFhV3YyUAuvXNSmQRx+anqKi72vGuOTHPuxhKthffHMqr0F/vGljXcwkhBkYnrw7YYjuXcsOAP8wxBf//Z",
+      "source_files": [
+        "done/IMG-20261128-WA0027.jpg"
+      ],
+      "image_hashes": [
+        "c641c8e6a8b2a5b5b4593059aaa446d5f7347a882cd1d361d83d3140dc0b13f2"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "34fd57390cd1",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "CentreStage Weekend",
+      "category": "Festivals",
+      "organiser": "Kiran Nadar Museum of Art (KNMA)",
+      "description": "The fourth edition of CentreStage Weekend, showcasing young Indian artists and collectives and their fresh perspectives on performance. The lineup includes puppetry and physical theatre, contemporary dance, Kathak, and young ghazal vocalists.",
+      "details": "Returning for its fourth edition, KNMA's CentreStage Weekend celebrates young Indian artists and collectives and their fresh perspectives on performance.\n\nCentreStage Weekend\n\n28 Nov - 29 Nov 2026\n06:30 PM Onwards\nTriveni Kala Sangam, Delhi\n\nRegister Now:\n\nDay 1 presents Dnyanraj Hole's 'What Did I Do Wrong?', a blend of puppetry and physical theatre, Sumeet Sagolsem's experimental contemporary dance work 'Fractured Freedom', and 'बूंद बूंद से घट भरे' by the Sanskriti Foundation Kathak Ensemble, trained by Gauri Diwakar.\n\nOn Day 2, the spotlight shifts to 'Musicking into the Future', curated by Vidushi Shubha Mudgal as part of Bhoomija Trust's Jackfruit Festival, featuring young ghazal vocalists Nishant Gupta, Devika Sharma, and Yashraj Ehsaas.\n\nFree registration. Limited seats available.",
+      "date": "2026-11-28",
+      "end_date": "2026-11-29",
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam",
+      "registration_link": "https://www.knma.org/whats-on/performing-arts/centrestage-weekend-2026/",
+      "confidence": "high",
+      "notes": "Free registration with limited seats available.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a8669c518028.jpg",
+      "thumb": "thumbs/a8669c518028.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECBAP/xAAgEAEAAgICAQUAAAAAAAAAAAABAAIDESExURIyQZHR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECBf/EABgRAQEAAwAAAAAAAAAAAAAAAAABESFC/9oADAMBAAIRAxEAPwDDdx2pUpht6g1ZPlnIrYyc47PHhklmlhPpZe13brRxrYv7HWtdXDNdG7o1EqqvMSAtmN6HySD3J3qIlUuh7iIkm//Z",
+      "source_files": [
+        "done/IMG-20261128-WA0028.jpg",
+        "done/IMG_20261128_203844.jpg"
+      ],
+      "image_hashes": [
+        "a8669c518028a4946bbab509a9bd4f8fb09f2030adbadb704cf20d9513d00c87",
+        "a655462f97a33674eec1b044de05c89896e56f549bf4e69e2eefd1caf7d7366b"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-28"
     }
   ]
 }
