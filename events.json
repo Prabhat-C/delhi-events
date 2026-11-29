@@ -5370,7 +5370,7 @@
       "title": "Katha: Silent Echoes of Kuru Queens (अनुगूंज)",
       "category": "Dance",
       "organiser": "Kathik Cultural Society",
-      "description": "A Kathak dance production, Silent Echoes of Kuru Queens, with choreography by Leena Malakar Vij and vocals and music composed by Shuheb Hasan. Dancers Sharvi Sharma and Leena Malakar Vij perform.",
+      "description": "A Kathak dance production on the Kuru queens, with concept, script and choreography by Leena Malakar Vij and vocals and music composed by Shuheb Hasan. Performed by Sharvi Sharma and Leena Malakar Vij.",
       "details": null,
       "date": "2026-11-30",
       "end_date": null,
@@ -5386,12 +5386,15 @@
       "thumb": "thumbs/ec13a6b3874d.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAQb/xAAlEAACAgEEAQMFAAAAAAAAAAABAgARAwQSITFBBRRRImFxgtH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8A6fEpGR2N01eeqk/p+pOo9yrn68WZlPxXio8talSj/HA7iMGHHiZjixMvPO0dwah7dwmE2boj8wgky4zp8TDCpZwDW9zVyb0ttcEcawh+BtNkH7y9jZqphvx/ZEt8W9tx3j9yIR13CAf/2Q==",
       "source_files": [
-        "done/IMG-20261121-WA0032.jpg"
+        "done/IMG-20261121-WA0032.jpg",
+        "done/Screenshot 2026-11-29 at 11.34.11 PM.png"
       ],
       "image_hashes": [
-        "ec13a6b3874d9d46d6739622699ad79e1a56a0a13315d42a6226fce45cac82c1"
+        "ec13a6b3874d9d46d6739622699ad79e1a56a0a13315d42a6226fce45cac82c1",
+        "bcd8db5d1d708638cb9bd4d1fd361b48ab9a8fac0086542bac5a58be1ddbeeea"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -7882,6 +7885,108 @@
       ],
       "image_hashes": [
         "32fd86f9d7971a34c7050d096cb912413697e9414efb9ea7dd76a3718ed69850"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "f6cd00a7a816",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Between Himalayas and Ocean: Ancient Connections, Modern Relations between India, Nepal and Sri Lanka",
+      "category": "Talks",
+      "organiser": null,
+      "description": "A Himalayan Dialogues discussion on the ancient connections and modern relations between India, Nepal and Sri Lanka, with discussants Gaurav Bhattarai, Medha Bisht and S Sathees Mohan, chaired by Uttam Kumar Sinha and moderated by Rajiv Ranjan.",
+      "details": null,
+      "date": "2026-11-30",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Lecture Room II, Annexe, India International Centre, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c64d337d465e.jpg",
+      "thumb": "thumbs/c64d337d465e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQACA//EACAQAAICAAYDAAAAAAAAAAAAAAECABEEBRMhMXEDFVH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQME/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/ADNNAoLE7/KmmPhcgKpWMtl2HNCmocC9pz9VhzwXXoyjPRDoFNXe0oycrwx51D28ow//2Q==",
+      "source_files": [
+        "done/Screenshot 2026-11-29 at 11.34.26 PM.png"
+      ],
+      "image_hashes": [
+        "c64d337d465ea5ab094ee70614d4830ae9d0b29070fbd222a63ecd1d2e914a45"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "3a3e138eef51",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "A Year of School (Un anno di scuola) (Italy)",
+      "category": "Film",
+      "organiser": null,
+      "description": "A 2025 Italian film directed by Laura Samani, set in Trieste in 2007, following a spirited Swedish teenager who joins an all-male technical school and forms a bond with three classmates. Screened as part of the European Union Film Festival-India.",
+      "details": null,
+      "date": "2026-11-30",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "C.D. Deshmukh Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Part of the European Union Film Festival-India, running 30 November to 02 December 2026.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/55acbef8de74.jpg",
+      "thumb": "thumbs/55acbef8de74.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYBAwQF/8QAKhAAAQMDAgILAQAAAAAAAAAAAQACEQMEEgUhIjETFBVBUWFicZGSwdH/xAAXAQADAQAAAAAAAAAAAAAAAAACAwQB/8QAHREBAAIBBQEAAAAAAAAAAAAAAQACEQMEEiFBMf/aAAwDAQACEQMRAD8AYTXaHmHAnwz/ABT1gej7BLeommLy6JaH1MzAlVNaCwcI5DuSabatz7Nbp5GyiMWGHl8kmS7L48kLHoe1iREcZ2CFJqHG6Q69mZxr7S7mtf3VR1IljnTTLSOL3kiFX2dfcujfEbbt/qaChUV3VwwBBdMZj0OlWt7DG6bjULyYBnZC2IU17c7Nn2MDBif/2Q==",
+      "source_files": [
+        "done/Screenshot 2026-11-29 at 11.35.26 PM.png"
+      ],
+      "image_hashes": [
+        "55acbef8de74a528d364f50481ec8d0962a3482ff143c321f399fd4243664ccb"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "057c542c9ba4",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Rose (Austria)",
+      "category": "Film",
+      "organiser": null,
+      "description": "A 2026 Austrian film directed by Markus Schleinzer about a mysterious soldier in 17th-century Germany during the Thirty Years' War, who is secretly a woman living under a male identity. Screened as part of the European Union Film Festival-India.",
+      "details": null,
+      "date": "2026-11-30",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "C.D. Deshmukh Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Part of the European Union Film Festival-India, running 30 November to 02 December 2026.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/601a70c06689.jpg",
+      "thumb": "thumbs/601a70c06689.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYBAwQF/8QAKhAAAQMDAgQFBQAAAAAAAAAAAQACEQMEEgUhExQxURUyQWFxcpGSwdH/xAAXAQADAQAAAAAAAAAAAAAAAAACAwQB/8QAHREBAAICAgMAAAAAAAAAAAAAAQACAxEEEiExQf/aAAwDAQACEQMRAD8AYTXaHmHAntn+lPMfR+QSdrDXc9qFXiVG41AGNHQ7bq4Ma5jTAmB6JNOMWPc1vqN1EYsMPL5JMl2X29kLFoQxsCOzyhSZDrdIdfJuci9026q31091JxY52VMtg5fMnZVeH33ThviNvL/U0FQqK8q4aAguMZk0SnXoWGN03GoXkwDOyFsCFNd72bP2MDRqf//Z",
+      "source_files": [
+        "done/Screenshot 2026-11-29 at 11.35.39 PM.png"
+      ],
+      "image_hashes": [
+        "601a70c0668938748116b759d1415b046e93b2cbd50f3d1d6b7ead5a8bdf092b"
       ],
       "source_labels": [
         "poster"
