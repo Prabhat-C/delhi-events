@@ -7545,6 +7545,349 @@
       ],
       "rung": "haiku-low",
       "added": "2026-11-28"
+    },
+    {
+      "id": "cc34e3b3ebf3",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Rahi Masoom Reza Centenary Celebrations: 5th Lecture of the Series",
+      "category": "Talks",
+      "organiser": "Anjuman Taraqqi Urdu (Hind)",
+      "description": "A lecture on Rahi Masoom Reza's Scene 75 by Ms Poonam Saxena Sahiba, chaired by Professor Harish Narang, with Janab Malike Ashtar Saheb as nizamat.",
+      "details": null,
+      "date": "2026-11-29",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Syedna Saifuddin Auditorium, Urdu Ghar, 212 Rouse Avenue, New Delhi-110002",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "RSVP to Ather Farouqui on 8178972480 or contact@atuh.org.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d1068dd5c827.jpg",
+      "thumb": "thumbs/d1068dd5c827.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAEDAgb/xAAgEAACAgEEAwEAAAAAAAAAAAABAgAREgMhIjETQXFR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQIA/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAEx/9oADAMBAAIRAxEAPwD0qhV8WjzGYLWBsKlRbs5MCvr9mmORuvQ2oGV0UBeK2fguYRjqOcrHRF9RN2BGwSvhiKbHGlz0wzd13KoyO5JrreIgqYmoxyiIil//2Q==",
+      "source_files": [
+        "done/IMG-20261129-WA0000.jpg"
+      ],
+      "image_hashes": [
+        "d1068dd5c82722702008e5888e679b399221511330ff287140c8443deb01d806"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "7d6e4f45da3e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Symposium on Life and Works of Nityananda Hembram",
+      "category": "Talks",
+      "organiser": "Sahitya Akademi in collaboration with Santhali Writers' Association",
+      "description": "A symposium on the life and works of Nityananda Hembram, with welcome and introductory addresses, papers by Kashu Nath Soren, Bijay Majhi, Jitendra Nath Murmu and Birsing Majhi, and a chair by Yashoda Murmu.",
+      "details": null,
+      "date": "2026-11-29",
+      "end_date": null,
+      "start_time": "13:00",
+      "end_time": null,
+      "venue": "ISI Conference Hall, Institutional Area, Lodhi Road, New Delhi - 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e05cea434ce5.jpg",
+      "thumb": "thumbs/e05cea434ce5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAgADAQb/xAAgEAACAgICAgMAAAAAAAAAAAABAgAREiEDMRNSYZHh/8QAGAEBAAMBAAAAAAAAAAAAAAAAAAECAwX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwD1BpLbJjZurg4npjeWzYs9RvROJW5kgGZGNzltm3CniTHJn32xsyiEoVGwD+wIKdia38xkAnYlivqPqEkCJTi6EoH/2Q==",
+      "source_files": [
+        "done/IMG-20261129-WA0001~2.jpg"
+      ],
+      "image_hashes": [
+        "e05cea434ce57e9d13df10eb39cfdf83c767dd491f077688538205026c21a07d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "336e1354958f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Book launch: A Nobel and a Suicide",
+      "category": "Literature",
+      "organiser": null,
+      "description": "Launch of Subhra Priyadarshini's book A Nobel and a Suicide, which covers the different fates of two test-tube baby pioneers, with a discussion by Subhra Priyadarshini, Kanupriya Agarwal and Dr Abha Majumdar.",
+      "details": null,
+      "date": "2026-11-29",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Seminar Hall II and III, India International Centre (IIC), Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "High tea at 6:00 p.m.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2919b2ec9d6d.jpg",
+      "thumb": "thumbs/2919b2ec9d6d.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMBAgb/xAAgEAABBAEEAwAAAAAAAAAAAAABAAIRIRIDEzFBMlFx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQME/8QAGBEBAAMBAAAAAAAAAAAAAAAAAAECERL/2gAMAwEAAhEDEQA/ANBvvOvttYcGvx6oe/igagdJnUpxFtjhWeDmXANF9cpWBs5zJJ8QmlTM4cHCKQkZRSFo5S1//9k=",
+      "source_files": [
+        "done/IMG-20261129-WA0002.jpg",
+        "done/IMG-20261129-WA0002~2.jpg"
+      ],
+      "image_hashes": [
+        "2919b2ec9d6d0c88476566bad438cb5cbe076440e5e2d69f1b4b5e1e441a1793",
+        "cff00aaae14f6d308209bcdd189bdbed98ade896570cc4ab816854c7231f93bd"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "be422f8574d5",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Masik Sangeet Samaroh",
+      "category": "Music",
+      "organiser": "Pracheen Kala Kendra",
+      "description": "A monthly music gathering organised under Navodit Kalakar Samiti, featuring solo tabla, classical vocal and sitar performances, with Vidushi Dr Sumita Chakravarty as chief guest.",
+      "details": null,
+      "date": "2026-11-29",
+      "end_date": null,
+      "start_time": "11:00",
+      "end_time": null,
+      "venue": "Sabhagar, Gandhi Hindustani Sahitya Sabha, Rajghat, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Rasikjans are requested to partake of the meal prasad.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/65f407a347b1.jpg",
+      "thumb": "thumbs/65f407a347b1.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAgABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAIDAQQG/8QAJxAAAgIBAwMCBwAAAAAAAAAAAQIDEQAEEyESIjEUgTJBYXGh4fD/xAAXAQADAQAAAAAAAAAAAAAAAAABAgMA/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEh/9oADAMBAAIRAxEAPwDpzuKGLNx9/H4xY3LNRJP0J/WEhjabpMzo4rtDEDnxk2VYtPJJJMyKtkncNe+SVp4JFMfKsBfbd3Xy84ZOOAaiNJt1x1qDwbGGDQxhdKV1e8zStR4Jr+rHJBRLU2x7lomxktRpYw7SPqtTH1NwNyl9sSOOAdC+qc0aFS85oaN2EVGARRHHHjDGgjCIVDN5PxmzhhI//9k=",
+      "source_files": [
+        "done/IMG-20261129-WA0003.jpg"
+      ],
+      "image_hashes": [
+        "65f407a347b1fcbcf79ffa1f5c26fe9a2770d1b452e2b176c4c6361314a3890e"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "c97d2216a47f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Dialogue",
+      "category": "Literature",
+      "organiser": "Academy of Fine Arts and Literature",
+      "description": "A poetry evening with Rajendra Sharma, Arun Chandra Roy, Ajay Kumar, Nadeem Asgar, Devendra Kumar Devesh, Sudha Mishra 'Titiksha' and Deepak Kumar Chhillar reciting poems.",
+      "details": null,
+      "date": "2026-11-29",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Academy of Fine Arts and Literature, 4/6, Siri Fort Institutional Area, Delhi 110049",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Nearest metro station is Green Park.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d81c03028169.jpg",
+      "thumb": "thumbs/d81c03028169.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAdABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAMEAQIF/8QAKhAAAQIFAwMCBwAAAAAAAAAAAQIDAAQREiEFIjETFFEkMjNSYYGRodH/xAAXAQEBAQEAAAAAAAAAAAAAAAABAgAD/8QAGREAAwADAAAAAAAAAAAAAAAAAAERAhIh/9oADAMBAAIRAxEAPwDstjUmkjr9ua/MjI+4xFSXNu4bvoE0P6hD7qhqaiHELaokFCjWg/GBFockwLkqaOSBQg54iUdM3t2CJil6asEG3O0QRHMaqgvKTRIsNuVcwRqiYVdhLBz07YHIULj/AGNDpku3uMs0KmvB558+YvsKgaKtVXkCMdFZ9zxUPFohiCshmNOk+qVBhFV1Wo+STmCHzXxBTApwIIQP/9k=",
+      "source_files": [
+        "done/IMG-20261129-WA0004.jpg"
+      ],
+      "image_hashes": [
+        "d81c0302816965dbcfed7c3f17a04044b1ee12e63d47615ff2d2853138465176"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "92f438da0ac4",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Court Martial Theatre Show",
+      "category": "Theatre",
+      "organiser": "Asmita Theatre Group",
+      "description": "A stage production of Court Martial, written by Swadesh Deepak and directed by Arvind Gaur.",
+      "details": null,
+      "date": "2026-11-29",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free event with first-come, first-served seating. Shows start at 5 PM and 7 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/1242e6bf4e4f.jpg",
+      "thumb": "thumbs/1242e6bf4e4f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQFAv/EACUQAAEEAQMDBQEAAAAAAAAAAAEAAgMRBBIhMRNRcQUUIkFTsf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABkRAQEBAQEBAAAAAAAAAAAAAAABEQISIf/aAAwDAQACEQMRAD8AgObi1tKy/KMzsUH5SsIWK6B+rS0WdOpdjF2J1cEV4U+GNr3+H+jEWHNH05XMa0uAPNIhjaMUjMeBkEvTczZx5sduFIPTniZzmyM0E7WTf8V1nuizOZFvdqduE8Xbmmzf2ips90TD3X//2Q==",
+      "source_files": [
+        "done/IMG-20261129-WA0005.jpg"
+      ],
+      "image_hashes": [
+        "1242e6bf4e4f8af9e76fb2b0dee7551980f560e927314176ab7cfe20258fe5e9"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "489f46457237",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Wolfwalkers",
+      "category": "Film",
+      "organiser": null,
+      "description": "An animated film by Tomm Moore and Ross Stewart, screened at the 31st European Union Film Festival Delhi. It is an Irish animation, 103 minutes, rated PG.",
+      "details": null,
+      "date": "2026-11-29",
+      "end_date": null,
+      "start_time": "12:00",
+      "end_time": null,
+      "venue": "Instituto Cervantes",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/bd47a04968ea.jpg",
+      "thumb": "thumbs/bd47a04968ea.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAMEBQb/xAAlEAABBAEDAwUBAAAAAAAAAAABAAIDEQQFEiETMVEjQWFxodH/xAAYAQACAwAAAAAAAAAAAAAAAAACAwEEBf/EABwRAAICAwEBAAAAAAAAAAAAAAABAhEDEiEiQf/aAAwDAQACEQMRAD8ArwZuPHBCwg7gzn0gf1TOzYGHkG6viJqztQmhfqk3RDXQdQluwUK/iTy9RzWMY5kbeQRXY9+VXnijsyKdWdFAGmMGgb5uqRT4U0YwoAQSdgvaB4+fdFnSgtn6DRkYOmwvxYpbka57QXVIQL+lJLpjC+3SyHwCbpETMuWam+/RZZgLYYmxiyGigiIk0n1ho//Z",
+      "source_files": [
+        "done/IMG-20261129-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "bd47a04968ea1b18d2ff10c292a70ce986e57c6e4e8287deb49e4026598ec036"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "846e3f29caf9",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Rolling Papers",
+      "category": "Film",
+      "organiser": null,
+      "description": "A drama film by Joonas Taimla, screened at the 31st European Union Film Festival Delhi. It is an Estonian drama, 98 minutes, rated PG 16+.",
+      "details": null,
+      "date": "2026-11-29",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Goethe-Institut / Max Mueller Bhavan",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/13ecdc760221.jpg",
+      "thumb": "thumbs/13ecdc760221.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAMEBgECBf/EACYQAAIBAwMDBAMAAAAAAAAAAAECAAMEERIhMQUUQSIkMmFRgdH/xAAWAQEBAQAAAAAAAAAAAAAAAAADBAL/xAAhEQACAQQABwAAAAAAAAAAAAAAARECAxIxFCFBUpGh0f/aAAwDAQACEQMRAD8AwbO1yR2m2edTQW0tdQ9pj7yTOM1ZaikbZ5yPEUWR2BOcDGqTY19z9/RnZjqWdLC0Zc9uv7EJO6dah7Cgys7A01OQufA+4SRq/O35D5FQXpVyE3o1wxG4Gn+yK1ldBnUUKunjcS7DxFsfUYnFtbRnJmtmXNnbip8lpquPxgCEYnEJFU5cmlo//9k=",
+      "source_files": [
+        "done/IMG-20261129-WA0010.jpg"
+      ],
+      "image_hashes": [
+        "13ecdc7602210bc94b6259b58b314a6d4570a0e192f16b52ef413e2fb0588d6f"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "b675660c688f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Projecto Global",
+      "category": "Film",
+      "organiser": null,
+      "description": "A Portuguese drama directed by Ivo M. Ferreira, screened at the 31st European Union Film Festival Delhi. The film runs 141 minutes.",
+      "details": null,
+      "date": "2026-11-29",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Goethe-Institut / Max Mueller Bhavan",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/ef0f03af37ce.jpg",
+      "thumb": "thumbs/ef0f03af37ce.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMEBQEC/8QAIRAAAgICAgIDAQAAAAAAAAAAAQIAAwQREiETMQUjUYH/xAAXAQEBAQEAAAAAAAAAAAAAAAACAAED/8QAGhEBAQACAwAAAAAAAAAAAAAAAQACERJBUf/aAAwDAQACEQMRAD8AxCyLlEAlFrGlII3y1LmZmU5Yr8dfLxAE2N376PR9zNbHa9msSyoKe9NYARJEW2nHsrS3HUt032jeoUkJ3cPyPelrXQ/UWJT4nip4ghhuIuOPkKWt04AOCf7FlvJDUBtd7AH7ETdFDea8Z7F32uutEGIicXNGr//Z",
+      "source_files": [
+        "done/IMG-20261129-WA0011.jpg"
+      ],
+      "image_hashes": [
+        "ef0f03af37ce2583243508326c531662bd6cf781f4ee012d6af1d908e4150b19"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "c0c812d96a30",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Dodo",
+      "category": "Film",
+      "organiser": null,
+      "description": "A Greek drama-comedy by Panos H. Koutras, screened at the 31st European Union Film Festival Delhi. It is a 132-minute film rated PG 16+ and was an official selection at Cannes in 2022.",
+      "details": null,
+      "date": "2026-11-29",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Gulmohar Hall, India Habitat Centre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/32fd86f9d797.jpg",
+      "thumb": "thumbs/32fd86f9d797.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAEEBQID/8QAJxAAAgEDAgYBBQAAAAAAAAAAAQIDAAQRBSEGExQiMWFxEpGhsdH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwT/xAAcEQADAQACAwAAAAAAAAAAAAAAAQIDESExQZH/2gAMAwEAAhEDEQA/AONPsI7iyhcWwkJGGYg7n71YGmIDno0yPR/tUpdaitLhreADp+3BTxuATj816x8RBnBQfR27gjIJ/dCo5bfL+hJurWKN1HKQHG4A9mlact3aYjaSNWZ0DZWIMN/ZNKnLaXkRj2emQz2Mbssh5i5bEmAT8VA4eth5aQH5pSsem+k3ST9hLNwgi5UYyQsYUZ9ZpSlXy7hCP//Z",
+      "source_files": [
+        "done/IMG-20261129-WA0012.jpg"
+      ],
+      "image_hashes": [
+        "32fd86f9d7971a34c7050d096cb912413697e9414efb9ea7dd76a3718ed69850"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-29"
     }
   ]
 }
