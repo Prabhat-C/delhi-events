@@ -7993,6 +7993,40 @@
       ],
       "rung": "haiku-low",
       "added": "2026-11-29"
+    },
+    {
+      "id": "6d6aaf45e2a9",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "इफको साहित्य सम्मान समारोह",
+      "category": "Literature",
+      "organiser": "Indian Farmers Fertiliser Cooperative Limited (IFFCO), Bhasha, Sahitya evam Sanskriti Prakoshth",
+      "description": "A literary honour ceremony presenting the IFFCO Sahitya Samman 2026 to Smt. Rita Shukla and the IFFCO Yuva Sahitya Samman 2026 to Shri Sarvesh Tiwari, with chief guest Shri Dilip Sanghani. The ceremony includes a musical presentation, Bada Bhand, by Ajay Kumar in a katha, gaayan and vachan style.",
+      "details": null,
+      "date": "2026-11-30",
+      "end_date": null,
+      "start_time": "11:00",
+      "end_time": null,
+      "venue": "Stein Auditorium, India Habitat Centre, Lodhi Road, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Live broadcast (sidha prasaran) on YouTube.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/08bf17df37db.jpg",
+      "thumb": "thumbs/08bf17df37db.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAUDBAECBv/EACcQAAICAQQBAgcBAAAAAAAAAAECAxEABBIhQRMxMlFhcZGSocHh/8QAGAEBAAMBAAAAAAAAAAAAAAAABAABAgP/xAAaEQADAQEBAQAAAAAAAAAAAAAAAQIRIRID/9oADAMBAAIRAxEAPwBlpdYqTDTwo1A0XIvmr4H9yyJZfIX8ctt14uvpeJPPp9POZoy2+FdrgixfRJ64PWPGfdJu2Kfy5wsauCvou6ZWDcu5wLPNFaI/eGSmTaxsepv0wzm4nSeqOXRdSYJEm08xWTm1W7HV/wC4/wBOxMOnLsFauVJq83VF3e0ctzx8jkpRa9o+2aWp6ynftYV9TIwkpFBAHxwyGQDyNxhhab0VK4j/2Q==",
+      "source_files": [
+        "done/Screenshot 2026-11-30 at 2.48.49 PM.png"
+      ],
+      "image_hashes": [
+        "08bf17df37db40c361b2df43e69dab9e72c6d07e600a1e88c7ba60fe908dcaf7"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-30"
     }
   ]
 }
