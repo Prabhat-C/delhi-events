@@ -8027,6 +8027,40 @@
       ],
       "rung": "haiku-low",
       "added": "2026-11-30"
+    },
+    {
+      "id": "65ad5c1fac76",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Unsuni Awaaze",
+      "category": "Theatre",
+      "organiser": "Triveni Theatre Students",
+      "description": "A theatre performance by Triveni Theatre Students, directed by Arvind Gaur.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "First-come, first-served seating.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/052745ea7efa.jpg",
+      "thumb": "thumbs/052745ea7efa.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQH/xAAlEAACAgIBAgYDAAAAAAAAAAABAgADBBESIYEFEzFRcZFBU2H/xAAXAQEBAQEAAAAAAAAAAAAAAAABAwAC/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAEREiH/2gAMAwEAAhEDEQA/AMS/xCuwVk1+WFUL0XXL+ziZ1CErYrd16ybEx2zdKWVEB1tm69pf4hjccOhMvaWgkIdbJHsfj89pzywppwnsz8dmBUMBr2hM4oT6KB8QjA2zYxGsp481Xo29rsH01H5N6vTXXUrNxOz5rb+pNCBTKFlbf11fZhGQjTZR/9k=",
+      "source_files": [
+        "done/Screenshot 2026-11-30 at 7.44.39 PM.png"
+      ],
+      "image_hashes": [
+        "052745ea7efa81f9c40c4010bbdb833a98d1498f04aa4a5ec4a30e30bcdb0a7c"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-30"
     }
   ]
 }
