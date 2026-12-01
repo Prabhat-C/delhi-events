@@ -8465,6 +8465,176 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-01"
+    },
+    {
+      "id": "1eb96c273b0b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bollywood Classics Live",
+      "category": "Music",
+      "organiser": "Beyond Ghazal Festival",
+      "description": "A live concert of Bollywood classics starring Sanjoy Ghosh on vocals with his band, featuring saxophone, tabla, guitar, piano, drums, mandolin, percussion, dholak, bass guitar and keyboards.",
+      "details": null,
+      "date": "2026-12-30",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Kamani Auditorium, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry with passes.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/22982b97d540.jpg",
+      "thumb": "thumbs/22982b97d540.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAUEAgb/xAAkEAACAgEDBAIDAAAAAAAAAAABAgADEQQhMQUSQWETcRZRof/EABcBAQEBAQAAAAAAAAAAAAAAAAIEAAH/xAAZEQADAQEBAAAAAAAAAAAAAAAAAQIDETH/2gAMAwEAAhEDEQA/APL0UV25Z7FGPBbBP8M2ayn5TUtr1J8dYRTxt4J23mOutewEMSxBJXHviadRa2p2scZXOPeBA+iRPdQrEBgfYidWoK37VPcMciIkEq6HptjkUlxlmDDHHHmUvx/UYGXBwBv3DgH6iJBpta8KFCJWp6LqUuPc9ZLZbYn9/URE7O9tGec9P//Z",
+      "source_files": [
+        "done/IMG-20261201-WA0026.jpg"
+      ],
+      "image_hashes": [
+        "22982b97d540906f99dafec97615bf95265c5038f384bb0e19956879875c88ff"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "354c4b3890d8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Winter Festival of Music",
+      "category": "Music",
+      "organiser": "India International Centre",
+      "description": "A Hindustani classical vocal recital by Ustad Ghulam Abbas Khan and Ghulam Haider Khan (Rampur Sahaswan Gharana), accompanied by Ujith Udaya Kumar on tabla and Zakir Dholpuri on harmonium.",
+      "details": null,
+      "date": "2026-12-08",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "C D Deshmukh Auditorium, India International Centre, 40, Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/ab01cf4f651c.jpg",
+      "thumb": "thumbs/ab01cf4f651c.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAQBAgMFBv/EACgQAAIBAwMCBQUAAAAAAAAAAAECAwAEEQUSIRMxFCJBUWEkUpHh8P/EABcBAQEBAQAAAAAAAAAAAAAAAAIEAQP/xAAZEQEBAQEBAQAAAAAAAAAAAAABACExAhH/2gAMAwEAAhEDEQA/AOr0l03Tvo0DyZAIZgNxPqTW0cjrLFEyMnUTexJXyn7cetKztDNaRXDXDJHJhkU8EfusAtobhW6+CcAA5x8Gp9DKg3ta90e2luGdGaMNyQoGM+9FX1HVrWwuelMJC5UMdg45oo/PUxZeKK2ktrU3RiJ8KqbWkxjknt+Ki9gtpmjzLDMEthFzPjt/d6a0RjLpgD+baxUZHYe1PoihgQopQcbyWuhhdwiN0ZRAgznOePeip1V2k1Gfec7WKj4A9KK0bscv/9k=",
+      "source_files": [
+        "done/IMG-20261201-WA0027.jpg"
+      ],
+      "image_hashes": [
+        "ab01cf4f651cb78577601649c44f7bef6bdd83a43617e91d3a0609a7d8881ee6"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "89efbbd549ea",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "रघुवीर सहाय और मंगलेश डबराल स्मृति आयोजन, 2026",
+      "category": "Literature",
+      "organiser": "Likhawat Foundation",
+      "description": "A poetry gathering marking the birth anniversary of Raghuveer Sahay and the death anniversary of Manglesh Dabral, with several sessions of poetry readings and commentary on their work.",
+      "details": null,
+      "date": "2026-12-05",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": "21:00",
+      "venue": "India International Centre Annexe, Lecture Room 2, near Lodhi Garden, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e2ea65a7d013.jpg",
+      "thumb": "thumbs/e2ea65a7d013.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBQT/xAAkEAACAQUAAQMFAAAAAAAAAAABAgMABBESITETImEFI0FRsf/EABcBAQADAAAAAAAAAAAAAAAAAAMAAQL/xAAaEQEBAQADAQAAAAAAAAAAAAABACECERIi/9oADAMBAAIRAxEAPwDeWSYNOJI1CjsWBnPwaS02iMm4IDEt3vf0PiowfUVuZ5YTA6lc+5iO4OK6oIIx2MFeYPk0Bs784ywSvOjNJAYyGIAPOUV0MNTjzRRptocsiztZrS9knuNUibYBjJ+S2RWol1CxCiVCTwDYGl+16QXQsFPA3f7R6KAhkjjXHQde0hTk+ntqSMA3uIBoqEsMbvl99j51YgUUa7WGX//Z",
+      "source_files": [
+        "done/IMG-20261201-WA0028.jpg"
+      ],
+      "image_hashes": [
+        "e2ea65a7d013e07e63b5ef7a3187325ca55fc841e21e3280de238fe6af819db9"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "23f3a2657a61",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Musical Dialogues between Spain and India: Performance, Creation and Transmission",
+      "category": "Music",
+      "organiser": "10th International Conference of AEEII",
+      "description": "A musicological talk and instrumental demonstration on musical dialogues between Spain and India, with examples on sitar, Spanish guitar and bansuri by Enrique Cámara de Landa, Juan Sanz Amor, Subrata De, G S Rajan and Deepak Ponmudi.",
+      "details": null,
+      "date": "2026-12-07",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Instituto Cervantes New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/52695a35130c.jpg",
+      "thumb": "thumbs/52695a35130c.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAECAwQGBf/EACIQAAIBBAIDAAMAAAAAAAAAAAECAwAEBRESITFBUWGBof/EABYBAQEBAAAAAAAAAAAAAAAAAAEAA//EABgRAQEBAQEAAAAAAAAAAAAAAAEAESEC/9oADAMBAAIRAxEAPwDi38Mcd06RqABroej7qOybhdKAquWPEbG9E1duYrtH5aRkclg2xrvvv5UmPaNYo7w8JJlkPTDfEa60P7WrzaHQ5WZrS8kmdo7eSUE+YzyAPgiikXP5C12kEUBRjy2VJ2T59iis8qjgs8mkSxS2krIPRTsfvdPgxUsMEgOOneRpRoggMF+fNVqT5NL8pfTkB2yZt8uDpMdLr86orXiijSb/2Q==",
+      "source_files": [
+        "done/IMG-20261201-WA0029.jpg"
+      ],
+      "image_hashes": [
+        "52695a35130c2f67b61d6c4cf3f0a50601bbf5d74931097615a56d58007eb260"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "19df6f8a8e53",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "An Illustrated Talk: Land of the Eastern Light, Assam Before the Ahoms",
+      "category": "Literature",
+      "organiser": "INTACH",
+      "description": "An illustrated talk by author Nabaarun Barooah based on his book Land of the Eastern Light: Assam Before the Ahoms, on the ancient kingdom of Pragjyotisha and its history.",
+      "details": null,
+      "date": "2026-12-10",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Multipurpose Hall, INTACH, 71 Lodhi Estate, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Live stream available on YouTube; all are welcome; tea is served after the lecture.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/cd50304bed80.jpg",
+      "thumb": "thumbs/cd50304bed80.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIDAf/EACIQAAIBAwMFAQAAAAAAAAAAAAECABESIQMTQQQxUWFxIv/EABcBAQEBAQAAAAAAAAAAAAAAAAACAwX/xAAZEQACAwEAAAAAAAAAAAAAAAAAIQECMRH/2gAMAwEAAhEDEQA/AJIDYtFU45lVXcNLFB9CRVvyotRsDvNGq6ZQID4mMazoWlITqVs1aUpiEXVZna56XU4hE6iqusdK6aKyrk1pxH2FrS+p+SSsbR2wPECx4NPkEcM6lNvUA9QiahJbJJ+wguMZ/9k=",
+      "source_files": [
+        "done/IMG-20261201-WA0030.jpg"
+      ],
+      "image_hashes": [
+        "cd50304bed8089f57c4cf31abb6dc318c4091603b03e38f9bfb740249481e843"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
     }
   ]
 }
