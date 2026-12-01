@@ -6661,40 +6661,6 @@
       "added": "2026-11-26"
     },
     {
-      "id": "31beaf17c05b",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "An Evening of Live Music with David Sancho Trio",
-      "category": "Music",
-      "organiser": "The Embassy of Spain in India, AECID and Triveni Kala Sangam",
-      "description": "An evening of live music with the David Sancho Trio, a Spanish music group.",
-      "details": null,
-      "date": "2026-12-01",
-      "end_date": null,
-      "start_time": "19:00",
-      "end_time": null,
-      "venue": null,
-      "registration_link": null,
-      "confidence": "medium",
-      "notes": "First-come-first-served seating.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/a6f644122778.jpg",
-      "thumb": "thumbs/a6f644122778.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUBBAYD/8QAKhAAAgEDAwIDCQAAAAAAAAAAAQIDAAQRBRIhMTIGNMFRcXKBgpGxsvH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAaEQEBAAIDAAAAAAAAAAAAAAABAAIRAxIx/9oADAMBAAIRAxEAPwBJcRTPtME7MzOwdeBt546HNaTRbM2cdwBOZ0coyPknIxWb0hi2rvCzMI5GYMAcZ5px4Pcm3uw3IWRcfY0Pklo07R60VNFZzVY7Gx3iSK3g3jowAzXaC1hgBWCFEzgEIPZ/ar6b2/P1NMI+9vjP4FHGuZtrzx6tWFzFlg7rGwOMMcH30Ut1Hz0v0/qKKvUBf//Z",
-      "source_files": [
-        "done/IMG-20261126-WA0003.jpg"
-      ],
-      "image_hashes": [
-        "a6f6441227785da4fa78c9c4383ee8fe449aec3fb95037cecf40979a91c18735"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "sonnet-medium",
-      "added": "2026-11-26"
-    },
-    {
       "id": "fd5b89a4d985",
       "status": "published",
       "grouping_uncertain": false,
