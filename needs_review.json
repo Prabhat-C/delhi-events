@@ -14,6 +14,21 @@
       "source_files": [
         "done/IMG-20261201-WA0006.jpg"
       ]
+    },
+    {
+      "id": "6e02adb4251f",
+      "status": "published",
+      "title": "Rabiye Kurnaz vs. George W. Bush (2022)",
+      "date": "2026-12-01",
+      "confidence": "high",
+      "reasons": [
+        "no poster"
+      ],
+      "poster": "posters/9ef3a838526d.jpg",
+      "thumb": "thumbs/9ef3a838526d.jpg",
+      "source_files": [
+        "done/IMG-20261201-WA0008.jpg"
+      ]
     }
   ]
 }

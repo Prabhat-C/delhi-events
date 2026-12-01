@@ -8240,6 +8240,40 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-01"
+    },
+    {
+      "id": "6e02adb4251f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Rabiye Kurnaz vs. George W. Bush (2022)",
+      "category": "Film",
+      "organiser": "Goethe-Institut New Delhi",
+      "description": "Desperate to help her son, Rabiye Kurnaz, a housewife and loving mother from Bremen, goes to the police, notifies authorities and almost despairs at their impotence. Directed by Andreas Dresen.",
+      "details": null,
+      "date": "2026-12-01",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Siddhartha Hall, Goethe-Institut, Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry. Post-screening discussion with Vani Subramanian.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/9ef3a838526d.jpg",
+      "thumb": "thumbs/9ef3a838526d.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAfABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAECAwQF/8QAKBAAAgEDAgILAAAAAAAAAAAAAQIAAxESITEiYQQTFEFRYnGBkqHR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8A8IXNJcVUHEakAycavk+I/I0p0uoDGswbYLfc8pp2eloBXqEnwMlHA4s1jCXWCZ8Jc8zCUA6NXOLqoItccQjFOurKRjZdbZj375rkBTUsq7AbmZNgxuCo9AYCqMVaxXbbiv8AcJDbwgf/2Q==",
+      "source_files": [
+        "done/IMG-20261201-WA0008.jpg"
+      ],
+      "image_hashes": [
+        "9ef3a838526dc3a546b8e784807c13321a67f2a7f2778eb519b4d45c59c14ede"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
     }
   ]
 }
