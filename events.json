@@ -7177,12 +7177,15 @@
       "thumb": "thumbs/a03483ae7d59.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAMCBP/EAB0QAAIDAQADAQAAAAAAAAAAAAECAAMRIQQSE5H/xAAWAQEBAQAAAAAAAAAAAAAAAAAEAQL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8Ao4rBYL7MoOCQsIWstpwdmnrusrZUdEUtvAd/ZN6708c1MyMuZvQQIaEONnBOqdB7sR8nAAUrgGdEStx//9k=",
       "source_files": [
-        "done/IMG-20261127-WA0006.jpg"
+        "done/IMG-20261127-WA0006.jpg",
+        "done/IMG-20261201-WA0024.jpg"
       ],
       "image_hashes": [
-        "a03483ae7d59cc3d178ebea5a2b874f1b7e922efbd643fc1ba7faf89a72ca446"
+        "a03483ae7d59cc3d178ebea5a2b874f1b7e922efbd643fc1ba7faf89a72ca446",
+        "c034f50d977763af4f96cdd5ba4eeda0ed5471e9466886ff979a12604db0ccab"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -8428,6 +8431,40 @@
           "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAiEAACAgIBAwUAAAAAAAAAAAABAgADESEEEoGxBSIxM1H/xAAWAQEBAQAAAAAAAAAAAAAAAAAEAQP/xAAZEQADAQEBAAAAAAAAAAAAAAAAARECEmH/2gAMAwEAAhEDEQA/AGcDqasMpKhW2MfOpQ9wrsKFSmhhhvtMem/U3bwInnki7IO8DwYFJa3GOl3CjoruJc7JP7iE51vu5FzNslzkmEvHpl0z/9k="
         }
       ]
+    },
+    {
+      "id": "6c052ba191d1",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Flamenco Returns Home",
+      "category": "Music",
+      "organiser": null,
+      "description": "A flamenco concert by Antonia Jiménez and Naike Ponce, with Sharat Chandra Srivastava and Gyan Singh, as part of Music at Museo.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Museo Camera, Gurugram",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry. Seating is on a first come, first served basis.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/ba73fc86bcc1.jpg",
+      "thumb": "thumbs/ba73fc86bcc1.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYCAwUE/8QAJxAAAgIBAgUDBQAAAAAAAAAAAQIDEQAEIQUSEzFBFHKxIjNhccH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAZEQADAQEBAAAAAAAAAAAAAAAAAQIREjH/2gAMAwEAAhEDEQA/AFdYqDtIatSUF9zeNHBtZp4eCwQuoM781Hl/JrfFxNKWAkdX6d/SKu83NPpVkR5puYRwrzoY9r3ruRg3jw1mOodb4aKdSSJC6xkgEWVAvc4ZKydPpyA1GIHfc4ZRkcHQCxGtDNLKy0A6FANq8d8qGl1voo4ZFnPTVgwMZogm/isZG+/H7T85bJ2l9v8AMia1sWsFT0uqjAVYNTsPCMMMaz4/QwytA//Z",
+      "source_files": [
+        "done/IMG-20261201-WA0025.jpg"
+      ],
+      "image_hashes": [
+        "ba73fc86bcc1bd7363189a2f05eaad81ee9ad498319a8d8454b2bbf93571fa82"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
     }
   ]
 }
