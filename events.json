@@ -8402,22 +8402,22 @@
       "notes": "Entry free. Seating on first come basis. Entry begins at 6:30 PM.",
       "recurrence": null,
       "recurring": false,
-      "poster": "posters/401a2ed9d4ab.jpg",
+      "poster": "posters/dc68bb1c23a5.jpg",
       "thumb": "thumbs/401a2ed9d4ab.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQH/xAAtEAABAgUCAgkFAAAAAAAAAAABAgMABBESITFhM0EFExQiNERRUrFxcnOCwf/EABgBAAIDAAAAAAAAAAAAAAAAAAIEAQMF/8QAHxEAAgECBwAAAAAAAAAAAAAAAAECESEDEjEyQlFx/9oADAMBAAIRAxEAPwDRdUGUXG9WQKA+scU426yb0kpVilNYQ3MpmGiLKqSQSleKj3DasMW4yQR3BRVqSpWD9KRnZWtRx2QgMTXlXbG+QOogi2X4eKa8oIFyuEsRmQ4EqddbUhIuCM0uqnONorQiW7M5M9YTkpShIpuAQdMxK/4z9P7C5vgsfev5TDvFvwme2Me6l/RU29NSl77YS4FEHITXenKCJZHR/wDKfgQQo0qlTVLH/9k=",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAKABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAiEAACAgIBAwUAAAAAAAAAAAABAgADESEEEoGxBSIxM1H/xAAWAQEBAQAAAAAAAAAAAAAAAAAEAQP/xAAZEQADAQEBAAAAAAAAAAAAAAAAARECEmH/2gAMAwEAAhEDEQA/AGcDqasMpKhW2MfOpQ9wrsKFSmhhhvtMem/U3bwInnki7IO8DwYFJa3GOl3CjoruJc7JP7iE51vu5FzNslzkmEvHpl0z/9k=",
       "source_files": [
-        "done/IMG-20261201-WA0015~2.jpg",
         "done/IMG-20261201-WA0015.jpg",
+        "done/IMG-20261201-WA0015~2.jpg",
         "done/IMG-20261201-WA0016.jpg"
       ],
       "image_hashes": [
-        "401a2ed9d4ab616d47feba28ac0454c69c089c8cb8a06cf1ef2436f9c1fc8e97",
         "dc68bb1c23a5aab26e85700837e1570b11b4551f8e5a84d5131d681ae7bcf614",
+        "401a2ed9d4ab616d47feba28ac0454c69c089c8cb8a06cf1ef2436f9c1fc8e97",
         "e2019cc2a9155e9e6ed9d35abe69886bc6a04da76e3d6fbb632b2498a825c872"
       ],
       "source_labels": [
         "poster",
-        "other",
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
