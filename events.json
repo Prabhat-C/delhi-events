@@ -8074,8 +8074,8 @@
       "grouping_uncertain": false,
       "title": "Taste of Freedom",
       "category": "Film",
-      "organiser": null,
-      "description": "Drama/comedy film by Miha Hocevar from Slovenia, screened as part of the 31st European Union Film Festival-India.",
+      "organiser": "EUFF - European Union Film Festival",
+      "description": "An aspiring chef, Varia, discovers a legendary 1929 cookbook and the ghost of its author, the chef Olha Franko, and learns the importance of staying true to her Ukrainian roots.",
       "details": null,
       "date": "2026-12-01",
       "end_date": null,
@@ -8092,15 +8092,18 @@
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAIDBAUGAf/EACgQAAIBAwIFAwUAAAAAAAAAAAECAwAEESExBRMUQVESIlRhcYKSof/EABgBAAIDAAAAAAAAAAAAAAAAAAEEAAID/8QAIREBAAIBAQkAAAAAAAAAAAAAAQACIgMEERIUMVFSkaH/2gAMAwEAAhEDEQA/AGY0sRBEzrBqoyWLDJ7/ANpxEsWyY0tz6ddCxxTBEaXc8GVEdvKwVT4B2z9qXHG0liixsgXJJw+jDPelriLk+5CiyWttbsqtyozkZBAyDRU+2it4rSBJQiuI1yGZvH0opfPy+wkoIeCcyMSF4zzAG90eSM9t6WnDruIFFkgCZ0wpBqvF7dIAqzyBRoAG2rvX3fyJP2p92bXVyJQtu6TQorJFGrkFgoBI80VneuujvPIfyorLkL9yHjn/2Q==",
       "source_files": [
         "done/IMG-20261201-WA0000.jpg",
-        "done/IMG-20261201-WA0002.jpg"
+        "done/IMG-20261201-WA0002.jpg",
+        "done/IMG-20261201-WA0009.jpg"
       ],
       "image_hashes": [
         "334a667b339b8f1f9607d487e25e0cde900a87d6a256d5c25024f0e352c2fe45",
-        "7b580f247aaa2513ebc6c17afbecf60db7bf7f25aa44aabb8e82e94e1d64b5eb"
+        "7b580f247aaa2513ebc6c17afbecf60db7bf7f25aa44aabb8e82e94e1d64b5eb",
+        "a72fd76e18d56201784864f170a6c6f39c996c6371dfbc248a1d60b1eb9857c7"
       ],
       "source_labels": [
         "poster",
-        "poster"
+        "poster",
+        "other"
       ],
       "rung": "haiku-low",
       "added": "2026-12-01"
@@ -8271,6 +8274,145 @@
       ],
       "source_labels": [
         "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "da46fd7408a5",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Ras Baithak",
+      "category": "Music",
+      "organiser": "Ras Trust",
+      "description": "A Ras Baithak concert with a sitar solo by Smt. Veena Chandra accompanied by Sh. Devesh Chandra on tabla, and a tabla solo by Pt. Sanju Sahai accompanied by Sh. Lalit Sisodia on harmonium.",
+      "details": null,
+      "date": "2026-12-08",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Amaltas Auditorium, IHC Lodhi Road, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry free.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a7e3fcd953c9.jpg",
+      "thumb": "thumbs/a7e3fcd953c9.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAECAwQFBv/EACUQAAIBAwQBBAMAAAAAAAAAAAECAwARIQQFEjFRE0FhgSKR0f/EABYBAQEBAAAAAAAAAAAAAAAAAAMAAv/EABoRAAMAAwEAAAAAAAAAAAAAAAABEQISISL/2gAMAwEAAhEDEQA/AObigkBBCNceVOKmlhdxcqST3+OSatnQa0OqxHm3C7EEWvfoVXiefUS+iGKtnHz4o7em2kuFNoJAcRufqitUaKaVVdZ4oha1nbs+5HxRVvOFMWJHuq8cxFvBNqem8xguY4PTZjkrYXqI7bCpw0n7oTbYSSOcg+x/KxMRfYg3PTdajSvO4wGdhcDxiis+QBXKj2NqKWBNH//Z",
+      "source_files": [
+        "done/IMG-20261201-WA0010.jpg"
+      ],
+      "image_hashes": [
+        "a7e3fcd953c983ddf1ac040377d30841e2a37a26e2d6de59bf70703a17bef2d4"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "bbc7a5fd4196",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Flamenco Returns Home - 2026 India-Spain Dual Year",
+      "category": "Music",
+      "organiser": "Instituto Cervantes and the Embassy of Spain",
+      "description": "A flamenco and Indian classical music collaboration featuring Antonia Jimenez and Naike Ponce with Sharat Chandra Srivastava and Gyan Singh.",
+      "details": null,
+      "date": "2026-12-09",
+      "end_date": null,
+      "start_time": "19:30",
+      "end_time": null,
+      "venue": "Stein Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Event is open to all. Entry on first come first serve basis.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2b72136f2a1f.jpg",
+      "thumb": "thumbs/2b72136f2a1f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGwAAAgEFAAAAAAAAAAAAAAAAAAYBAgMEBQf/xAAnEAACAQQBAwIHAAAAAAAAAAABAgMABBEhMRITQQVCBhQjUWFxwv/EABcBAAMBAAAAAAAAAAAAAAAAAAABAgT/xAAfEQABAwMFAAAAAAAAAAAAAAAAARIUAgMRE0FR8PH/2gAMAwEAAhEDEQA/AMC9tIbZA0z6VwhESjq35x5qkWtm9sZYppi4BPbZADoZPk0y3Xo0M7yGa0yrsM5lIJA491Wk9GtUx02qErwe6T/VQ1DVr3ORX+i/smGNaUUU4j4fsZSXns2MhOz3Dg/rfFFJiDkVG1+ZgOQZF+26mQ9uJ3ijDuBpQQOr8Zrn8XBqaHhHxuO0V5cupL2RQ54MqmikGik8uMnfT//Z",
+      "source_files": [
+        "done/IMG-20261201-WA0011.jpg"
+      ],
+      "image_hashes": [
+        "2b72136f2a1fe81efc9353074302351af49d07f693dd840ce308878e52a24ac0"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "2e66e063f469",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "34th Quarterly Baithak: The Legends of Tomorrow Series",
+      "category": "Music",
+      "organiser": "Pracheen Kala Kendra",
+      "description": "The 34th Quarterly Baithak in the Legends of Tomorrow series, a music performance by emerging artists.",
+      "details": null,
+      "date": "2026-12-04",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry. First come first served seating.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e7e660a37c35.jpg",
+      "thumb": "thumbs/e7e660a37c35.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBAUG/8QAJhAAAgIBAwMDBQAAAAAAAAAAAQIAAxESIUEEMWETMoFRcdHw8f/EABYBAQEBAAAAAAAAAAAAAAAAAAEDAP/EABYRAQEBAAAAAAAAAAAAAAAAAAARIf/aAAwDAQACEQMRAD8A7y1qu+OITDqG0EeGXBnO1XIQ9rsuts5X26Scj5xLbKb6+oF6PYRZlNI2Gd8H6fyRqkbPTH6ImVerZQEWq29k2d0Axq5ERGvIpdZgBi5xyWaSN7nljjjU35lY7fEDufvKAa63Jw7r4DGJF+8TM//Z",
+      "source_files": [
+        "done/IMG-20261201-WA0012.jpg"
+      ],
+      "image_hashes": [
+        "e7e660a37c3532de8607721d8d98a5d22bf7138f2411e3607a04c90746509fef"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "65554c927784",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Polyxena and Oleksandr Seleznov: Concerts and Workshops",
+      "category": "Music",
+      "organiser": null,
+      "description": "A performing arts concert, POLYXENA by Fox On Ice, blending theatre, cinema, literature and alternative rock on the silenced voices of women in war, and Rhythm of Calm, a percussion solo by Oleksandr Seleznov combining improvisation, meditative listening and sound healing.",
+      "details": null,
+      "date": "2026-12-08",
+      "end_date": null,
+      "start_time": "15:00",
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry, first-come-first-served seating. Poster gives 3 PM onwards; the schedule lists POLYXENA at 6:30 PM and Rhythm of Calm at 8:30 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/b2f4e6415d2b.jpg",
+      "thumb": "thumbs/b2f4e6415d2b.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAEDBAIF/8QAIxAAAgECBgIDAAAAAAAAAAAAAQIAESEDEjEyYXETIkFCov/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwD1whw2Zc5IYuw4sJVPWpJYlqG50t8TjG3LzmH5lEzeNKU2jXqc2lIRCtLwkEmTyVOhFct+KR+yqApW1PtxGu4THibn7lG5Ta7X7hMK6Qgf/9k=",
+      "source_files": [
+        "done/IMG-20261201-WA0013.jpg",
+        "done/IMG-20261201-WA0014.jpg"
+      ],
+      "image_hashes": [
+        "b2f4e6415d2b124ce157c114e5e515d828023d25693269b69d51197ab9e527cb",
+        "da5e6be0bb058a9d7b9940b437c9edf8c9ca7c3a4386bbc306321bbea5bbe821"
+      ],
+      "source_labels": [
+        "poster",
+        "poster"
       ],
       "rung": "haiku-low",
       "added": "2026-12-01"
