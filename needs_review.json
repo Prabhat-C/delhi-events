@@ -1,34 +1,3 @@
 {
-  "review": [
-    {
-      "id": "38cabad24ac8",
-      "status": "published",
-      "title": "Delhi's Clean Air Journey: What Has Worked, What Hasn't, and What Must Change?",
-      "date": "2026-12-01",
-      "confidence": "high",
-      "reasons": [
-        "no poster"
-      ],
-      "poster": "posters/1356548fb38e.jpg",
-      "thumb": "thumbs/1356548fb38e.jpg",
-      "source_files": [
-        "done/IMG-20261201-WA0006.jpg"
-      ]
-    },
-    {
-      "id": "6e02adb4251f",
-      "status": "published",
-      "title": "Rabiye Kurnaz vs. George W. Bush (2022)",
-      "date": "2026-12-01",
-      "confidence": "high",
-      "reasons": [
-        "no poster"
-      ],
-      "poster": "posters/9ef3a838526d.jpg",
-      "thumb": "thumbs/9ef3a838526d.jpg",
-      "source_files": [
-        "done/IMG-20261201-WA0008.jpg"
-      ]
-    }
-  ]
+  "review": []
 }
