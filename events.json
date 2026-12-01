@@ -8067,6 +8067,179 @@
       ],
       "rung": "haiku-low",
       "added": "2026-11-30"
+    },
+    {
+      "id": "66a0b7bdcb40",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Taste of Freedom",
+      "category": "Film",
+      "organiser": null,
+      "description": "Drama/comedy film by Miha Hocevar from Slovenia, screened as part of the 31st European Union Film Festival-India.",
+      "details": null,
+      "date": "2026-12-01",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Instituto Cervantes",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Followed by a Q&A.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/334a667b339b.jpg",
+      "thumb": "thumbs/334a667b339b.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAIDBAUGAf/EACgQAAIBAwIFAwUAAAAAAAAAAAECAwAEESExBRMUQVESIlRhcYKSof/EABgBAAIDAAAAAAAAAAAAAAAAAAEEAAID/8QAIREBAAIBAQkAAAAAAAAAAAAAAQACIgMEERIUMVFSkaH/2gAMAwEAAhEDEQA/AGY0sRBEzrBqoyWLDJ7/ANpxEsWyY0tz6ddCxxTBEaXc8GVEdvKwVT4B2z9qXHG0liixsgXJJw+jDPelriLk+5CiyWttbsqtyozkZBAyDRU+2it4rSBJQiuI1yGZvH0opfPy+wkoIeCcyMSF4zzAG90eSM9t6WnDruIFFkgCZ0wpBqvF7dIAqzyBRoAG2rvX3fyJP2p92bXVyJQtu6TQorJFGrkFgoBI80VneuujvPIfyorLkL9yHjn/2Q==",
+      "source_files": [
+        "done/IMG-20261201-WA0000.jpg",
+        "done/IMG-20261201-WA0002.jpg"
+      ],
+      "image_hashes": [
+        "334a667b339b8f1f9607d487e25e0cde900a87d6a256d5c25024f0e352c2fe45",
+        "7b580f247aaa2513ebc6c17afbecf60db7bf7f25aa44aabb8e82e94e1d64b5eb"
+      ],
+      "source_labels": [
+        "poster",
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "3b1b38ce50e6",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Maria's Silence (Latvia)",
+      "category": "Film",
+      "organiser": null,
+      "description": "Based on the true story of silent film actress Maria Leiko, who is forced to navigate family, artistic identity and survival after her journey to Soviet Russia in 1937. Directed by Davis Simanis.",
+      "details": null,
+      "date": "2026-12-01",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "India International Centre, Annexe Lecture Room I",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Screened as part of the European Union Film Festival-India, 30 November to 2 December 2026. Runs 104 minutes, in Latvian, German and Russian with English subtitles.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d4e4b1e1a8b1.jpg",
+      "thumb": "thumbs/d4e4b1e1a8b1.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFBgH/xAApEAABAwIDBgcAAAAAAAAAAAABAAIDBBEFEiEUFTFRYZEiI3KBksHR/8QAFgEBAQEAAAAAAAAAAAAAAAAABAID/8QAHREAAgIDAAMAAAAAAAAAAAAAAQIAEQMEEjFBUf/aAAwDAQACEQMRAD8A0JnaHmzgemf6RtHp+QUmqgmlxBphZCQHOLg/Uu1tw46KaWAjUAeyPj1Q48ymbmayEZGHxl9yTcuzduiElgWlBbk8oQ8o4cr8lqbFyTW4dWSV9RIIzlc/NG5pbqO4IS+7a4A+U48hdv6tWuJK7jqKAEk4gYlgkU1NQBlU0NkLibA3sEJ1CK7dsWPuaBaFT//Z",
+      "source_files": [
+        "done/IMG-20261201-WA0001.jpg"
+      ],
+      "image_hashes": [
+        "d4e4b1e1a8b1b9c0a6495f8b6f099ed9fa38688f3902980f1b244121b63e8a4d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "f26ae4a691c4",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "David Sancho Trio Jazz Concert",
+      "category": "Music",
+      "organiser": null,
+      "description": "A jazz concert by the David Sancho Trio.",
+      "details": null,
+      "date": "2026-12-01",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/5c590ba8309f.jpg",
+      "thumb": "thumbs/5c590ba8309f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFBwP/xAArEAABBAEBBgQHAAAAAAAAAAABAAIDBBEhBRIiM0FRExVywTEyYXGBgqH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAA//EABkRAQEBAAMAAAAAAAAAAAAAAAABAgMREv/aAAwDAQACEQMRAD8A5Rsqvpul8WN0zGjDCW6nQapaPZVe/aYxjxvPdxbhyNep7JGKaevC3eklEMvOjY0gtwdMn+pu3MK0LJ6rZwS4OdLqWjtkHqgVn2S+pK6KZrHPHxwTgITfnAmAdNBXkf1cOHP4QgmChfkZuipYP1wSrstK1JsCeIVpDO4x8AyToe2FY2d8p9XuVSj5h9fsFLj3dzuqbx5rNfLbzNDTnH6FC0C1zj9ghVTf/9k=",
+      "source_files": [
+        "done/IMG-20261201-WA0003.jpg"
+      ],
+      "image_hashes": [
+        "5c590ba8309fafb32f64a69020af54d126aa365fae4ee606040aa049cae3e3c9"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "331d433ebc03",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Reading Latin America: Weaving Words into Poems Celebrating the Works of Aida Cartagena",
+      "category": "Literature",
+      "organiser": "Embassy of Dominican Republic",
+      "description": "A poetry reading celebrating the works of Aida Cartagena, with remarks by H.E. Francisco Comprés H, Ambassador of the Dominican Republic to India. Discussants are poets Rosa Silverio and Minu Bakshi, moderated by Noorin Khan.",
+      "details": null,
+      "date": "2026-12-01",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "India International Centre, Annexe Lecture Room II, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/59f3a651ec9d.jpg",
+      "thumb": "thumbs/59f3a651ec9d.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIDBP/EACEQAAICAgIBBQAAAAAAAAAAAAECAxEAEiEiQQQxYXGR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAgT/xAAWEQEBAQAAAAAAAAAAAAAAAAABABH/2gAMAwEAAhEDEQA/AMbekZIUdl2Ui+p9h84iQq6sxtQtXzmmaKOBYaWy8Ycmz5yW3TWh9+f3EOlIgNGVTsAQo1FcCsMYjnDFFv/Z",
+      "source_files": [
+        "done/IMG-20261201-WA0005.jpg"
+      ],
+      "image_hashes": [
+        "59f3a651ec9db6604be27769149aae7d56ac91713823feba0ede9117a82e784f"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "38cabad24ac8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Delhi's Clean Air Journey: What Has Worked, What Hasn't, and What Must Change?",
+      "category": "Talks",
+      "organiser": "TERI-IHC Lecture Series",
+      "description": "A TERI-IHC lecture on Delhi's clean air efforts, covering what has worked, what has not, and what must change. Panelists include Dr. S. D. Attri, Ankush Tiwari, R. Suresh, Anumita Roy Chowdhury and Dr. Gazala Habib, moderated by Suruchi Bhadwal.",
+      "details": null,
+      "date": "2026-12-01",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "India Habitat Centre, Gulmohar",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Collaboration: TERI.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/1356548fb38e.jpg",
+      "thumb": "thumbs/1356548fb38e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgUE/8QAJhAAAgEDBAEDBQAAAAAAAAAAAQIDAAQRBRIhMRNBUXEGFWGjwf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABgRAQEBAQEAAAAAAAAAAAAAAAABAhEx/9oADAMBAAIRAxEAPwDHupm+4TRsRtVyg2xjOAcDr8CtNvqS9treNIkRQgCjfGTkAe+a3pdE0t5XkezBdmJJ8rDJz33VRoWktwbP9rH+1ORq71r2naBdSalpwubjb5GdgdvA4OKK7rK0gsrcQ20fjjBJ25J5PzRVZLbjdu55NU3ruHoD3xmplHjcEEnLepp0MayxK7ZyfY0DYwAgx0eRRQkaoMDOPmig/9k=",
+      "source_files": [
+        "done/IMG-20261201-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "1356548fb38e66379b241a01794b96fe2aca79585b0af638f69eec919b189206"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-01"
     }
   ]
 }
