@@ -1,22 +1,6 @@
 {
   "review": [
     {
-      "id": "1eb96c273b0b",
-      "status": "published",
-      "title": "Bollywood Classics Live",
-      "date": "2026-12-30",
-      "confidence": "high",
-      "reasons": [
-        "registration link failed the check (read as https://BEYONDGHAZAL.COM/PASSES); paste the correct link from WhatsApp"
-      ],
-      "poster": "posters/22982b97d540.jpg",
-      "thumb": "thumbs/22982b97d540.jpg",
-      "source_files": [
-        "done/IMG-20261201-WA0026.jpg"
-      ],
-      "link_problem": "https://BEYONDGHAZAL.COM/PASSES"
-    },
-    {
       "id": "680035f40945",
       "status": "published",
       "title": "Dark Patterns: The Hidden Traps of Online Buying",
