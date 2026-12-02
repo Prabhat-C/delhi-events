@@ -30,22 +30,6 @@
       "source_files": [
         "done/IMG-20261202-WA0013.jpg"
       ]
-    },
-    {
-      "id": "769b291525cf",
-      "status": "published",
-      "title": "Stormskerry Maja",
-      "date": "2026-12-02",
-      "confidence": "high",
-      "reasons": [
-        "possible duplicate of 'The Dance Club' (58bb081be77f): same date and venue but different start time (16:00 and 18:30)"
-      ],
-      "poster": "posters/8e5a29e52d09.jpg",
-      "thumb": "thumbs/8e5a29e52d09.jpg",
-      "source_files": [
-        "done/IMG-20261202-WA0010.jpg",
-        "done/IMG-20261202-WA0014.jpg"
-      ]
     }
   ]
 }
