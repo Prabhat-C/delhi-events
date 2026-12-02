@@ -8635,6 +8635,315 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-01"
+    },
+    {
+      "id": "4b37270336c3",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Z: screening and discussion (Zulmaton ke Daur mein series)",
+      "category": "Film",
+      "organiser": "Progressive Artists' League",
+      "description": "A screening of the film Z by Costa-Gavras, followed by a reading and discussion on Bertolt Brecht's articles 'On Fascist Slogans' and 'On the Theatricality of Fascism'.",
+      "details": null,
+      "date": "2026-12-06",
+      "end_date": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "venue": "Studio Montage, 267, Pocket B, Sukhdev Vihar, Delhi (nearest metro Sukhdev Vihar, Magenta Line)",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Register by scanning the QR code on the poster. Contact: 70382 03920.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/0b03837d0208.jpg",
+      "thumb": "thumbs/0b03837d0208.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAMFAgQG/8QAJxAAAgICAAUCBwAAAAAAAAAAAQIDEQAEBRIhMYETQSIyUZGxwfD/xAAYAQACAwAAAAAAAAAAAAAAAAACBAABA//EABoRAAIDAQEAAAAAAAAAAAAAAAABAkFRERL/2gAMAwEAAhEDEQA/AIEMBtFFN6nawf7tj5NRlihkRQ4lJq0IoXQPmjj5OA8RZ2LPBRNlfV6fjKM2jvbKVK+sltbgOTVClr6eMFtUEouyAmm0otQ/Q0fhJ64Z6aHhfE44UVJYaA9mI/WGH2Omb94WGezXIfBOaBZELdqBNWbv7Z0+2Yf5cXGBOpM2xFzyIY2uqJwxo7YZRD//2Q==",
+      "source_files": [
+        "done/IMG-20261202-WA0003.jpg"
+      ],
+      "image_hashes": [
+        "0b03837d0208f6173899d4454d082eb8352cfec781531e20cc4f0d3529910464"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "7f720b60c6cf",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "AFD Cine-Club: Winter in Sokcho",
+      "category": "Film",
+      "organiser": "Alliance Francaise de Delhi",
+      "description": "A French film directed by Koya Kamura, about a young woman in the seaside town of Sokcho who forms an unspoken connection with a French artist.",
+      "details": null,
+      "date": "2026-12-03",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "M.L Bhartia Auditorium, Alliance Francaise de Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "French movie with English subtitles. Free entry, open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/1bf88e5ce665.jpg",
+      "thumb": "thumbs/1bf88e5ce665.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYCAwQB/8QAJRAAAgICAQIGAwAAAAAAAAAAAQIAAwQREgUhExQiMUFhUXGx/8QAGQEAAgMBAAAAAAAAAAAAAAAAAQIAAwQF/8QAGhEAAwEBAQEAAAAAAAAAAAAAAAIRARIDUf/aAAwDAQACEQMRAD8AYr+q41NrVcyLFOj6Cf5LcS45FIspsDISQCwO4sZudX5lslQ3FmJAC7Pf8zbhdWx68Vab2sqIYkgJse8d8XFoPPtm1YMasGG1II+oTJVm4dS6OZS2zvfMQldwfhvgmpdxQLs9vqG/FPySP0JVOTNTtwk68G0RqEjCQJ//2Q==",
+      "source_files": [
+        "done/IMG-20261202-WA0004.jpg"
+      ],
+      "image_hashes": [
+        "1bf88e5ce665a07bba67c9fa427c5a5ab36e83de76a22a2ac93d109593554288"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "680035f40945",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Dark Patterns: The Hidden Traps of Online Buying",
+      "category": "Talks",
+      "organiser": "Consumers India and SUM",
+      "description": "A panel discussion on dark patterns in online buying, with panelists from media, telecom, consumer advocacy and consumer organisations.",
+      "details": null,
+      "date": "2026-12-02",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "India Habitat Centre, Gulmohar",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Part of the Consumer Series.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/41afc5397fdf.jpg",
+      "thumb": "thumbs/41afc5397fdf.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUBAgME/8QAJhAAAgEDAwMEAwAAAAAAAAAAAQIDAAQRBRIhIjFhBkFRcZGx0f/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABAhH/2gAMAwEAAhEDEQA/AEt3dTNeSqSCQ5QHABwDgfqmCeodSs4I4lSHYgCglMngfdUl0PVheTSR2soVnY5V1BIJ+6mTRtWZMLaXA4xgyLgj81ORq71Zy030vVLjUbd5rgR7w+3pXHGB/aKroWl3trZuk8DIxkJAJHbA80VWT3cSx6yRn2Y1LPJztyfghqznAEo4+a4p3ZZ7cBiBlux8UDmI9AyxJ8+1FZWYDREsMnce9FB//9k=",
+      "source_files": [
+        "done/IMG-20261202-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "41afc5397fdfc8f8d544ad4aac6ff5a7db4dc6b3fa73a4301396595c7b6eb031"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "552a13feaae4",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Path to the Impossible (Slovakia)",
+      "category": "Film",
+      "organiser": "Delegation of the European Union to India",
+      "description": "An animated docudrama directed by Noro Drziak, tracing the life of Milan Rastislav Stefanik, a Slovak astronomer, aviator and diplomat.",
+      "details": null,
+      "date": "2026-12-02",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "India International Centre, Annexe Lecture Room I",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Part of the European Union Film Festival-India (EUFF), held 30 November to 2 December 2026.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/4d893881cb69.jpg",
+      "thumb": "thumbs/4d893881cb69.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAYBBAIDBf/EACsQAAEDAwEDDQAAAAAAAAAAAAEAAhEDBBIFFSFhExQiIzFRUnFykZLB0f/EABYBAQEBAAAAAAAAAAAAAAAAAAQCA//EABwRAAICAwEBAAAAAAAAAAAAAAECABEDBBJBUf/aAAwDAQACEQMRAD8AYTWaHmHA8MvpHOPT8glnUzR2lUY7I51TyjgJwG4BYYCBAHZ3I2PWGT2Uz8xtojBh6ZfJJkuy9uCFS0KRYQfGUImUcOV+S1Ni5x73S7mrqFzVNKWudlTLcd/nJWnZt8AeqdwEt/U1qEldx1FACScQMpaJSrW1gGXTQ2oXEwDMBCuoRXbtix9mgWhU/9k=",
+      "source_files": [
+        "done/IMG-20261202-WA0007.jpg"
+      ],
+      "image_hashes": [
+        "4d893881cb6955a5bf493abc0ce51db23154a974cb7db8aad6460adb3358e1af"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "58bb081be77f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The Dance Club",
+      "category": "Film",
+      "organiser": null,
+      "description": "A Swedish drama-comedy film by Lisa Langseth about a dance club, screened at the 31st European Union Film Festival.",
+      "details": null,
+      "date": "2026-12-02",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6596d6d16be5.jpg",
+      "thumb": "thumbs/6596d6d16be5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGQABAQEAAwAAAAAAAAAAAAAAAAMEAgUG/8QAKBAAAgEDAgUDBQAAAAAAAAAAAQIDAAQRBSESMUFRYRMVsTJxkdHh/8QAGQEAAQUAAAAAAAAAAAAAAAAAAwABAgQF/8QAHxEAAgEEAgMAAAAAAAAAAAAAAAECAxESIiExQZGh/9oADAMBAAIRAxEAPwDlZ6ak9pDKlmJAyDLEHc9etWGkEHIsFz9j+6rHqS2tz6FuFMEZZQoO3M/z81b3O7lhjZI1V9iygeTkfFBlF5PZ+xKPBBLCAAh7eMMDuMcqV2ReInikVVdgCQF4t8d80rOlmpPf6Ojzltp2IEeOWUF1DfSpAJFaEtrlQAbnPgoB8UpRalepFuz8kDfCGEYDHLdT3pSlUZO7uEXR/9k=",
+      "source_files": [
+        "done/IMG-20261202-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "6596d6d16be5a19ed4342b165bdfcfc2b0280238bec4c9892e422d7775bfd220"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "769b291525cf",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Stormskerry Maja",
+      "category": "Film",
+      "organiser": null,
+      "description": "A Finnish drama by Tiina Lymi following Maja and Janne on the remote island of Stormskerry, where Maja endures war, imprisonment and hardship over the years.",
+      "details": null,
+      "date": "2026-12-02",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Part of the 31st European Union Film Festival.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/8e5a29e52d09.jpg",
+      "thumb": "thumbs/8e5a29e52d09.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAEDBAX/xAApEAACAgEDAgMJAAAAAAAAAAABAgADBAUREiFRIjFBExQjMkKBkaHB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQMEBf/EAB4RAAIDAAEFAAAAAAAAAAAAAAABAgMRBBIhM0KR/9oADAMBAAIRAxEAPwCRiYlh+Fjow9OjeUlcKnfdcavt9U5uPqYpq4qQW8upmizKbghqI+XrJXCa9n9GdESrVKUqyEVECgoCQO+5idjOs05LUGQlXPgDsamfb7hhEtpbVa3uJwwLoy1sAllvh6A+yU/yH0u1gye8+A+hrAP5ERMh32JbodKNXG2RWO1YH7MRE1+N4ogP/9k=",
+      "source_files": [
+        "done/IMG-20261202-WA0010.jpg",
+        "done/IMG-20261202-WA0014.jpg"
+      ],
+      "image_hashes": [
+        "8e5a29e52d097c1ee9e4fa214565d04bbdab43b4d5eb60a4dec67399f2949ae7",
+        "37cb2b2037c48b6e9bd0d2a6a6b8a1012f4bbd154f409bb258b664b5fac66f02"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "a6a1dac3035e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Nasty",
+      "category": "Film",
+      "organiser": null,
+      "description": "Nasty is a Romanian documentary by Tudor Giurgiu, Cristian Pascariu and Tudor D. Popescu, screened as part of the 31st EUFF.",
+      "details": null,
+      "date": "2026-12-02",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Instituto Cervantes",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Poster rating: PG 13+. Running time 103 minutes.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/dddfa66c6917.jpg",
+      "thumb": "thumbs/dddfa66c6917.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAMEAgX/xAAkEAACAgICAQMFAAAAAAAAAAABAgADBBESIQUUInExUWGRof/EABgBAAIDAAAAAAAAAAAAAAAAAAQFAAED/8QAHREAAgICAwEAAAAAAAAAAAAAAAECAxEhBBMzQf/aAAwDAQACEQMRAD8Ahi+kbHqBrrZ+I5brJJMqpwuytdPR1sVnqZ8iyn1WQMbitIJCOo9o6lMcraDrWgnEJ8GDThJtvLN1CvWWR8nWqXoFVQCgPtHX1MT1s3KwabEW2lWbgDsUqw/ZIiF0t9aB2tmPC8ZRbhVueYNi7bTnRPxOk8VXT0t1vX5ERFNl1kZvD+lGXyw1kVj7Vgf0xERtxvKJD//Z",
+      "source_files": [
+        "done/IMG-20261202-WA0011.jpg"
+      ],
+      "image_hashes": [
+        "dddfa66c6917ee10d28ec12ec40505fe1c1d2bf56e6cc6414ff5fdd6203a277d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "b1a07f7f17a6",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Winter at the Lawns",
+      "category": "Festivals",
+      "organiser": "Embassy of the Kingdom of Belgium",
+      "description": "A winter event with the Evara stall (Stall No. 39) at the Belgian Ambassador's Residence in New Delhi.",
+      "details": null,
+      "date": "2026-12-05",
+      "end_date": null,
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "venue": "Belgian Ambassador's Residence, 50N, Shantipath, Chanakyapuri, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry from Gate No. 1, Nyay Marg.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/7d6cbe23e320.jpg",
+      "thumb": "thumbs/7d6cbe23e320.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAtABQDASIAAhEBAxEB/8QAGgAAAwADAQAAAAAAAAAAAAAAAAMGAQIFBP/EACkQAAEDAwIFAwUAAAAAAAAAAAEAAhEDEiEEMQUGQVGRExRhFiKBsfD/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8ADy5omzDqsDeSl/T+kMumrj+7KooUKTqbnvaMnJ7rajRpEuBba4na4nCKomDy3pX5mp5hC75ADnNGzXEDyhVR+nn278YL8Z3wExgh465StK4elUaXNBD+piMBNYWEyKjHW7w5BeV8iq+7e4/tCKpuqvPyUKDkt47oWAxVZ9xBJg5WBx/RXOPrMk/Ci73RFxjtKxK1AtTx3Rda48FCiySdyT+UKhf/2Q==",
+      "source_files": [
+        "done/IMG-20261202-WA0012.jpg"
+      ],
+      "image_hashes": [
+        "7d6cbe23e320a29df2092df1ca16596ce6a82ea22feaaa1ba4d807ed49b3062a"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "ada7f168f911",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "Knock, knock! My Brain Is Open",
+      "category": "Talks",
+      "organiser": "Red House",
+      "description": "A lecture-workshop on networking and nomadism of a most eccentric kind, based on Paul Erdős, possibly the wildest and most collaborative mathematician of all time.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "19:30",
+      "end_time": "20:30",
+      "venue": null,
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "Venue not stated on poster. Registration by email to redhousedelhi@gmail.com. Special Hungarian F&B included. Presented in collaboration with Liszt Institute Hungarian Cultural Centre Delhi.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2123bedb4ab5.jpg",
+      "thumb": "thumbs/2123bedb4ab5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMEBQb/xAAoEAABAwIDCAMBAAAAAAAAAAABAAIDBBESITETIjIzQVFhgXGCsfD/xAAYAQACAwAAAAAAAAAAAAAAAAACBAADBf/EAB4RAAIBAwUAAAAAAAAAAAAAAAABEQIDYQQTFDFB/9oADAMBAAIRAxEAPwBL6aPbRxQPMri27joAevpLDQRwBXVa+EVUcodjLcWMjFw30+RbRWZlbK0FjgBkWlp6eUtVZlzI1TqH6jIPbnk2yFsooi1pB790KbOQuTgwdRU1c0gx1MhDTibd53T4T6eqqmi+2kJcbnfOarZec7+7KRByvZ/Vc+jPJ7qypByqJh9yhRChCDJ//9k=",
+      "source_files": [
+        "done/IMG-20261202-WA0013.jpg"
+      ],
+      "image_hashes": [
+        "2123bedb4ab5b69605905a12b83f6b7a5f029f2cd026d35ba47b7317956d1e4c"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-02"
     }
   ]
 }
