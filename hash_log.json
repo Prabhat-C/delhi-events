@@ -1857,14 +1857,14 @@
   "2cf4f132b150042cd5a1453a21c61be03c42c0d88292adc6360a3d37db559270": {
     "file": "Screenshot 2026-11-23 at 12.27.04 AM.png",
     "outcome": "published",
-    "event_id": "e320fc3d42af",
+    "event_id": "6dd381cc43c7",
     "title": "12th India International Dance and Music Festival",
     "processed": "2026-11-23"
   },
   "c812caf406a062abea25e8c4b33b7002fc7e416223e6d12c3fc4c0c40dc6af6a": {
     "file": "Screenshot 2026-11-23 at 12.27.13 AM.png",
     "outcome": "published",
-    "event_id": "e320fc3d42af",
+    "event_id": "6dd381cc43c7",
     "title": "12th India International Dance and Music Festival",
     "processed": "2026-11-23"
   },
@@ -2501,14 +2501,14 @@
   "19f9e15c94537d560e5b314b31dbc10dbaa1ee65294e312b53ba748b708c966f": {
     "file": "Screenshot 2026-11-30 at 9.52.30 PM.png",
     "outcome": "published",
-    "event_id": "e320fc3d42af",
+    "event_id": "6dd381cc43c7",
     "title": "12th India International Dance & Music Festival",
     "processed": "2026-11-30"
   },
   "ab28064da4555892b6db1dd690ef1f02891e6a7abe7fece324f2cb313c6ee545": {
     "file": "Screenshot 2026-11-30 at 9.52.53 PM.png",
     "outcome": "published",
-    "event_id": "e320fc3d42af",
+    "event_id": "6dd381cc43c7",
     "title": "12th India International Dance & Music Festival",
     "processed": "2026-11-30"
   },
@@ -2742,5 +2742,145 @@
     "event_id": "ada7f168f911",
     "title": "Knock, knock! My Brain Is Open",
     "processed": "2026-12-02"
+  },
+  "719a83b76704c3a75f627fddd82ddcc040f7d25eaf65e1ee69c45babc5e7f69a": {
+    "file": "IMG-20261203-WA0000.jpg",
+    "outcome": "published",
+    "event_id": "b1a07f7f17a6",
+    "title": "MAJNUN & Winter at the Lawns",
+    "processed": "2026-12-03"
+  },
+  "2f8f28478530b92937559b009df5c2ace0c467406c56207e2051d836dca15786": {
+    "file": "IMG-20261203-WA0001.jpg",
+    "outcome": "expired",
+    "event_id": null,
+    "title": "No Regrets and Hence Proven",
+    "processed": "2026-12-03"
+  },
+  "59d0e715a192ffd2e0d91875ef37bfb9c23ea3d458a23efbb2f0cffd3deb8920": {
+    "file": "IMG-20261203-WA0002.jpg",
+    "outcome": "held",
+    "event_id": "a21d81a36aab",
+    "title": "In-Rhythm: Bice Lazzari and Nasreen Mohamedi",
+    "processed": "2026-12-03"
+  },
+  "49cb6dd6335e406e75ea972f01dcf9479b47403e327fd6e9e16bc4b5a99643c7": {
+    "file": "IMG-20261203-WA0003.jpg",
+    "outcome": "published",
+    "event_id": "301fdc594cb4",
+    "title": "Monsieur Doumani",
+    "processed": "2026-12-03"
+  },
+  "360abf48c3e3260c58457218e123b33d481314029cfa530c4824dfaeaa474a7f": {
+    "file": "IMG-20261203-WA0004.jpg",
+    "outcome": "published",
+    "event_id": "301fdc594cb4",
+    "title": "Monsieur Doumani",
+    "processed": "2026-12-03"
+  },
+  "fdaf4f589967e849a388ac0af2f3e693c9f564de6ab489a8c10dd63fc4aa3840": {
+    "file": "IMG-20261203-WA0005.jpg",
+    "outcome": "published",
+    "event_id": "809f360ac32b",
+    "title": "IHC Morning Ragas: Flute Recital by Paramananda Roy",
+    "processed": "2026-12-03"
+  },
+  "872bdff377a157208e0005890cd34751fd9bc3616c7b9cf70288fa53466891d7": {
+    "file": "IMG-20261203-WA0006.jpg",
+    "outcome": "published",
+    "event_id": "e83298dd756d",
+    "title": "Australian Film Showcase",
+    "processed": "2026-12-03"
+  },
+  "2f9d5c57bbd01c2a5aae1168e648d295809d0d6844732a3c4d329f31e3d48e59": {
+    "file": "IMG-20261203-WA0007.jpg",
+    "outcome": "published",
+    "event_id": "202bf917c2fc",
+    "title": "Public Lecture and Panel Discussion on International Day of Persons with Disabilities",
+    "processed": "2026-12-03"
+  },
+  "19a0c15a52a51dcffe7af71c67c124912c36220951053759720113e207b16efc": {
+    "file": "IMG-20261203-WA0008.jpg",
+    "outcome": "published",
+    "event_id": "f531b9510e7b",
+    "title": "No Ghosts on Good Street",
+    "processed": "2026-12-03"
+  },
+  "2ed3cd498003a2fb1ac1cd8b1d7d33509efe91d67858f70d5e5baa2e2187e5e9": {
+    "file": "IMG-20261203-WA0009.jpg",
+    "outcome": "published",
+    "event_id": "0db6e17f677a",
+    "title": "The Richest Woman in the World",
+    "processed": "2026-12-03"
+  },
+  "7152b1cb685218b28d0937bda0096ae135e4f7520e019e2848b0aca78b6c0a95": {
+    "file": "IMG-20261203-WA0010.jpg",
+    "outcome": "published",
+    "event_id": "69a04331d8b0",
+    "title": "Launch of Yuri and the City by Jerry Pinto",
+    "processed": "2026-12-03"
+  },
+  "dc2388796b7a7a52b9a0f5ab4df058af90481e0ef919f6fc72f431df2ed09d65": {
+    "file": "IMG-20261203-WA0011.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "7f720b60c6cf",
+    "title": "AFD Cine-Club: Winter in Sokcho",
+    "processed": "2026-12-03"
+  },
+  "e936342eacfb174d754cd0c4c274e80bd2f0fd4fff68c97bbd88357fd2a0a48f": {
+    "file": "IMG-20261203-WA0012.jpg",
+    "outcome": "published",
+    "event_id": "6926fbed200d",
+    "title": "Book Launch and Panel Discussion on Rabinal Achi",
+    "processed": "2026-12-03"
+  },
+  "ac6aaa6c7d7175781f674ab620d9c231972e8a05304bae7243df2bc67748d4eb": {
+    "file": "IMG-20261203-WA0013.jpg",
+    "outcome": "published",
+    "event_id": "218ea425d36d",
+    "title": "A Boat in the Garden",
+    "processed": "2026-12-03"
+  },
+  "fcd74a80765412a2082fe8e845bbd37cfec367a17a41789de23b27de0fc3599e": {
+    "file": "IMG-20261203-WA0014.jpg",
+    "outcome": "published",
+    "event_id": "be9c7d99d5d4",
+    "title": "Mommy Blue",
+    "processed": "2026-12-03"
+  },
+  "d174e994b43a99ced6aabf9cb5c180626b4421cb4b2941887d9aecec2fab56c3": {
+    "file": "IMG-20261203-WA0015.jpg",
+    "outcome": "published",
+    "event_id": "970e0ae59938",
+    "title": "Ahaetuki: The Grace of a Master",
+    "processed": "2026-12-03"
+  },
+  "19225f3223338cf1fbe60228ef4faa21f14231f71c60908c36dbc3c64a9d68ca": {
+    "file": "IMG_20261203_040717.jpg",
+    "outcome": "published",
+    "event_id": "6dd381cc43c7",
+    "title": "12th India International Dance & Music Festival",
+    "processed": "2026-12-03"
+  },
+  "fe2f0263081c2def826054cc6ea903709ce19726ac0e555fe83ae6315cb8b294": {
+    "file": "IMG_20261203_040731.jpg",
+    "outcome": "published",
+    "event_id": "6dd381cc43c7",
+    "title": "12th India International Dance & Music Festival",
+    "processed": "2026-12-03"
+  },
+  "04f29de08270e7be8e28583bd579ac9a88eff81ed81cce6616949bb5327c89a8": {
+    "file": "IMG_20261203_040758.jpg",
+    "outcome": "published",
+    "event_id": "6dd381cc43c7",
+    "title": "12th India International Dance & Music Festival",
+    "processed": "2026-12-03"
+  },
+  "8eaade953c346fffea1325b661f69d8312aad9dddfa2bc1e99bf0581dc19e024": {
+    "file": "IMG_20261203_041058.jpg",
+    "outcome": "held",
+    "event_id": "758ceeef6259",
+    "title": "NCPA Connections India - Delhi Festival: Opening Day",
+    "processed": "2026-12-03"
   }
 }

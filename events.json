@@ -5457,12 +5457,15 @@
       "thumb": "thumbs/2ab1b3c1699b.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGQABAQEAAwAAAAAAAAAAAAAAAAIDAQQG/8QAJBAAAQQBAgYDAAAAAAAAAAAAAQACAxExIUESIjJRYXGBkeH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/APSRta1o3J76oGinB16m7Gy5tzWXtSuNvLbeEDwojTXXkjAIo37ARXL1C+yKTC+XUEivKoSnpAP3+LJpJaLJVYwmUYSGyM/KLGRx4snCIVH/2Q==",
       "source_files": [
-        "done/IMG-20261121-WA0034.jpg"
+        "done/IMG-20261121-WA0034.jpg",
+        "done/IMG-20261203-WA0012.jpg"
       ],
       "image_hashes": [
-        "2ab1b3c1699b66ae6141aac1e3eac4517765cc26110fce071f41376ff6213d6e"
+        "2ab1b3c1699b66ae6141aac1e3eac4517765cc26110fce071f41376ff6213d6e",
+        "e936342eacfb174d754cd0c4c274e80bd2f0fd4fff68c97bbd88357fd2a0a48f"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -5788,49 +5791,6 @@
       ],
       "rung": "haiku-low",
       "added": "2026-11-22"
-    },
-    {
-      "id": "e320fc3d42af",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "12th India International Dance and Music Festival",
-      "category": "Festivals",
-      "organiser": "Indian Council for Cultural Relations (ICCR)",
-      "description": "An international dance and music festival with folk, dance and music groups from countries including Georgia, Kazakhstan, Sri Lanka, the UK, Vietnam and Indonesia. The programme opens with an inaugural ceremony on 4 December.",
-      "details": "Get ready for a spectacular celebration of cultures, traditions and artistic expressions at the 12th India International Dance and Music Festival, organised by the Indian Council for Cultural Relations (ICCR).\nBringing together artists from 13 countries, the festival will celebrate the richness and diversity of global cultures through captivating dance performances and musical traditions.",
-      "date": "2026-12-04",
-      "end_date": "2026-12-06",
-      "start_time": "17:30",
-      "end_time": null,
-      "venue": "Central Park, Connaught Place, New Delhi",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "Free entry. Programme subject to change; scan the QR code on the programme for updates.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/2cf4f132b150.jpg",
-      "thumb": "thumbs/2cf4f132b150.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAABQAGAgP/xAArEAABAwMDAgMJAAAAAAAAAAABAAIDBBESISIxBVEyQWEUJDNxgZGx0fD/xAAWAQEBAQAAAAAAAAAAAAAAAAACBAH/xAAaEQADAQEBAQAAAAAAAAAAAAAAAQIREiET/9oADAMBAAIRAxEAPwAZkfuLbOvccYa/dLUlKI+nSnxOnxZxxe5/WqPpox7G0tncNoOGYt+U+7F3SPihoJG8G/Clt+l2vlYZOcYyWCl7VrQ6pfvHz7+qk0Np6c0srMWRybQLXN73Ts3UaZtE2Js2TjuJtx2Hr5arKs8X92UePoEqia9ZJ28wVmqKKRwcIpSbam45UifIKW8yL60f/9k=",
-      "source_files": [
-        "done/Screenshot 2026-11-23 at 12.27.04 AM.png",
-        "done/Screenshot 2026-11-23 at 12.27.13 AM.png",
-        "done/Screenshot 2026-11-30 at 9.52.30 PM.png",
-        "done/Screenshot 2026-11-30 at 9.52.53 PM.png"
-      ],
-      "image_hashes": [
-        "2cf4f132b150042cd5a1453a21c61be03c42c0d88292adc6360a3d37db559270",
-        "c812caf406a062abea25e8c4b33b7002fc7e416223e6d12c3fc4c0c40dc6af6a",
-        "19f9e15c94537d560e5b314b31dbc10dbaa1ee65294e312b53ba748b708c966f",
-        "ab28064da4555892b6db1dd690ef1f02891e6a7abe7fece324f2cb313c6ee545"
-      ],
-      "source_labels": [
-        "poster",
-        "text_caption",
-        "poster",
-        "text_caption"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-11-23"
     },
     {
       "id": "b7951a024135",
@@ -8693,12 +8653,15 @@
       "thumb": "thumbs/1bf88e5ce665.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYCAwQB/8QAJRAAAgICAQIGAwAAAAAAAAAAAQIAAwQREgUhExQiMUFhUXGx/8QAGQEAAgMBAAAAAAAAAAAAAAAAAQIAAwQF/8QAGhEAAwEBAQEAAAAAAAAAAAAAAAIRARIDUf/aAAwDAQACEQMRAD8AYr+q41NrVcyLFOj6Cf5LcS45FIspsDISQCwO4sZudX5lslQ3FmJAC7Pf8zbhdWx68Vab2sqIYkgJse8d8XFoPPtm1YMasGG1II+oTJVm4dS6OZS2zvfMQldwfhvgmpdxQLs9vqG/FPySP0JVOTNTtwk68G0RqEjCQJ//2Q==",
       "source_files": [
-        "done/IMG-20261202-WA0004.jpg"
+        "done/IMG-20261202-WA0004.jpg",
+        "done/IMG-20261203-WA0011.jpg"
       ],
       "image_hashes": [
-        "1bf88e5ce665a07bba67c9fa427c5a5ab36e83de76a22a2ac93d109593554288"
+        "1bf88e5ce665a07bba67c9fa427c5a5ab36e83de76a22a2ac93d109593554288",
+        "dc2388796b7a7a52b9a0f5ab4df058af90481e0ef919f6fc72f431df2ed09d65"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -8900,12 +8863,15 @@
       "thumb": "thumbs/7d6cbe23e320.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAtABQDASIAAhEBAxEB/8QAGgAAAwADAQAAAAAAAAAAAAAAAAMGAQIFBP/EACkQAAEDAwIFAwUAAAAAAAAAAAEAAhEDEiEEMQUGQVGRExRhFiKBsfD/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8ADy5omzDqsDeSl/T+kMumrj+7KooUKTqbnvaMnJ7rajRpEuBba4na4nCKomDy3pX5mp5hC75ADnNGzXEDyhVR+nn278YL8Z3wExgh465StK4elUaXNBD+piMBNYWEyKjHW7w5BeV8iq+7e4/tCKpuqvPyUKDkt47oWAxVZ9xBJg5WBx/RXOPrMk/Ci73RFxjtKxK1AtTx3Rda48FCiySdyT+UKhf/2Q==",
       "source_files": [
-        "done/IMG-20261202-WA0012.jpg"
+        "done/IMG-20261202-WA0012.jpg",
+        "done/IMG-20261203-WA0000.jpg"
       ],
       "image_hashes": [
-        "7d6cbe23e320a29df2092df1ca16596ce6a82ea22feaaa1ba4d807ed49b3062a"
+        "7d6cbe23e320a29df2092df1ca16596ce6a82ea22feaaa1ba4d807ed49b3062a",
+        "719a83b76704c3a75f627fddd82ddcc040f7d25eaf65e1ee69c45babc5e7f69a"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -8944,6 +8910,469 @@
       ],
       "rung": "sonnet-medium",
       "added": "2026-12-02"
+    },
+    {
+      "id": "a21d81a36aab",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "In-Rhythm: Bice Lazzari and Nasreen Mohamedi",
+      "category": "Art",
+      "organiser": null,
+      "description": "An art exhibition featuring the works of Bice Lazzari and Nasreen Mohamedi.",
+      "details": null,
+      "date": null,
+      "end_date": "2026-12-22",
+      "start_time": "10:30",
+      "end_time": null,
+      "venue": "Kiran Nadar Museum of Art, Saket",
+      "registration_link": null,
+      "confidence": "medium",
+      "notes": "Exhibition runs until 22 Dec; start date not stated. Hours: Tue-Fri 10:30-19:00, Sat-Sun 10:30-21:00.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/59d0e715a192.jpg",
+      "thumb": "thumbs/59d0e715a192.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAYFBP/EACQQAAEEAgIABwEAAAAAAAAAAAEAAgMRBCEFEkFRUmFxgZHB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwDOx8trYGNMT6DdkC9/q3+GlE2F2aCAHkC/r3UkxzOgBZevNUXCPLeLdXrdQvaDXfk8dDlyCSQu7VWii5oJpcePo0mRpPYEnYvwRISTDpUPDThmEGFt3If4iILSJaDVEfCIiQ//2Q==",
+      "source_files": [
+        "done/IMG-20261203-WA0002.jpg"
+      ],
+      "image_hashes": [
+        "59d0e715a192ffd2e0d91875ef37bfb9c23ea3d458a23efbb2f0cffd3deb8920"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "301fdc594cb4",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Monsieur Doumani",
+      "category": "Music",
+      "organiser": "High Commission of the Republic of Cyprus",
+      "description": "A Cyprus folk fusion concert by the band Monsieur Doumani, featuring tzouras, trombone, flute and acoustic guitar with electronics and loops.",
+      "details": null,
+      "date": "2026-12-07",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry. First-come, first-served seating.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/49cb6dd6335e.jpg",
+      "thumb": "thumbs/49cb6dd6335e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQFBgH/xAAlEAACAgIBAwMFAAAAAAAAAAABAgMRABIhBTFRE0FxBAZhYrH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGBEBAQEBAQAAAAAAAAAAAAAAAAECETH/2gAMAwEAAhEDEQA/AKeuzrHKkMTr6jWWBBNcgr8XRyWF4Z/qunAlhMGe1PySK88+Mr+4ELkbR7AK2oU05Yc32J1H4zG00jiGqAJKxIVTZ7HhvP8AO+TMzPjR2kZtecZ5G2y2eDeMoVD1GNZwdXZJUsAglbBItSR7EDMuPpDKYx6oWBC1lWYk7fqeL9sYwPjoYGUxgKSQvHOMYwKv/9k=",
+      "source_files": [
+        "done/IMG-20261203-WA0003.jpg",
+        "done/IMG-20261203-WA0004.jpg"
+      ],
+      "image_hashes": [
+        "49cb6dd6335e406e75ea972f01dcf9479b47403e327fd6e9e16bc4b5a99643c7",
+        "360abf48c3e3260c58457218e123b33d481314029cfa530c4824dfaeaa474a7f"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "809f360ac32b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "IHC Morning Ragas: Flute Recital by Paramananda Roy",
+      "category": "Music",
+      "organiser": "India Habitat Centre and ITC Sangeet Research Academy",
+      "description": "A flute recital by Paramananda Roy, accompanied by Ashis Paul on tabla.",
+      "details": null,
+      "date": "2026-12-13",
+      "end_date": null,
+      "start_time": "10:30",
+      "end_time": null,
+      "venue": "Amphitheatre, India Habitat Centre",
+      "registration_link": "https://www.indiahabitat.org",
+      "confidence": "high",
+      "notes": "Entry free.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/fdaf4f589967.jpg",
+      "thumb": "thumbs/fdaf4f589967.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAAAAQGAgMF/8QAJRAAAgIBAwMEAwAAAAAAAAAAAQIAAxEEEiEFMVETIkHRQmFx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABgRAQADAQAAAAAAAAAAAAAAAAABERJB/9oADAMBAAIRAxEAPwCxdQ1NehRXtY7XbaoUMSSeewixr1CmrYwJ/J2GBOb1DUr1B/SdtqI+9QDjPjP95k7TOLtKGKqCvEnUXnp0nUrtTJwWY5bnIz+ommpgF4IHPwYjCunQ1i133WZY5Pu7yWmovrrVEuYKBgDA+oiYqZpbewyb37+F+oiIXJv/2Q==",
+      "source_files": [
+        "done/IMG-20261203-WA0005.jpg"
+      ],
+      "image_hashes": [
+        "fdaf4f589967e849a388ac0af2f3e693c9f564de6ab489a8c10dd63fc4aa3840"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "e83298dd756d",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Australian Film Showcase",
+      "category": "Film",
+      "organiser": "G'Day-Namaste",
+      "description": "A showcase of contemporary Australian cinema, with screenings of Strictly Ballroom, The Sapphires, The Dish, Memoir of a Snail and My Melbourne.",
+      "details": null,
+      "date": "2026-12-09",
+      "end_date": "2026-12-11",
+      "start_time": null,
+      "end_time": null,
+      "venue": "PVR ICON, DLF Promenade, Vasant Kunj, Auditorium 1",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Screenings: Strictly Ballroom 9 Dec 6 PM; The Sapphires 10 Dec 3 PM; The Dish 10 Dec 6 PM; Memoir of a Snail 11 Dec 3 PM; My Melbourne 11 Dec 6 PM. Free entry, limited seating, first come, first served.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/872bdff377a1.jpg",
+      "thumb": "thumbs/872bdff377a1.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCAwQG/8QAKRAAAgECBAQGAwAAAAAAAAAAAQIDABEEBSFBEiIxURMUM1NywZHw8f/EABcBAQEBAQAAAAAAAAAAAAAAAAACAQP/xAAaEQEBAAIDAAAAAAAAAAAAAAAAEQESITGB/9oADAMBAAIRAxEAPwDrZHUKymQKxHfpWLL4PKM4bEcanYtfXvWOTOkSR1kjCc5AJvrUUzfeaNYwWCjie9/x+61y246VD0EMLg3B3opfh8xV0Ngpsdr9qKeDNiMiwcrsZDMSzE6nqaqGSYSS3itKRxXW7X1P8pvL6qfL6qr2fkPur2ymKsNk+GhjKoZbE35jRTFelFZckf/Z",
+      "source_files": [
+        "done/IMG-20261203-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "872bdff377a157208e0005890cd34751fd9bc3616c7b9cf70288fa53466891d7"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "202bf917c2fc",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Public Lecture and Panel Discussion on International Day of Persons with Disabilities",
+      "category": "Talks",
+      "organiser": "Department of Physical Medicine and Rehabilitation, AIIMS New Delhi",
+      "description": "A public lecture and panel discussion on disability, covering introduction to disability, rights of persons with disability, government schemes, UDID and accessibility initiatives at AIIMS.",
+      "details": null,
+      "date": "2026-12-03",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": "17:00",
+      "venue": "J.L. Auditorium, AIIMS, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry free, no registration required. Please take your seat by 3:15 PM. Live streamed on YouTube AIIMS Channel. Tea after the lecture. Parking at Multi Level Underground Parking near Masjid Moth Campus, AIIMS.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2f9d5c57bbd0.jpg",
+      "thumb": "thumbs/2f9d5c57bbd0.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGgAAAwADAQAAAAAAAAAAAAAAAAIDAQQFBv/EACUQAAIBBAEDBAMAAAAAAAAAAAECAAMEESESIkFhEzEygVKR8P/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/APTGktJccc7JyzbMRQCfiv2cSzMWbQOfIigMjEbaSqroOkdIXxCZXS+x+4RDlWRcVbvPrOA/Ic2yO41qbFvyL4Gd/wB3j1mJQgk4kqOnUjRhTFbKxe2pMjXleqSxbLHY8Qj8m/I/uEaI/9k=",
+      "source_files": [
+        "done/IMG-20261203-WA0007.jpg"
+      ],
+      "image_hashes": [
+        "2f9d5c57bbd01c2a5aae1168e648d295809d0d6844732a3c4d329f31e3d48e59"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "f531b9510e7b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "No Ghosts on Good Street",
+      "category": "Film",
+      "organiser": null,
+      "description": "A Polish drama by Emi Buchwald, screened at the 31st EUFF.",
+      "details": null,
+      "date": "2026-12-03",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Followed by Q&A. Runtime 90 minutes, PG 16+.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/19a0c15a52a5.jpg",
+      "thumb": "thumbs/19a0c15a52a5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQFAv/EACUQAAICAgEDAwUAAAAAAAAAAAECAAMEEQUSE2EhMYEzQUKRof/EABcBAAMBAAAAAAAAAAAAAAAAAAEDBQD/xAAhEQACAgECBwAAAAAAAAAAAAAAAQIDEQQTISIzQWFx4f/aAAwDAQACEQMRAD8AkpPHdmsOil+kdWw3v8TvfHKfpID5DyHPvrrz8psQoEDEVlfbXiRVXuSRYx15jtmpzUXKXHz8F82MmnylVdWQgqRVUoD6fMTYzszBpsrW6lXbtg7FCuP2TuJqW9tdwkePx2O+PWxVtuoLasI9SIbhMdtg2XAH8e4SIiRbLpxm8MJNzA6cmsD7Vgf0xES1pejH0Bn/2Q==",
+      "source_files": [
+        "done/IMG-20261203-WA0008.jpg"
+      ],
+      "image_hashes": [
+        "19a0c15a52a51dcffe7af71c67c124912c36220951053759720113e207b16efc"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "0db6e17f677a",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The Richest Woman in the World",
+      "category": "Film",
+      "organiser": null,
+      "description": "A French drama-comedy by Thierry Klifa, screened at the 31st EUFF.",
+      "details": null,
+      "date": "2026-12-03",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Runtime 121 minutes, PG 16+.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2ed3cd498003.jpg",
+      "thumb": "thumbs/2ed3cd498003.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAMEBQL/xAAoEAACAQMDAgUFAAAAAAAAAAABAgMABBEFEjETIRUlNGGBQVFjocH/xAAXAQADAQAAAAAAAAAAAAAAAAACAwUE/8QAHxEAAgIBBAMAAAAAAAAAAAAAAAECEQMEEyFBM3GR/9oADAMBAAIRAxEAPwCpCdO6Kb0UvtG7Ibn68VJ5euD0oxnjIeoZBbPqk6x+n6h2lOAPb2rRuobOaFCZ2DImACQO3NZpqdvl/RihF9mVq0SQ3KrEoVSgOB80rY1G7sIZ1SaFHbYO4gVx8EkUqhgb243yIZVttMje2jdeqDIoJKyYGSPtXXhKbdpmk/RpSomTNNSdPsKyjrXa7QfjH9pSlXNL4Y+gGf/Z",
+      "source_files": [
+        "done/IMG-20261203-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "2ed3cd498003a2fb1ac1cd8b1d7d33509efe91d67858f70d5e5baa2e2187e5e9"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "69a04331d8b0",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Launch of Yuri and the City by Jerry Pinto",
+      "category": "Literature",
+      "organiser": "Speaking Tiger Books",
+      "description": "Book launch of Yuri and the City by Jerry Pinto, with the author in conversation with Omair Ahmad.",
+      "details": null,
+      "date": "2026-12-03",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Seminar Halls I and II, Kamaladevi Complex, India International Centre, Lodhi Estate, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "RSVP to Tanu Dogra at socialtanu@gmail.com. Tea at 6:30 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/7152b1cb6852.jpg",
+      "thumb": "thumbs/7152b1cb6852.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMCBQYE/8QAJRAAAQMEAgEEAwAAAAAAAAAAAQACAwQREjEFIUEUNDVRU3GR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAZEQADAQEBAAAAAAAAAAAAAAAAAREhAhL/2gAMAwEAAhEDEQA/ANe64Z0O/wCpMsRmaGuBIvfVky5EpJc619WNlmOTe011QHEmzyLh/Y60q5VJbNB6Us6zy/aEcT8XTX/GPKE9MQlG+OVxIecr6B0qqbhZpeSnlc6MQyPz8k6+l20nuSrIaR48EomljMNOyLEjAYjXaE5Cko//2Q==",
+      "source_files": [
+        "done/IMG-20261203-WA0010.jpg"
+      ],
+      "image_hashes": [
+        "7152b1cb685218b28d0937bda0096ae135e4f7520e019e2848b0aca78b6c0a95"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "218ea425d36d",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "A Boat in the Garden",
+      "category": "Film",
+      "organiser": "Bachpan with SIFFCY",
+      "description": "An animated family drama by Jean-Francois Laguionie, screened at the 31st EUFF.",
+      "details": null,
+      "date": "2026-12-03",
+      "end_date": null,
+      "start_time": "10:00",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Runtime 75 minutes, PG 13+.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/ac6aaa6c7d71.jpg",
+      "thumb": "thumbs/ac6aaa6c7d71.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMEBQEC/8QAJhAAAgEEAQMDBQAAAAAAAAAAAQIDAAQFESESMVEyQWETgZGx0f/EABgBAAMBAQAAAAAAAAAAAAAAAAECBQME/8QAHxEAAgIBBAMAAAAAAAAAAAAAAAECAxEEEyJBM3GR/9oADAMBAAIRAxEAPwDzaWUE1rFILYPteWIPJ9/epRj4gdi0T8H+12PI2VrNOIV61Mh0E7a3xr4pJkorqExPCQreotwO9ZuGW+T+isystEkN0qxqFHQDoeeaVsZK9sYLgJLCrt0DkQI4+xJ3Suuhvbj2BlS3xqyW0TxmVS6hmKycE68VI2M0rD685OvT19/ilKi2X2KTw+wlDMjV0g8RgfulKVb0vhj6FZ//2Q==",
+      "source_files": [
+        "done/IMG-20261203-WA0013.jpg"
+      ],
+      "image_hashes": [
+        "ac6aaa6c7d7175781f674ab620d9c231972e8a05304bae7243df2bc67748d4eb"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "be9c7d99d5d4",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Mommy Blue",
+      "category": "Film",
+      "organiser": "Liszt Institute - Hungarian Cultural Centre Delhi",
+      "description": "A Hungarian drama by Bernadette Mayer, screened at the 31st EUFF.",
+      "details": null,
+      "date": "2026-12-03",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Liszt Institute - Hungarian Cultural Centre Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Runtime 96 minutes, PG 13+.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/fcd74a807654.jpg",
+      "thumb": "thumbs/fcd74a807654.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAABQABAgME/8QAKhAAAgEDAwIDCQAAAAAAAAAAAQIDAAQRBRIhE3EUMVEiI1JhgZGhscH/xAAYAQADAQEAAAAAAAAAAAAAAAABAgQAA//EAB8RAAICAQQDAAAAAAAAAAAAAAABAgMREhMhoTFR0f/aAAwDAQACEQMRAD8A5W9natbxMbcOSgJO8jmthbWQI9xGD85PL80gbiCyhks0faI2ZFyecZrz3t1BDcnEUbI4wyhcZ70jplJ8Sff0UJ1SGOG4VY0VAUBIHrk1U1qEGm9ZfEMqPsHstMykDsFP7qqmltVrIMB1tpDSwxy9VTvAblMkfXNZfSrppS5lj9OEIofe44DNjvV1H+NvvXLatUm1Po3kS1kEXSA+YjH9qo7cTyST3qqmqGiCj6Af/9k=",
+      "source_files": [
+        "done/IMG-20261203-WA0014.jpg"
+      ],
+      "image_hashes": [
+        "fcd74a80765412a2082fe8e845bbd37cfec367a17a41789de23b27de0fc3599e"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "970e0ae59938",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Ahaetuki: The Grace of a Master",
+      "category": "Dance",
+      "organiser": "Ruchi Saini",
+      "description": "A Kathak evening dedicated to Late Guru Munna Shukla Ji, featuring the Kathak documentary Sabak directed by Ruchi Saini, followed by Kathak offerings by Ruchi Saini and students.",
+      "details": null,
+      "date": "2026-12-03",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "CD Deshmukh Auditorium, India International Centre (IIC), 40, Max Mueller Marg, New Delhi - 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d174e994b43a.jpg",
+      "thumb": "thumbs/d174e994b43a.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMCBAUG/8QAIxAAAQQBAwQDAAAAAAAAAAAAAQACAxEhEjFBIjIzUWGBkv/EABYBAQEBAAAAAAAAAAAAAAAAAAEAA//EABYRAQEBAAAAAAAAAAAAAAAAAAABE//aAAwDAQACEQMRAD8A6h3SC/OBe6TBO+Y6XsIBvI4V14aGG842SYrDqcKbx8IKV1hCYQEKCs+cX5GY5tRMzXVpkjv1az5u37S2bhYaVvnGsJXEZlZ+ghUUK1pyj//Z",
+      "source_files": [
+        "done/IMG-20261203-WA0015.jpg"
+      ],
+      "image_hashes": [
+        "d174e994b43a99ced6aabf9cb5c180626b4421cb4b2941887d9aecec2fab56c3"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "6dd381cc43c7",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "12th India International Dance & Music Festival",
+      "category": "Festivals",
+      "organiser": "Indian Council for Cultural Relations (ICCR)",
+      "description": "A multi-country dance and music festival with inaugural ceremony and performances by international groups from countries including Georgia, Kazakhstan, Sri Lanka, Vietnam, UK, Maldives, Slovakia, Mongolia, Algeria, Indonesia, Cameroon, Russia and Iraq.",
+      "details": "Get ready for a spectacular celebration of cultures, traditions and artistic expressions at the 12th India International Dance and Music Festival, organised by the Indian Council for Cultural Relations (ICCR).\nBringing together artists from 13 countries, the festival will celebrate the richness and diversity of global cultures through captivating dance performances and musical traditions.",
+      "date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "start_time": "17:30",
+      "end_time": null,
+      "venue": "Central Park, Connaught Place, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Programme subject to change. Programme updates available by scanning the QR code on the programme. Free entry. Programme subject to change; scan the QR code on the programme for updates.",
+      "recurrence": "Daily at 5:30 PM, 4 to 6 December 2026",
+      "recurring": true,
+      "poster": "posters/19225f322333.jpg",
+      "thumb": "thumbs/19225f322333.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAgABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAMEAgEF/8QAIxAAAgIBBAICAwAAAAAAAAAAAQIAEQMEEhMhMUFRU2GB0f/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAaEQEAAwEBAQAAAAAAAAAAAAABAAIRITHB/9oADAMBAAIRAxEAPwDwSOTJSKa9DzNZcb7bKULJsCcwvx5VerC+YzUZUyLtRCpB+Kl9zkZ9i0yKFpsQY/JJhFwgaD37HLoZKNKpa2ugCLNyg1uZiQ1Dvd1cl0+TCgPNjLk+PxG8+k+k/qv7I20vuMCidkhPcJsYgwveov0T3CaNIus//9k=",
+      "source_files": [
+        "done/IMG_20261203_040717.jpg",
+        "done/IMG_20261203_040731.jpg",
+        "done/IMG_20261203_040758.jpg",
+        "done/Screenshot 2026-11-23 at 12.27.04 AM.png",
+        "done/Screenshot 2026-11-23 at 12.27.13 AM.png",
+        "done/Screenshot 2026-11-30 at 9.52.30 PM.png",
+        "done/Screenshot 2026-11-30 at 9.52.53 PM.png"
+      ],
+      "image_hashes": [
+        "19225f3223338cf1fbe60228ef4faa21f14231f71c60908c36dbc3c64a9d68ca",
+        "fe2f0263081c2def826054cc6ea903709ce19726ac0e555fe83ae6315cb8b294",
+        "04f29de08270e7be8e28583bd579ac9a88eff81ed81cce6616949bb5327c89a8",
+        "2cf4f132b150042cd5a1453a21c61be03c42c0d88292adc6360a3d37db559270",
+        "c812caf406a062abea25e8c4b33b7002fc7e416223e6d12c3fc4c0c40dc6af6a",
+        "19f9e15c94537d560e5b314b31dbc10dbaa1ee65294e312b53ba748b708c966f",
+        "ab28064da4555892b6db1dd690ef1f02891e6a7abe7fece324f2cb313c6ee545"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption",
+        "other",
+        "poster",
+        "text_caption",
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-23"
+    },
+    {
+      "id": "758ceeef6259",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "NCPA Connections India - Delhi Festival: Opening Day",
+      "category": "Theatre",
+      "organiser": "NCPA",
+      "description": "A youth theatre festival of 8 plays over 4 days, giving young theatre enthusiasts a stage. The opening day features No Regrets by Shiv Nadar School Faridabad and Hence Proven by Aagaaz Theatre Trust.",
+      "details": "Dilli walon, NCPA Connections India – Delhi Festival in partnership with British Council is officially here!\nBringing a dedicated platform for young theatre enthusiasts to take center stage.\n\n8 plays. 4 days. One stage for our brightest young thespians.\n\nJoin us for the first day and witness the opening shows!\n\nNO REGRETS\nPerformed by Shiv Nadar School Faridabad\n5 pm\n\nHENCE PROVEN\nPerformed by Aagaaz Theatre Trust\n7:30 pm\n\nOnline bookings is now full, but you might still make it to the show!\n\nLimited seats will be available on-the-spot at the venue. Please arrive at least 30 minutes before the show to check availability.\n\nSubject to availability. First come, first served!\n\nVenue: British Council, Delhi",
+      "date": null,
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "British Council, Delhi",
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "Online bookings are full. Limited seats available on the spot, first come first served; arrive at least 30 minutes before the show. Event date is not visible in the screenshot. Shows: No Regrets at 17:00, Hence Proven at 19:30.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/8eaade953c34.jpg",
+      "thumb": "thumbs/8eaade953c34.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAfABQDASIAAhEBAxEB/8QAGQAAAQUAAAAAAAAAAAAAAAAAAAECAwQF/8QAJBAAAgIBAgYDAQAAAAAAAAAAAQIAEQMEIQUjMUFRYRKRo+H/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDK4bqNImiVc+Ml1ZjYQGXBxHh4rlfmswsJ5fWt/MUv7H3/ACIiLUMr6jK6ClZyQK7XCMIFmEonwgnFt8uvaBDDzfsCGAXj2UHfvHMQvVFF+oFYncwispu/MIH/2Q==",
+      "source_files": [
+        "done/IMG_20261203_041058.jpg"
+      ],
+      "image_hashes": [
+        "8eaade953c346fffea1325b661f69d8312aad9dddfa2bc1e99bf0581dc19e024"
+      ],
+      "source_labels": [
+        "text_caption"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-03"
     }
   ]
 }
