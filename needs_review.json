@@ -1,21 +1,6 @@
 {
   "review": [
     {
-      "id": "680035f40945",
-      "status": "published",
-      "title": "Dark Patterns: The Hidden Traps of Online Buying",
-      "date": "2026-12-02",
-      "confidence": "high",
-      "reasons": [
-        "no poster"
-      ],
-      "poster": "posters/41afc5397fdf.jpg",
-      "thumb": "thumbs/41afc5397fdf.jpg",
-      "source_files": [
-        "done/IMG-20261202-WA0006.jpg"
-      ]
-    },
-    {
       "id": "ada7f168f911",
       "status": "held",
       "title": "Knock, knock! My Brain Is Open",
