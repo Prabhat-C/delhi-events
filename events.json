@@ -8913,7 +8913,7 @@
     },
     {
       "id": "ada7f168f911",
-      "status": "held",
+      "status": "published",
       "grouping_uncertain": false,
       "title": "Knock, knock! My Brain Is Open",
       "category": "Talks",
@@ -8924,7 +8924,7 @@
       "end_date": null,
       "start_time": "19:30",
       "end_time": "20:30",
-      "venue": null,
+      "venue": "Hungarian cultural centre, Delhi",
       "registration_link": null,
       "confidence": "low",
       "notes": "Venue not stated on poster. Registration by email to redhousedelhi@gmail.com. Special Hungarian F&B included. Presented in collaboration with Liszt Institute Hungarian Cultural Centre Delhi.",

@@ -1,20 +1,3 @@
 {
-  "review": [
-    {
-      "id": "ada7f168f911",
-      "status": "held",
-      "title": "Knock, knock! My Brain Is Open",
-      "date": "2026-12-11",
-      "confidence": "low",
-      "reasons": [
-        "confidence is low",
-        "venue missing"
-      ],
-      "poster": "posters/2123bedb4ab5.jpg",
-      "thumb": "thumbs/2123bedb4ab5.jpg",
-      "source_files": [
-        "done/IMG-20261202-WA0013.jpg"
-      ]
-    }
-  ]
+  "review": []
 }
