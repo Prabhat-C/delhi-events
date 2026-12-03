@@ -9153,40 +9153,6 @@
       "added": "2026-12-03"
     },
     {
-      "id": "69a04331d8b0",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "Launch of Yuri and the City by Jerry Pinto",
-      "category": "Literature",
-      "organiser": "Speaking Tiger Books",
-      "description": "Book launch of Yuri and the City by Jerry Pinto, with the author in conversation with Omair Ahmad.",
-      "details": null,
-      "date": "2026-12-03",
-      "end_date": null,
-      "start_time": "19:00",
-      "end_time": null,
-      "venue": "Seminar Halls I and II, Kamaladevi Complex, India International Centre, Lodhi Estate, New Delhi 110003",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "RSVP to Tanu Dogra at socialtanu@gmail.com. Tea at 6:30 PM.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/7152b1cb6852.jpg",
-      "thumb": "thumbs/7152b1cb6852.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMCBQYE/8QAJRAAAQMEAgEEAwAAAAAAAAAAAQACAwQREjEFIUEUNDVRU3GR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAL/xAAZEQADAQEBAAAAAAAAAAAAAAAAAREhAhL/2gAMAwEAAhEDEQA/ANe64Z0O/wCpMsRmaGuBIvfVky5EpJc619WNlmOTe011QHEmzyLh/Y60q5VJbNB6Us6zy/aEcT8XTX/GPKE9MQlG+OVxIecr6B0qqbhZpeSnlc6MQyPz8k6+l20nuSrIaR48EomljMNOyLEjAYjXaE5Cko//2Q==",
-      "source_files": [
-        "done/IMG-20261203-WA0010.jpg"
-      ],
-      "image_hashes": [
-        "7152b1cb685218b28d0937bda0096ae135e4f7520e019e2848b0aca78b6c0a95"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-03"
-    },
-    {
       "id": "218ea425d36d",
       "status": "published",
       "grouping_uncertain": false,
