@@ -9484,6 +9484,40 @@
       ],
       "rung": "haiku-medium",
       "added": "2026-12-03"
+    },
+    {
+      "id": "bfaa7836e8bd",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Miracle in Antarctica: The Forgotten Story of Dakshin Gangotri",
+      "category": "Film",
+      "organiser": "Hamsagatha Foundation",
+      "description": "A film by Santosh Saligram about the forgotten story of Dakshin Gangotri. Dr. Harsh K. Gupta, Dr. K. J. Mathew and Dr. Ashok Hanjura are featured.",
+      "details": null,
+      "date": "2026-12-04",
+      "end_date": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "venue": "National Physical Laboratory",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/9ff148188d40.jpg",
+      "thumb": "thumbs/9ff148188d40.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAkABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBAEF/8QAJBAAAQMDBAEFAAAAAAAAAAAAAQACEQMSQQQhMTJxExRhgeH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAAWH/2gAMAwEAAhEDEQA/APdc4jrHOUJJ5iFnrUy6pc27nHj9UfTqOBFz8Z4+VvJrBoa02i4guzAhF1nQTzG8ogle0A7iQs2ldXax/uHhxPXed8/S07EbgHykNwAghpTUdRB1FpqSevCKxFBWACJhLQERVEgYEBERFf/Z",
+      "source_files": [
+        "done/IMG-20261203-WA0021.jpg"
+      ],
+      "image_hashes": [
+        "9ff148188d40c75a4227ad24c773a14fae5062f216fa11ab77a84bcaa096cd33"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-03"
     }
   ]
 }
