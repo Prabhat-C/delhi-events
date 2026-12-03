@@ -1,20 +1,3 @@
 {
-  "review": [
-    {
-      "id": "a21d81a36aab",
-      "status": "held",
-      "title": "In-Rhythm: Bice Lazzari and Nasreen Mohamedi",
-      "date": null,
-      "confidence": "medium",
-      "reasons": [
-        "date missing or not YYYY-MM-DD: None",
-        "confidence is medium"
-      ],
-      "poster": "posters/59d0e715a192.jpg",
-      "thumb": "thumbs/59d0e715a192.jpg",
-      "source_files": [
-        "done/IMG-20261203-WA0002.jpg"
-      ]
-    }
-  ]
+  "review": []
 }
