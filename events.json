@@ -9518,6 +9518,361 @@
       ],
       "rung": "haiku-medium",
       "added": "2026-12-03"
+    },
+    {
+      "id": "09e27a71f641",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Quotes from the Earth: an Environmental Film Festival",
+      "category": "Film",
+      "organiser": "Toxics Link, India International Centre",
+      "description": "An environmental film festival screening films on climate change, biodiversity, pollution, conservation and environmental justice across two days.",
+      "details": null,
+      "date": "2026-12-04",
+      "end_date": "2026-12-05",
+      "start_time": null,
+      "end_time": null,
+      "venue": "IIC, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Day 1 (4 Dec) registration from 09:15, inaugural 09:45 to 11:00 am, high tea 11:00 to 11:30 am, screenings from 11:30 am to about 4:00 pm with a lunch break. Day 2 (5 Dec) screenings run 10:00 am to 6:30 pm with a lunch break and vote of thanks at 5:50 pm. Foreign language films have English subtitles.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/742a9d30faac.jpg",
+      "thumb": "thumbs/742a9d30faac.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAECBAUGA//EACkQAAIBAgQFAwUAAAAAAAAAAAECAwARBBIhMQUTFEFxIkJRYYGhsfD/xAAXAQEBAQEAAAAAAAAAAAAAAAABAgME/8QAHREAAgIBBQAAAAAAAAAAAAAAAAECESEDEkFRUv/aAAwDAQACEQMRAD8A0U7zIF5SoEtcuzCw/vmoxxE8LqvUQyO2yEjX8CuPF4GXBMqrIY47FMutjVXE7Yq0OWSSUZSREAGXXW/baudZs3UqaTNEpjiFmDozeoi5axP1oqQDoNx5oowRngpZeOdNgYyqc2d9FXW33/VOkwTrIGweG6cmxMgmsvb21aQ7nyaeatQpVYOVuyNNxCKJ8uYEje9FKu7eaKh6T9DvXR//2Q==",
+      "source_files": [
+        "done/IMG-20261204-WA0000.jpg",
+        "done/IMG-20261204-WA0001.jpg",
+        "done/IMG-20261204-WA0002.jpg"
+      ],
+      "image_hashes": [
+        "742a9d30faac94b33d5728adcfdb8079b78aa3d53e635037fa1c26f86401297c",
+        "7bb2b51b31d387ec5039f5087277158d6a81c2684b8dc3f6ca8c7f8d1cbcaab7",
+        "2f9a489d629af37dca3a9a040f10c5ceda15395b972b2e4a62c1a3755b4b2df4"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "d5bc42d6686c",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "हंस साहित्योत्सव 2026: छोटे-छोटे ताजमहल चौखटें तोड़तीं आवाज़ें",
+      "category": "Literature",
+      "organiser": "Hans",
+      "description": "Inaugural session of the Hans Sahityotsav 2026 Aawaz Teri Hai series, featuring Savitri Hooda, Mandeep Punia and Sharad Babarao Argade, moderated by Geetashree.",
+      "details": null,
+      "date": "2026-12-04",
+      "end_date": null,
+      "start_time": "11:30",
+      "end_time": "13:00",
+      "venue": "Jawahar Bhawan, Dr. Rajendra Prasad Road, Windsor Place, New Delhi (nearest metro: Central Secretariat)",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6c7b5f475dac.jpg",
+      "thumb": "thumbs/6c7b5f475dac.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAEDBAUCBv/EACEQAAICAQMFAQAAAAAAAAAAAAECAxEABBIxISIzQVFx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwEC/8QAGhEAAgMBAQAAAAAAAAAAAAAAAAECESETFP/aAAwDAQACEQMRAD8A9FphtsmMhdo+fMkQq5YRbar2PeZ2knEUiySKWfYFJBx6aZYo50fdIsjFqNCr54wE0sFaYtTpdOktDcOnWsMbTsaEcdKBQHNYZezJ5705QQx9sjKWHJvJnOlEDGOi5U13e8sQ+I5ZTjAg7dsSVLDGhWSSFG2gmqamrrhltvI/7hmLEUsP/9k=",
+      "source_files": [
+        "done/IMG-20261204-WA0004.jpg"
+      ],
+      "image_hashes": [
+        "6c7b5f475dac093eeae490b0c260d51a78120ab0cbe64267f871f39a7bd906e0"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "5e3dc9b86a1f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "हंस साहित्योत्सव 2026: नयनों में सारी रात युवा कविता का स्वप्न (सत्र-2)",
+      "category": "Literature",
+      "organiser": "Hans",
+      "description": "Session 2 of the Hans Sahityotsav 2026 Aawaz Teri Hai series on young poetry, with Jyoti Shobha, Vihag Vaibhav, Joshna Banerjee and Ketan Yadav, moderated by Asad Zaidi.",
+      "details": null,
+      "date": "2026-12-04",
+      "end_date": null,
+      "start_time": "15:15",
+      "end_time": "16:30",
+      "venue": "Jawahar Bhawan, Dr. Rajendra Prasad Road, Windsor Place, New Delhi (nearest metro: Central Secretariat)",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/04b42c78a4b0.jpg",
+      "thumb": "thumbs/04b42c78a4b0.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAEDBAUG/8QAJRAAAgICAQIGAwAAAAAAAAAAAQIAAwQREiFxIjEyM0FRYYHR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwEC/8QAGxEAAwEBAAMAAAAAAAAAAAAAAAERIQMSFFH/2gAMAwEAAhEDEQA/AOmo4CldhB0H1FQBplfj4iT5g+co4rvXi445LYCeLnR2F/ss1WayifAuMUBRiSCSe5gLMEe6VMjGx0tKoh0Pswhl2WDIbi2h8QlXVmvWu0SCuuziLDxAIIPyTJEOOKkqKqVV+YYnfXtNBfZ/USeuGk7WWqRGe9Ivc2JYuj+Nwkret+8Jnxf0RdGf/9k=",
+      "source_files": [
+        "done/IMG-20261204-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "04b42c78a4b09495602d0290ef3bb8c08a56bb5140e2c768160e0fb6efe021d9"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "bc7172bdb947",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "हंस साहित्योत्सव 2026: कांटे की बात आलोचना की नई कसौटियां (सत्र-3)",
+      "category": "Literature",
+      "organiser": "Hans",
+      "description": "Session 3 of the Hans Sahityotsav 2026 Aawaz Teri Hai series on new criteria in criticism, with Supriya Pathak, Ankit Narwal, Ashish Mishra and Vandana, moderated by Mahesh Darpan.",
+      "details": null,
+      "date": "2026-12-04",
+      "end_date": null,
+      "start_time": "16:45",
+      "end_time": "18:00",
+      "venue": "Jawahar Bhawan, Dr. Rajendra Prasad Road, Windsor Place, New Delhi (nearest metro: Central Secretariat)",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/1fd361ed04e7.jpg",
+      "thumb": "thumbs/1fd361ed04e7.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQBAwIFBv/EACYQAAIBAwMDBAMAAAAAAAAAAAECAwAEERIxQRMhcSIyM0JRUmH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAQL/xAAcEQADAQACAwAAAAAAAAAAAAAAAREhAxIUMVH/2gAMAwEAAhEDEQA/AOntwnRX0rkDO1RANSsHG5O4HPFa+ykdLM9QFlSInWOwJ/WnomjCrISyZwO57EnigSmCPdEJ7aBJSqIcD8mii7kkFw2lsDiiquVmvGu0pe2j1PomKPo06ic852p2KdUtYkeQSOu5zjxTg+E+KxX30avtsrkiQg0InYyJIuD/ADNFX/d/NFZ6v6IuRn//2Q==",
+      "source_files": [
+        "done/IMG-20261204-WA0007.jpg"
+      ],
+      "image_hashes": [
+        "1fd361ed04e72457f408a5b3b630638b471ec6314deb0e3f920d98e8834987c5"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "6715c2049452",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "34th Quarterly Baithak: Legends of Tomorrow",
+      "category": "Music",
+      "organiser": "Pracheen Kala Kendra",
+      "description": "The 34th Quarterly Baithak under the Legends of Tomorrow series, with a vocal recital by A. Mandakini, a Bharatnatyam performance by Vid. Priya Venkataraman and a Triveni ensemble by the Mishra Brothers of Kashi.",
+      "details": null,
+      "date": "2026-12-04",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, 205 Tansen Marg, Mandi House, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "All are cordially invited.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6e0543218f1a.jpg",
+      "thumb": "thumbs/6e0543218f1a.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAQCAwYFB//EACkQAAEDAgUDAwUAAAAAAAAAAAECAxEABAUSEyExFUFRJDIzU5GhwdH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAZEQEBAQADAAAAAAAAAAAAAAAAEQESITH/2gAMAwEAAhEDEQA/AO+1hdspw6ljbhM7QyiKk3hlprKSuztYgwNJP4q8IfSpWXgmZ571UtkC/bd1srh5BHI8UbrQ6ZYNjKbRhR8lpP8AKKa0pJOed6Kh0WQ4+F/G8d+CtMVEPB6+ByAhIUEmAR27+awDePYoHEeue9w5VNOvY9iS0hKriRP00j9UcZ4bW7QTBhtMT2FFeedSupKg7BUZMJG5+1FNUx//2Q==",
+      "source_files": [
+        "done/IMG-20261204-WA0008.jpg"
+      ],
+      "image_hashes": [
+        "6e0543218f1ae6056af50cbb6bc289ec27b28f1b7fb90ec6b8dcfb5b3c73de38"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "ed6a29fdb695",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Book Discussion: On the World Stage: My Years in Diplomacy",
+      "category": "Literature",
+      "organiser": "India Foundation",
+      "description": "A book discussion on Ruchira Kamboj's On the World Stage: My Years in Diplomacy, moderated by Alok Bansal, with panelists Rami Desai, H.E. Mahishini Colonne and Indrani Bagchi.",
+      "details": null,
+      "date": "2026-12-04",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Gulmohar Hall, India Habitat Centre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Event is open to all. Entry on first come, first serve basis.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d066051fca16.jpg",
+      "thumb": "thumbs/d066051fca16.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAMGAQIF/8QAJxAAAgIBBAEBCQAAAAAAAAAAAQIAAxEEEiExBsEzQUJRYXFywtH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQMC/8QAIREAAQEHBQAAAAAAAAAAAAAAABICAxMUUVKxEUFhkfD/2gAMAwEAAhEDEQA/AG3eN1g+0tbA+FFHrFjxoN09o/IL/ZS6hxU5wuV6Ytu4+2BiKr1W44QVMR7lZj+sSWaFYz67Bwm8aDHi8nHHCiEq61XYCB3zzn1hGlmgoz67BkOlmVVgSOxF2A01s9SGx1HCAgbvpmQqdTcSay8tpuWen1N9qFrNIajnABcHI+cJCQgs1Lc+7P/Z",
+      "source_files": [
+        "done/IMG-20261204-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "d066051fca169bb3331c856a5454d6f344dbe487bd547fc387bac0eb18c8000e"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "984e40649fe8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Zejtune",
+      "category": "Film",
+      "organiser": "EUFF - European Union Film Festival",
+      "description": "Mar, who wants to sell inherited farmland in Malta, meets Nenu, a folk troubadour whose songs awaken emotions she has long buried. Directed by Alex Camilleri.",
+      "details": null,
+      "date": "2026-12-04",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Liszt Institute - Hungarian Cultural Centre Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Drama, 108 minutes, PG 13+, Malta.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/0aa8bdbfab01.jpg",
+      "thumb": "thumbs/0aa8bdbfab01.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBQEE/8QAJhAAAgEDAwMEAwAAAAAAAAAAAQIDAAQRBRIhEzFRBiIyYYGCwf/EABgBAAMBAQAAAAAAAAAAAAAAAAIDBQEE/8QAHxEAAgICAQUAAAAAAAAAAAAAAQIAAxEhBCIzQXGR/9oADAMBAAIRAxEAPwCu3gtmtomMEbkoMsSe9TENorAdCEH7btS6mgsy0Nt7WimK+TtzWde3MUeoLcwJuUthueWGOQPrxSGRsnqP2aEyJ3Vo1iulWNQo2AkL+aVsakumLcAXAQPsHDPJkD9Rild9DEVrncWRPDbaSstsjiYjqDd8AcZHmqR6fKSMUueM8ZWlKiPfYHO/MLJEjrQxdoPEY/tKUq5xeyvqAZ//2Q==",
+      "source_files": [
+        "done/IMG-20261204-WA0012.jpg",
+        "done/IMG-20261204-WA0013.jpg"
+      ],
+      "image_hashes": [
+        "0aa8bdbfab0194ef1274b332f1aa916cdd93a47a4be9d317b5f16ca1496bce4d",
+        "d82728d1968c591894c1260f8170c3bd87323fa4485cff9fcf908136b595dadf"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "dba7fb941e8b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Integrated Brain Health Summit 2026",
+      "category": "Talks",
+      "organiser": "SocioScript",
+      "description": "A summit on brain health covering prevention, early detection, caregiving, the brain economy and creativity, with panel discussions, art corners, hands-on workshops and a World Café.",
+      "details": "Integrated Brain Health Summit 2026\nConvened by SocioScript\nWelcome Address by Rajinder K Dhamija, Chair, National Brain Health Task Force, and Director, IHBAS\nFollowed by Panel Discussions, additional activities like art corners, hands-on creative workshops, a World Café on caregiving and Morning Brain Boosts of music and movement.\n04-05 Dec 2026\n10:00 am-05:00 pm\nSeminar Rooms 1,2,3\nOPEN TO ALL",
+      "date": "2026-12-04",
+      "end_date": "2026-12-05",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "venue": "IIC, New Delhi, Seminar Rooms 1, 2, 3",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/8d0a7c671092.jpg",
+      "thumb": "thumbs/8d0a7c671092.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAMF/8QAJBAAAgEDAgYDAAAAAAAAAAAAAQIDAAQhERMFEjFBUXEiQmH/xAAVAQEBAAAAAAAAAAAAAAAAAAADAv/EABgRAAMBAQAAAAAAAAAAAAAAAAABAiEx/9oADAMBAAIRAxEAPwDZjuI9qHSxnwoB0hGcVeARyIzgJFqzfB4wGGe9TivItmJSHyo+o8e6pDfx8r6bmXPbpn3VsNGfxFFE6gvCTyDog8mlOI3cZuAdZDqvcDGT+0pZ4FT0/9k=",
+      "source_files": [
+        "done/IMG-20261204-WA0014.jpg",
+        "done/IMG_20261204_042318.jpg"
+      ],
+      "image_hashes": [
+        "8d0a7c671092f68024ae8d978c2e817ab13914c76aa1b6fc917c1282bf72bcf9",
+        "212714084b3be563114d5466ff0651872124ef442541e4bbec85022ae43e7224"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "ab472a59f15f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Still / Goa: A Place in its People",
+      "category": "Art",
+      "organiser": "Camões Centro Cultural Português",
+      "description": "A solo show by Inês Gonsalves, curated by Sonia Rodrigues Sabharwal, with a Goa exhibition curated by Leandré D'Souza.",
+      "details": "at @camoes_novadeli Portuguese Cultural Centre in New Delhi (4 Panchsheel Marg, Chanakyapuri, New Delhi)\nCompulsory RSVP: Harpreet Singh +91 9811438843",
+      "date": "2026-12-04",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Camões - Portuguese Cultural Centre, 4 Panchsheel Marg, Chanakyapuri, New Delhi 110021",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Compulsory RSVP to Harpreet Singh, +91 9811438843.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/45d693809400.jpg",
+      "thumb": "thumbs/45d693809400.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgb/xAAlEAABAwIFBAMAAAAAAAAAAAABAAIDBBETISIxgQVBUXESIzL/xAAVAQEBAAAAAAAAAAAAAAAAAAABAP/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDrJnFhHxiDgd0sudGNMJfcdyh0gJsZLcqeCvglmnYJD9LgCScjcdkFc5rctI28IUj66AOtiDi6EhMKSVm0Qv7CipOm1jKiRzqTDa8b4gOd7+VQf2OUxCJfQVZdcREj2ELaFRP/2Q==",
+      "source_files": [
+        "done/IMG-20261204-WA0015.jpg",
+        "done/IMG-20261204-WA0016.jpg"
+      ],
+      "image_hashes": [
+        "45d6938094000de964de49070a6d0c95797173f81f55562b66ab4b69a297134d",
+        "2a32ec1444661fe2844819f71d24ac52b40c8bb7e1d92ea5bd6da2b67f0b6aff"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "3b61450781e4",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "Inaugural Ceremony",
+      "category": "Festivals",
+      "organiser": null,
+      "description": "Inaugural ceremony programme featuring international folk performances: Gori Women's Choir from Georgia, Altyn Orda Folk Ensemble and Jezz Acoustic Band from Kazakhstan, Elnny Kumar and Team Distant from Botswana, and Folk Ceylonia from Sri Lanka.",
+      "details": null,
+      "date": "2026-12-04",
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue": null,
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/bd4e5f56bb2e.jpg",
+      "thumb": "thumbs/bd4e5f56bb2e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMEBQb/xAAnEAABBAECAwkAAAAAAAAAAAABAAIDBAUREwYxNRIhQVFhcXOx4f/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAaEQEBAQEAAwAAAAAAAAAAAAABAgARITGR/9oADAMBAAIRAxEAPwC3p46o7HxStrRSPka0hsnfoPfROix0O40SUanZ8SB+J2M6TW9ImqQwkuCbqeMX27KZ1lajf2o6rC0sDuZHPXyQjirqjfib9lCtMSnXv12iKokDf//Z",
+      "source_files": [
+        "done/IMG-20261204-WA0019.jpg"
+      ],
+      "image_hashes": [
+        "bd4e5f56bb2e5cab802bdcfa8a3f20955ccaa08a3c7e13e270d8eee1a4f4c680"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-04"
     }
   ]
 }
