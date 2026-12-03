@@ -9407,6 +9407,74 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-03"
+    },
+    {
+      "id": "e2e235f79fc8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The Proposal",
+      "category": "Theatre",
+      "organiser": "Navmanchan Theatre group",
+      "description": "A staging of Anton Chekhov's play The Proposal, with cast Manav, Vyakhya and Vedansh, directed by Abhishek Sharma.",
+      "details": null,
+      "date": "2026-12-06",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Studio Safdar, Shadipur, Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Nearest parking is at Shadipur Metro station. All are welcome.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/3d84c49e5f36.jpg",
+      "thumb": "thumbs/3d84c49e5f36.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAMBBAUCBv/EACMQAAICAgEEAgMAAAAAAAAAAAECAxEAEgQTITFBUYEFFCL/xAAWAQEBAQAAAAAAAAAAAAAAAAADBAL/xAAaEQACAgMAAAAAAAAAAAAAAAAAAQIRAyEx/9oADAMBAAIRAxEAPwD0NdKlllZ9iSpP8/XbE7xi7kN37fGxwT/vPK0m8OppLyePIOTHLIsaCPVSlDuPkZmEdWOmkZB/HzWaKkejeGavf4wyg3RZYqt7BipFHXziHaEcd4Yo5EDLVi+2cszITTH7xXImdYmINEDzk2O+BpJkR8fpxhS7NXs4ZX4U8jQnZtjt5PfDKRD/2Q==",
+      "source_files": [
+        "done/IMG-20261203-WA0019.jpg"
+      ],
+      "image_hashes": [
+        "3d84c49e5f364d572fb4b7138a015195042512937dd8b288c8e49214a0104e9d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "b530ad7d8cf8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "নীরবতা নিরাপদ নয় (Nirabota Nirapod Noy)",
+      "category": "Theatre",
+      "organiser": "Chittaranjan Park Bangiya Samaj",
+      "description": "A Bengali theatre production inspired by the world of Sukumar Ray's Abol Tabol.",
+      "details": null,
+      "date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Bangiya Samaj Mancha",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/27440947f093.jpg",
+      "thumb": "thumbs/27440947f093.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAEDBAUC/8QAKRAAAgEDAwIEBwAAAAAAAAAAAQIDAAQRBSFBEjEUYZGxE0JxcqHR8P/EABgBAAIDAAAAAAAAAAAAAAAAAAMEAQIF/8QAGhEAAwEBAQEAAAAAAAAAAAAAAAERAiESMf/aAAwDAQACEQMRAD8Al0W0Edv8cdLSuc4bhauo0U6unVE6mQod+zcisp7Yyxwwln2ADoh5+nO3pXXhoYo1fTpnPV8ykdORyc8jB9KzfSjo/tN6tMy9tzZ3UkOSwByp8qKu3sEl3MJkAcMo3Xtnmii53mdGEr2l2DRbmKRZGvMrkkKuRgnmkdGuCsixXcah2OVUHY+X5pu1wXI8ZcAZ7Bhj2pEzgbXlwD9w/VSo+sTmviJV0uSIYklEjndmDMM/2KKIGmCHquZpDnu5BPtRQWul60f/2Q==",
+      "source_files": [
+        "done/IMG-20261203-WA0020.jpg"
+      ],
+      "image_hashes": [
+        "27440947f093446113e3f9b76a9e386e49c578fc3cc33375d785ee96d9b7e44d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-03"
     }
   ]
 }
