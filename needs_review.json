@@ -15,23 +15,6 @@
       "source_files": [
         "done/IMG-20261203-WA0002.jpg"
       ]
-    },
-    {
-      "id": "758ceeef6259",
-      "status": "held",
-      "title": "NCPA Connections India - Delhi Festival: Opening Day",
-      "date": null,
-      "confidence": "low",
-      "reasons": [
-        "date missing or not YYYY-MM-DD: None",
-        "confidence is low",
-        "no poster"
-      ],
-      "poster": "posters/8eaade953c34.jpg",
-      "thumb": "thumbs/8eaade953c34.jpg",
-      "source_files": [
-        "done/IMG_20261203_041058.jpg"
-      ]
     }
   ]
 }
