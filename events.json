@@ -9373,6 +9373,40 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-03"
+    },
+    {
+      "id": "a78ece0d61d5",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Ceramic Fest 2026",
+      "category": "Art",
+      "organiser": "Delhi Blue Pottery Trust",
+      "description": "A ceramics festival promoting clay as an art form, encouraging experimentation and supporting artists who are expanding the language and possibilities of clay in contemporary art.",
+      "details": null,
+      "date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "start_time": "11:00",
+      "end_time": "19:00",
+      "venue": "Triveni Kala Sangam",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/f7c11cdc2fdb.jpg",
+      "thumb": "thumbs/f7c11cdc2fdb.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAECAwQG/8QAJBAAAgIBAgUFAAAAAAAAAAAAAQIAEQMSIRMiMUFRBAVxgZH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgD/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AOkBvIw4l7Dl8Ru6Y61uFvyZhxivc878RQCtV3sdvqbuXNiKq/XYle0mzDLqKuri1OoeRCGLEuBNCkkXe8JKlT48LOxNBz1Mfp1TAGrIrM35Lx1gYjISc4uwfiEnCDP/2Q==",
+      "source_files": [
+        "done/fetch.jpeg"
+      ],
+      "image_hashes": [
+        "f7c11cdc2fdba7fff99effed28e9c4148d0bb57c38d4ce6774b0fe1ceefd9f8a"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
     }
   ]
 }
