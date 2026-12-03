@@ -9339,6 +9339,40 @@
       ],
       "rung": "sonnet-medium",
       "added": "2026-12-03"
+    },
+    {
+      "id": "ef8296964138",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Reel Magic - Looking Back With Nostalgia: Mahal (1949) 35mm Screening",
+      "category": "Film",
+      "organiser": "IHC 35mm Film Club",
+      "description": "A screening of the 1949 Hindi film Mahal, written and directed by Kamal Amrohi, shown on 35mm as part of a celebration of the club's own 35mm projectors. The event marks 28 years of the Habitat film journey.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "The Stein Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry free. Limited seating, first come first served. Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/0a6d488b92ab.jpg",
+      "thumb": "thumbs/0a6d488b92ab.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUCAf/EACUQAAICAgAFBAMAAAAAAAAAAAECAAMEEQUSEyEiMUFRYWNxof/EABcBAAMBAAAAAAAAAAAAAAAAAAACAwH/xAAZEQEAAwEBAAAAAAAAAAAAAAAAARExAiH/2gAMAwEAAhEDEQA/ALddqcjq91Z3+Qdpuq+tSRZeh+DsACQMMpblVJ0qDWz8pArHzLVnD8UOAuKhX3OtEfyS1WuW7CjEFGDjXqDv3ic6NWMAlChEPfQGogSd8T8fhfSyarOuTyOG1y+vf9yva3mvip39REIan5OVYL3Xx0p0O0REeiv/2Q==",
+      "source_files": [
+        "done/IMG-20261203-WA0018.jpg"
+      ],
+      "image_hashes": [
+        "0a6d488b92ab8ba00e76ee8c559a4ec6d8a4358f395f583a6d3f8026b568f8eb"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-03"
     }
   ]
 }
