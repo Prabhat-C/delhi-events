@@ -8969,15 +8969,24 @@
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQFBgH/xAAlEAACAgIBAwMFAAAAAAAAAAABAgMRABIhBTFRE0FxBAZhYrH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGBEBAQEBAQAAAAAAAAAAAAAAAAECETH/2gAMAwEAAhEDEQA/AKeuzrHKkMTr6jWWBBNcgr8XRyWF4Z/qunAlhMGe1PySK88+Mr+4ELkbR7AK2oU05Yc32J1H4zG00jiGqAJKxIVTZ7HhvP8AO+TMzPjR2kZtecZ5G2y2eDeMoVD1GNZwdXZJUsAglbBItSR7EDMuPpDKYx6oWBC1lWYk7fqeL9sYwPjoYGUxgKSQvHOMYwKv/9k=",
       "source_files": [
         "done/IMG-20261203-WA0003.jpg",
-        "done/IMG-20261203-WA0004.jpg"
+        "done/IMG-20261203-WA0004.jpg",
+        "done/_Triveni Auditorium - 7 Dec. Experience the vibrant sounds of Cyprus with Monsieur Doumani, the .jpg",
+        "done/939354249_18392706325235018_3260670578265039418_n.jpg",
+        "done/940245040_18392706334235018_3021334924707693102_n.jpg"
       ],
       "image_hashes": [
         "49cb6dd6335e406e75ea972f01dcf9479b47403e327fd6e9e16bc4b5a99643c7",
-        "360abf48c3e3260c58457218e123b33d481314029cfa530c4824dfaeaa474a7f"
+        "360abf48c3e3260c58457218e123b33d481314029cfa530c4824dfaeaa474a7f",
+        "7d7adb43386beddfbacb402967acc626e3a029a3708380c7b9cf8a1abd373fd5",
+        "4642117b3db9665ed95d3662a4cc4fdf5b54d8b3d26b1ce7be1e2fe37a5c552c",
+        "118ade6e0b9948ca4a1956c344600764d348ea369bfafdea55e569ecc14de65f"
       ],
       "source_labels": [
         "poster",
-        "other"
+        "other",
+        "poster",
+        "poster",
+        "poster"
       ],
       "rung": "haiku-low",
       "added": "2026-12-03"

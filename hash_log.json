@@ -2910,5 +2910,26 @@
     "event_id": "b530ad7d8cf8",
     "title": "নীরবতা নিরাপদ নয় (Nirabota Nirapod Noy)",
     "processed": "2026-12-03"
+  },
+  "4642117b3db9665ed95d3662a4cc4fdf5b54d8b3d26b1ce7be1e2fe37a5c552c": {
+    "file": "939354249_18392706325235018_3260670578265039418_n.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "301fdc594cb4",
+    "title": "Monsieur Doumani",
+    "processed": "2026-12-03"
+  },
+  "118ade6e0b9948ca4a1956c344600764d348ea369bfafdea55e569ecc14de65f": {
+    "file": "940245040_18392706334235018_3021334924707693102_n.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "301fdc594cb4",
+    "title": "Monsieur Doumani",
+    "processed": "2026-12-03"
+  },
+  "7d7adb43386beddfbacb402967acc626e3a029a3708380c7b9cf8a1abd373fd5": {
+    "file": "_Triveni Auditorium - 7 Dec. Experience the vibrant sounds of Cyprus with Monsieur Doumani, the .jpg",
+    "outcome": "duplicate_event",
+    "event_id": "301fdc594cb4",
+    "title": "Monsieur Doumani",
+    "processed": "2026-12-03"
   }
 }
