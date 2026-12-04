@@ -9742,40 +9742,6 @@
       "added": "2026-12-04"
     },
     {
-      "id": "e98797c3ef2f",
-      "status": "published",
-      "grouping_uncertain": true,
-      "title": "Bhanu Bharti's Nachni",
-      "category": "Theatre",
-      "organiser": "Shoonya Theatre Group",
-      "description": "A theatre performance of Bhanu Bharti's Nachni by Dr. Rama Yadav, presented by Shoonya Theatre Group.",
-      "details": null,
-      "date": "2026-12-04",
-      "end_date": null,
-      "start_time": "19:00",
-      "end_time": null,
-      "venue": "Triveni Amphitheatre",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "Free entry. Seating is first come, first served. This Triveni slide also lists Ikebana: Japanese art of flower arrangement workshop (5 Dec, 6 pm onwards, Triveni Lecture Hall, registration required) and Ceramic Fest 2026 (4-6 Dec, 11 am-7 pm, Triveni Kala Sangam), which are not separate entries here.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/49e4cecdf08d.jpg",
-      "thumb": "thumbs/49e4cecdf08d.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAgABAwX/xAAiEAACAgICAgIDAAAAAAAAAAABAgAREiEDMQQTQYEiI1H/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwD2V9o52OQZL0M6r6qdw3ySKHe4VoufxOj2YWYDj5DTa/h2ZmovH9mB95VmyNFOq+JQ+MyvxkpmBe87u/uUBggMba5hU4sVYknqzqdJkAcWeP7AoIOsTepRygf/2Q==",
-      "source_files": [
-        "done/938733461_18392924719235018_7987826567585730056_n.jpg"
-      ],
-      "image_hashes": [
-        "49e4cecdf08db1f4e43fa824f24a540ca0011c1bf97c4882b27d89c7067613e1"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-04"
-    },
-    {
       "id": "d90f88ff2142",
       "status": "published",
       "grouping_uncertain": true,

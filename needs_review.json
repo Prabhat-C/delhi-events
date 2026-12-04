@@ -1,22 +1,6 @@
 {
   "review": [
     {
-      "id": "e98797c3ef2f",
-      "status": "published",
-      "title": "Bhanu Bharti's Nachni",
-      "date": "2026-12-04",
-      "confidence": "high",
-      "reasons": [
-        "grouping uncertain: check whether these screenshots belong to one post",
-        "possible duplicate of 'नाचनी' (8a3f37690069): same date and start time, and one venue is worded as a longer version of the other"
-      ],
-      "poster": "posters/49e4cecdf08d.jpg",
-      "thumb": "thumbs/49e4cecdf08d.jpg",
-      "source_files": [
-        "done/938733461_18392924719235018_7987826567585730056_n.jpg"
-      ]
-    },
-    {
       "id": "d90f88ff2142",
       "status": "published",
       "title": "Triveni this weekend",
