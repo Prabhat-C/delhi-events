@@ -8499,12 +8499,15 @@
       "thumb": "thumbs/e2ea65a7d013.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBQT/xAAkEAACAQUAAQMFAAAAAAAAAAABAgMABBESITETImEFI0FRsf/EABcBAQADAAAAAAAAAAAAAAAAAAMAAQL/xAAaEQEBAQADAQAAAAAAAAAAAAABACECERIi/9oADAMBAAIRAxEAPwDeWSYNOJI1CjsWBnPwaS02iMm4IDEt3vf0PiowfUVuZ5YTA6lc+5iO4OK6oIIx2MFeYPk0Bs784ywSvOjNJAYyGIAPOUV0MNTjzRRptocsiztZrS9knuNUibYBjJ+S2RWol1CxCiVCTwDYGl+16QXQsFPA3f7R6KAhkjjXHQde0hTk+ntqSMA3uIBoqEsMbvl99j51YgUUa7WGX//Z",
       "source_files": [
-        "done/IMG-20261201-WA0028.jpg"
+        "done/IMG-20261201-WA0028.jpg",
+        "done/IMG-20261204-WA0044.jpg"
       ],
       "image_hashes": [
-        "e2ea65a7d013e07e63b5ef7a3187325ca55fc841e21e3280de238fe6af819db9"
+        "e2ea65a7d013e07e63b5ef7a3187325ca55fc841e21e3280de238fe6af819db9",
+        "751ffc787e125bebe872632ff08d429b5ebd4d3528c4493b9b0bc607ffbac302"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -8533,12 +8536,15 @@
       "thumb": "thumbs/52695a35130c.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAECAwQGBf/EACIQAAIBBAIDAAMAAAAAAAAAAAECAwAEBRESITFBUWGBof/EABYBAQEBAAAAAAAAAAAAAAAAAAEAA//EABgRAQEBAQEAAAAAAAAAAAAAAAEAESEC/9oADAMBAAIRAxEAPwDi38Mcd06RqABroej7qOybhdKAquWPEbG9E1duYrtH5aRkclg2xrvvv5UmPaNYo7w8JJlkPTDfEa60P7WrzaHQ5WZrS8kmdo7eSUE+YzyAPgiikXP5C12kEUBRjy2VJ2T59iis8qjgs8mkSxS2krIPRTsfvdPgxUsMEgOOneRpRoggMF+fNVqT5NL8pfTkB2yZt8uDpMdLr86orXiijSb/2Q==",
       "source_files": [
-        "done/IMG-20261201-WA0029.jpg"
+        "done/IMG-20261201-WA0029.jpg",
+        "done/920870511_2755657008275193_6227946225696983293_n.png.jpg"
       ],
       "image_hashes": [
-        "52695a35130c2f67b61d6c4cf3f0a50601bbf5d74931097615a56d58007eb260"
+        "52695a35130c2f67b61d6c4cf3f0a50601bbf5d74931097615a56d58007eb260",
+        "b7c7169984df8c1c1bacbd0e13d4354dfe9bb8b7e46940471ebb1e88b561ad8c"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -9274,7 +9280,9 @@
         "done/Screenshot 2026-11-23 at 12.27.04 AM.png",
         "done/Screenshot 2026-11-23 at 12.27.13 AM.png",
         "done/Screenshot 2026-11-30 at 9.52.30 PM.png",
-        "done/Screenshot 2026-11-30 at 9.52.53 PM.png"
+        "done/Screenshot 2026-11-30 at 9.52.53 PM.png",
+        "done/IMG-20261204-WA0052.jpg",
+        "done/IMG-20261204-WA0053.jpg"
       ],
       "image_hashes": [
         "19225f3223338cf1fbe60228ef4faa21f14231f71c60908c36dbc3c64a9d68ca",
@@ -9283,12 +9291,16 @@
         "2cf4f132b150042cd5a1453a21c61be03c42c0d88292adc6360a3d37db559270",
         "c812caf406a062abea25e8c4b33b7002fc7e416223e6d12c3fc4c0c40dc6af6a",
         "19f9e15c94537d560e5b314b31dbc10dbaa1ee65294e312b53ba748b708c966f",
-        "ab28064da4555892b6db1dd690ef1f02891e6a7abe7fece324f2cb313c6ee545"
+        "ab28064da4555892b6db1dd690ef1f02891e6a7abe7fece324f2cb313c6ee545",
+        "452acd349aeacef7508db80be602b381d1befce26880346d526f7d10da0eeb1b",
+        "766dc616c91cd5863260877d145e743714e9e52c19dd7aa7ca4323a8116f24a4"
       ],
       "source_labels": [
         "poster",
         "text_caption",
         "other",
+        "poster",
+        "text_caption",
         "poster",
         "text_caption",
         "poster",
@@ -9456,12 +9468,15 @@
       "thumb": "thumbs/27440947f093.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAEDBAUC/8QAKRAAAgEDAwIEBwAAAAAAAAAAAQIDAAQRBSFBEjEUYZGxE0JxcqHR8P/EABgBAAIDAAAAAAAAAAAAAAAAAAMEAQIF/8QAGhEAAwEBAQEAAAAAAAAAAAAAAAERAiESMf/aAAwDAQACEQMRAD8Al0W0Edv8cdLSuc4bhauo0U6unVE6mQod+zcisp7Yyxwwln2ADoh5+nO3pXXhoYo1fTpnPV8ykdORyc8jB9KzfSjo/tN6tMy9tzZ3UkOSwByp8qKu3sEl3MJkAcMo3Xtnmii53mdGEr2l2DRbmKRZGvMrkkKuRgnmkdGuCsixXcah2OVUHY+X5pu1wXI8ZcAZ7Bhj2pEzgbXlwD9w/VSo+sTmviJV0uSIYklEjndmDMM/2KKIGmCHquZpDnu5BPtRQWul60f/2Q==",
       "source_files": [
-        "done/IMG-20261203-WA0020.jpg"
+        "done/IMG-20261203-WA0020.jpg",
+        "done/IMG-20261204-WA0047.jpg"
       ],
       "image_hashes": [
-        "27440947f093446113e3f9b76a9e386e49c578fc3cc33375d785ee96d9b7e44d"
+        "27440947f093446113e3f9b76a9e386e49c578fc3cc33375d785ee96d9b7e44d",
+        "6cd67ea25d0750e013899d4ff576d17800b5d8732668213cf81e73ea0bc827a4"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-medium",
@@ -9972,6 +9987,216 @@
         "text_caption"
       ],
       "rung": "haiku-medium",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "287f7fce2c8f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "SPIC MACAY Overnight Concerts, IIT Delhi",
+      "category": "Music",
+      "organiser": "SPIC MACAY Heritage Club under BRCA of IIT Delhi",
+      "description": "An overnight series of classical Indian music performances, including Carnatic violin duet, vocal, Mohan Veena, sarod and dhrupad. It is a curtain raiser to the Golden Jubilee year celebrations of SPIC MACAY.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "20:00",
+      "end_time": "06:00",
+      "venue": "Seminar Hall, IIT Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Registration is mandatory to participate; scan the QR code on the poster to register. Each performance has its own time slot.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/62fdb50670fd.jpg",
+      "thumb": "thumbs/62fdb50670fd.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAf/EACQQAAICAgEDBAMAAAAAAAAAAAECAxEAIQQSEzEiMkFRkaHR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEBf/EABoRAAICAwAAAAAAAAAAAAAAAAABAhIRIlH/2gAMAwEAAhEDEQA/AFxzchmswpHSgBSnn+ayqJ0aTol7ai9gAXf1io07wvkupujdk/nWUrBxWJLyAkkEkA7rx8ZnSUSzZGTJxOvbqDW/SMMXJHBG5Cylb37fP6wxdY9Yatg//9k=",
+      "source_files": [
+        "done/934543947_1662655888969368_6686295963157902235_n.png.webp"
+      ],
+      "image_hashes": [
+        "62fdb50670fd992de191f8862560e5a23c93732e1ad978fa8fa08ff61f0eaf40"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "000253000403",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "54वां श्री राम कवि सम्मेलन",
+      "category": "Literature",
+      "organiser": "Shri Ram Centre for Performing Arts",
+      "description": "The 54th Shri Ram Kavi Sammelan, a poetry gathering held in memory of Padmashri Kaka Hathrasi. Chief guest is Dr. Sanjay Srivastava.",
+      "details": null,
+      "date": "2026-12-05",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Modern School, Barakhamba Road, New Delhi 110001",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/032dbc4f85df.jpg",
+      "thumb": "thumbs/032dbc4f85df.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUGAwT/xAAiEAACAQQBBAMAAAAAAAAAAAABAgADBBEhEgUGFDFBUVL/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwBFb5Zl5IHxoA6ndcJwQZtVVQPZJ9xke3adqVYXFRsb2omtbp/kJweu+M5+5PWuxLVCWKhsEKOI18QlKO1aTgN5VTY/IhEbH//Z",
+      "source_files": [
+        "done/IMG-20261204-WA0045.jpg"
+      ],
+      "image_hashes": [
+        "032dbc4f85df06d3dcd3aac1e6ebf1eea123c44cfd6240d591731c3c5593a5ed"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "79c22f776f34",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Baarish",
+      "category": "Theatre",
+      "organiser": "Third Bell Art & Cultural Society",
+      "description": "A solo performance of Saadat Hasan Manto's story Baarish, performed by Harshit Goyal and directed by Vijay Shrivastava. Subhash Chandar is the special presence.",
+      "details": null,
+      "date": "2026-12-05",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "S-191, First Floor, School block, Shakarpur, Laxmi Nagar, Delhi 110092",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry. First come, first served; limited seats. For more information call 7535877212 or 8527575006.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2c04c22e4615.jpg",
+      "thumb": "thumbs/2c04c22e4615.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAiEAABBAICAQUAAAAAAAAAAAABAAIDEQQSIUETIjFRYWL/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAEhQf/aAAwDAQACEQMRAD8ARG+Z4IgYDqAHULKRPFlUax3Hu9SpmeYRmVokDCattgWlSTON7Pk5/RVbxjJCXvJddoRwPtCYdSOEnCaHGVo2u79JCTLjtoESbHoFSx5EjRQND4WnZUryLdwPYdJRVamZrIdqaTzSFLl5kssoc6rroIQdmv/Z",
+      "source_files": [
+        "done/IMG-20261204-WA0046.jpg"
+      ],
+      "image_hashes": [
+        "2c04c22e4615820eff11f43d3471c7358aa5c34429f35dd5372fa44d4ae4d71f"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "cf50dcf2f39d",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "हिंदियाँ 2.0",
+      "category": "Literature",
+      "organiser": "Rekhta Foundation (Hindavi by Rekhta)",
+      "description": "A gathering on literature and music in Awadhi, Maithili, Bajjika and Bhojpuri, with a discussion session on storytelling and a music session featuring a Maithili rapper. Speakers include Shivmurti, Anamika, Rakesh Kumar Singh, Abhay Kedi and Chandra Prabha.",
+      "details": null,
+      "date": "2026-12-05",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Amaltas Sabhagar, India Habitat Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/7ee8e498c9b2.jpg",
+      "thumb": "thumbs/7ee8e498c9b2.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEDBAX/xAApEAACAgEDAgMJAAAAAAAAAAABAgMRAAQxQRIhE2FxFCIyQlFygbHB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAMB/8QAGBEBAQADAAAAAAAAAAAAAAAAAAECETH/2gAMAwEAAhEDEQA/AOzDBENN4rgmge11zhEmmlbpVaJs/GScaSMmhSo+tmbpqrAsnucnp55VmVX07U7lLC7VyTe2RXu054ljmZRdCufLDHqy3tL0v058hhhScWhlVtI8ZcxmiAwPfve2LSLFBJYnYgoFIJFEjn1zANvyf3gnzfccMuLRNKJJWY+7fBOGQXdvX+DDDX//2Q==",
+      "source_files": [
+        "done/IMG-20261204-WA0048.jpg",
+        "done/IMG-20261204-WA0049.jpg"
+      ],
+      "image_hashes": [
+        "7ee8e498c9b2d4467e9e27bcdb45938db65d66264b762be920d6e975a6615d7b",
+        "9b88fa0e9c5485d92bfc6c1db3b9474d55f90f44847118203eb272fe476ce127"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "5eaf8f852056",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Integrated Brain Health Summit 2026, Day 2 (5 December)",
+      "category": "Talks",
+      "organiser": "SocioScript",
+      "description": "Day 2 of a summit on brain health, with conversations, panels, a fireside chat, an art workshop and interactive sessions. Speakers include Prof RK Dhamija, Dr Harris Eyre and Ms Payal Saxena.",
+      "details": null,
+      "date": "2026-12-05",
+      "end_date": null,
+      "start_time": "10:00",
+      "end_time": "16:45",
+      "venue": "IIC, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Registration opens at 9:30 am. The summit runs 4 to 5 December 2026.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/8b824d40c914.jpg",
+      "thumb": "thumbs/8b824d40c914.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIBAwQG/8QAJhAAAgEDAgUFAQAAAAAAAAAAAQIRAAMSITEEEyJBYUJRcYHB4f/EABYBAQEBAAAAAAAAAAAAAAAAAAMBAv/EABgRAQEBAQEAAAAAAAAAAAAAAAABMQIR/9oADAMBAAIRAxEAPwDprKKFUtbUriOw9quNuyVkKg+FrJCxJLN0jpAJnQfVOeWCAc1OI6B/KtSeM/E27eawoIK+pIO5oqb8HDFSgx2O+5opJg+tWjKFwtSYGpJjancHMTbLGBqDAqbVw8lTA0H5S5yiOVUswEyPFHW4p4mckmJx7HyaKXimCuoVVUY7AR3NFJMY61//2Q==",
+      "source_files": [
+        "done/IMG-20261204-WA0050.jpg"
+      ],
+      "image_hashes": [
+        "8b824d40c914f75909710128b903445271231fc84295bc1fbfa21043a98a14db"
+      ],
+      "source_labels": [
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "e88bde24ea84",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "IIC Winter Festival of Music: Hindustani Vocal Recital by Ustad Ghulam Abbas Khan",
+      "category": "Music",
+      "organiser": "India International Centre",
+      "description": "A Hindustani vocal recital by Ustad Ghulam Abbas Khan of the Rampur Sahaswan Gharana, with accompanists on vocal support, tabla and harmonium.",
+      "details": "iicdelhi IIC Winter Festival of Music\n\nHindustani Vocal Recital\nBy Ustad Ghulam Abbas Khan (Rampur Sahaswan Gharana) from Mumbai\n\nAccompanists: Ghulam Haider Khan ( Vocal Support); Ujith Udaya Kumar(Tabla) &\nZakir Dhaulpuri (Harmonium)\n\n08 Dec 2026\n06:30 PM\nC.D. Deshmukh Auditorium\n\nOPEN TO ALL",
+      "date": "2026-12-08",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "C.D. Deshmukh Auditorium, India International Centre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/b8c546f1c857.jpg",
+      "thumb": "thumbs/b8c546f1c857.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAUCAwEEBv/EACcQAAICAgECBAcAAAAAAAAAAAECAxEABBIxQQUTIVFCUmFicYHw/8QAFwEBAQEBAAAAAAAAAAAAAAAAAQIAA//EABgRAQEBAQEAAAAAAAAAAAAAAAARAQIS/9oADAMBAAIRAxEAPwBGNQyAlOTAeyHrkZNGVqqNh+IzjCPXkK2nMqPlS8okPVRI4I+zOoKXiVWID3+qwy91tyeXK+9YYh1kexPGCIoFaPopPcYr2N4a28ziO5AhVgD8X9WbRZlFKxF+xxDOT5s7dw5yeurkVPO1OV4jISrK1+pKClv6XhmPD1VoGLKCeR6jDDLGf//Z",
+      "source_files": [
+        "done/Screenshot_2026-12-04-22-51-31-109_com.instagram.android~2.jpg",
+        "done/Screenshot_2026-12-04-22-51-38-799_com.instagram.android~2.jpg"
+      ],
+      "image_hashes": [
+        "b8c546f1c8574af94f738a36fb132f0309a8c98f8108ddad8e6eb445acb80e0f",
+        "409041a10f40b6520e47eec9318dd1634bbd0a70528040f7f5ed75073d2ad262"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
       "added": "2026-12-04"
     }
   ]
