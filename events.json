@@ -9936,6 +9936,43 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-04"
+    },
+    {
+      "id": "afe140286cb0",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Jashn-e-Adab Sahityotsav: 15th Music, Art, Culture & Literature Festival",
+      "category": "Festivals",
+      "organiser": "jashneadab_foundation",
+      "description": "A four-day festival celebrating 15 years of Jashn-e-Adab Sahityotsav, with classical and ghazal singing, instrumental music, classical dance, theatre, dastangoi, qawwali, mushairas, poetic symposiums, panel discussions and book releases. It also pays tribute to the 229th birth anniversary of Mirza Ghalib.",
+      "details": "DELHI, THE WAIT IS OVER!\nENTRY FREE | Registration Link In Bio\n\nGet ready for four spectacular days celebrating 15 Years of Sahityotsav Jashn-e-Adab — a remarkable journey dedicated to the richness of India's art, culture, literature and heritage.\n\nPresenting the 15th Music, Art, Culture & Literature Festival, with a special tribute to the 229th Birth Anniversary of Mirza Ghalib, celebrating his timeless literary legacy.\n\n25th – 28th December 2026\nIndia Habitat Centre (IHC), Lodhi Road & India International Centre (IIC), New Delhi\n\nFour Days. Countless Expressions. One Celebration of Virasat!\n\nClassical & Ghazal Singing | Instrumental Music | Classical Dance | Poetic Symposium | Mushaira | Theatre | Dastangoi | Sufi & Folk Music | Qawwali | Panel Discussions | Book Releases & Discussions and much more!\n\n15 Years of celebrating our cultural roots, preserving our heritage and bringing art and literature closer to people.\n\nGather your friends and family and join us in making this celebration memorable!\n\nNote: Registration is for visitor-record purposes only and does not guarantee entry or seat reservation. Seating is on a first-come, first-served basis. Entry will close once the venue reaches full capacity, irrespective of registration status. The programme schedule is subject to change.",
+      "date": "2026-12-25",
+      "end_date": "2026-12-28",
+      "start_time": null,
+      "end_time": null,
+      "venue": "India Habitat Centre (IHC), Lodhi Road & India International Centre (IIC), New Delhi",
+      "registration_link": "https://WWW.JASHNEADAB.ORG",
+      "confidence": "high",
+      "notes": "Entry is free. Registration is for visitor records only and does not guarantee entry or a seat. Seating is first-come, first-served, and entry closes once the venue reaches full capacity. The programme schedule is subject to change.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/684f7b491ed4.jpg",
+      "thumb": "thumbs/684f7b491ed4.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAqEAACAgEDAQUJAAAAAAAAAAABAgADERIhMQQUFSJxwTIzQVFhcoGRsf/EABcBAAMBAAAAAAAAAAAAAAAAAAACAwH/xAAYEQADAQEAAAAAAAAAAAAAAAAAARECIf/aAAwDAQACEQMRAD8A7KaVTUw4XJEzQRYrHY5O3h4i+ourrrVRaoYgDSd/PiTVdWguAaytfgSAf0IcHKrlCsBztCZ6lgzqVORp5B+sIjzS2VwnfoK2v7SpdXIySGAG4xEd10NlTqOMDAcfKVW+7T7R/IoespEQrNuq0LXXWulQvH5MIq72h5esJsHWnD//2Q==",
+      "source_files": [
+        "done/Screenshot_2026-12-04-22-43-49-318_com.instagram.android~2.jpg",
+        "done/IMG_20261204_224516.jpg"
+      ],
+      "image_hashes": [
+        "684f7b491ed4a33777329320f082d5c86389bd44769f957553675f757489c532",
+        "28879caec6259a1c41bf9e5f6bc3a94f8a9bc1ab40222366a4456705813c708d"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-04"
     }
   ]
 }
