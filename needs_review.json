@@ -63,6 +63,53 @@
       "source_files": [
         "done/IMG-20261204-WA0007.jpg"
       ]
+    },
+    {
+      "id": "e98797c3ef2f",
+      "status": "published",
+      "title": "Bhanu Bharti's Nachni",
+      "date": "2026-12-04",
+      "confidence": "high",
+      "reasons": [
+        "grouping uncertain: check whether these screenshots belong to one post",
+        "possible duplicate of 'नाचनी' (8a3f37690069): same date and start time, and one venue is worded as a longer version of the other"
+      ],
+      "poster": "posters/49e4cecdf08d.jpg",
+      "thumb": "thumbs/49e4cecdf08d.jpg",
+      "source_files": [
+        "done/938733461_18392924719235018_7987826567585730056_n.jpg"
+      ]
+    },
+    {
+      "id": "d90f88ff2142",
+      "status": "published",
+      "title": "Triveni this weekend",
+      "date": "2026-12-04",
+      "confidence": "medium",
+      "reasons": [
+        "confidence is medium",
+        "grouping uncertain: check whether these screenshots belong to one post"
+      ],
+      "poster": "posters/6045ec2bb751.jpg",
+      "thumb": "thumbs/6045ec2bb751.jpg",
+      "source_files": [
+        "done/939413321_18392924728235018_1299769001255770023_n.jpg"
+      ]
+    },
+    {
+      "id": "00df1bad9e29",
+      "status": "published",
+      "title": "Dhrupad Utsav 2026: Dhrupad Samaroh",
+      "date": "2026-12-04",
+      "confidence": "high",
+      "reasons": [
+        "no poster"
+      ],
+      "poster": "posters/4221e00acd19.jpg",
+      "thumb": "thumbs/4221e00acd19.jpg",
+      "source_files": [
+        "done/IMG-20261204-WA0033.jpg"
+      ]
     }
   ]
 }

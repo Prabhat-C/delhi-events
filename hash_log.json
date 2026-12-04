@@ -3043,5 +3043,61 @@
     "event_id": "3b61450781e4",
     "title": "Inaugural Ceremony",
     "processed": "2026-12-04"
+  },
+  "49e4cecdf08db1f4e43fa824f24a540ca0011c1bf97c4882b27d89c7067613e1": {
+    "file": "938733461_18392924719235018_7987826567585730056_n.jpg",
+    "outcome": "published",
+    "event_id": "e98797c3ef2f",
+    "title": "Bhanu Bharti's Nachni",
+    "processed": "2026-12-04"
+  },
+  "6045ec2bb751d03824af049591f1280456dbaaf9ebc4b5cf444d6fcdd300f3fb": {
+    "file": "939413321_18392924728235018_1299769001255770023_n.jpg",
+    "outcome": "published",
+    "event_id": "d90f88ff2142",
+    "title": "Triveni this weekend",
+    "processed": "2026-12-04"
+  },
+  "997ce7fd8625b8da403b43fc2b69ce6c7939018d776c427ff8118b3e84da6ac9": {
+    "file": "942595112_18392924737235018_763196171738314969_n.jpg",
+    "outcome": "published",
+    "event_id": "2e66e063f469",
+    "title": "Quarterly Baithak, 'Legends of Tomorrow'",
+    "processed": "2026-12-04"
+  },
+  "756eee23faaa70b82d6a4a670b425d9a7fad812f83ee5ab7d6261b73f9eff3c0": {
+    "file": "IMG-20261204-WA0031.jpg",
+    "outcome": "published",
+    "event_id": "9d831b6c85e4",
+    "title": "The Independents @ CR Park",
+    "processed": "2026-12-04"
+  },
+  "26853d7dd1a765fec276a7c303fe8902bf0289f9cf30d9c908077cb4a5c91f1c": {
+    "file": "IMG-20261204-WA0032.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "ed6a29fdb695",
+    "title": "Book Discussion: On the World Stage: My Years in Diplomacy",
+    "processed": "2026-12-04"
+  },
+  "4221e00acd19957dc373180b0ecdff01f477c9322dd719d22f6a8723a8403726": {
+    "file": "IMG-20261204-WA0033.jpg",
+    "outcome": "published",
+    "event_id": "00df1bad9e29",
+    "title": "Dhrupad Utsav 2026: Dhrupad Samaroh",
+    "processed": "2026-12-04"
+  },
+  "fe5dd761399121ad4323bfd26e5001887e12f8a192e90a6ccd28f716bec216eb": {
+    "file": "IMG-20261204-WA0034.jpg",
+    "outcome": "published",
+    "event_id": "605e7162ae88",
+    "title": "Mani Kaul Memorial Lecture-X: The Artist is Always Awake",
+    "processed": "2026-12-04"
+  },
+  "15f037f28dd3ae04c466d80b45b6861c488fbac203bff7c96be06b003c24db03": {
+    "file": "IMG-20261204-WA0035.jpg",
+    "outcome": "published",
+    "event_id": "90b2c7576e2e",
+    "title": "Sangeet Sudha: Pt. Vinayak Torvi, Hindustani Vocal",
+    "processed": "2026-12-04"
   }
 }
