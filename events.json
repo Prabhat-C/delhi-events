@@ -8255,43 +8255,6 @@
       "added": "2026-12-01"
     },
     {
-      "id": "2e66e063f469",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "34th Quarterly Baithak: The Legends of Tomorrow Series",
-      "category": "Music",
-      "organiser": "Pracheen Kala Kendra",
-      "description": "The 34th Quarterly Baithak in the Legends of Tomorrow series, a music performance by emerging artists.",
-      "details": null,
-      "date": "2026-12-04",
-      "end_date": null,
-      "start_time": "18:00",
-      "end_time": null,
-      "venue": "Triveni Auditorium",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "Free entry. First come first served seating. Free entry. Seating is first come, first served. This Triveni slide also lists two art exhibitions at Triveni Gallery and Shridharani Gallery, on view 11 am-8 pm until 9 Dec, which are not separate entries here.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/e7e660a37c35.jpg",
-      "thumb": "thumbs/e7e660a37c35.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBAUG/8QAJhAAAgIBAwMDBQAAAAAAAAAAAQIAAxESIUEEMWETMoFRcdHw8f/EABYBAQEBAAAAAAAAAAAAAAAAAAEDAP/EABYRAQEBAAAAAAAAAAAAAAAAAAARIf/aAAwDAQACEQMRAD8A7y1qu+OITDqG0EeGXBnO1XIQ9rsuts5X26Scj5xLbKb6+oF6PYRZlNI2Gd8H6fyRqkbPTH6ImVerZQEWq29k2d0Axq5ERGvIpdZgBi5xyWaSN7nljjjU35lY7fEDufvKAa63Jw7r4DGJF+8TM//Z",
-      "source_files": [
-        "done/IMG-20261201-WA0012.jpg",
-        "done/942595112_18392924737235018_763196171738314969_n.jpg"
-      ],
-      "image_hashes": [
-        "e7e660a37c3532de8607721d8d98a5d22bf7138f2411e3607a04c90746509fef",
-        "997ce7fd8625b8da403b43fc2b69ce6c7939018d776c427ff8118b3e84da6ac9"
-      ],
-      "source_labels": [
-        "poster",
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-01"
-    },
-    {
       "id": "65554c927784",
       "status": "published",
       "grouping_uncertain": false,
