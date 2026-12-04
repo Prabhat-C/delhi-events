@@ -1,20 +1,3 @@
 {
-  "review": [
-    {
-      "id": "d90f88ff2142",
-      "status": "published",
-      "title": "Triveni this weekend",
-      "date": "2026-12-04",
-      "confidence": "medium",
-      "reasons": [
-        "confidence is medium",
-        "grouping uncertain: check whether these screenshots belong to one post"
-      ],
-      "poster": "posters/6045ec2bb751.jpg",
-      "thumb": "thumbs/6045ec2bb751.jpg",
-      "source_files": [
-        "done/939413321_18392924728235018_1299769001255770023_n.jpg"
-      ]
-    }
-  ]
+  "review": []
 }
