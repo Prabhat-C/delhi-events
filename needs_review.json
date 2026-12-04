@@ -1,53 +1,6 @@
 {
   "review": [
     {
-      "id": "3b61450781e4",
-      "status": "held",
-      "title": "Inaugural Ceremony",
-      "date": "2026-12-04",
-      "confidence": "low",
-      "reasons": [
-        "confidence is low",
-        "venue missing"
-      ],
-      "poster": "posters/bd4e5f56bb2e.jpg",
-      "thumb": "thumbs/bd4e5f56bb2e.jpg",
-      "source_files": [
-        "done/IMG-20261204-WA0019.jpg"
-      ]
-    },
-    {
-      "id": "d5bc42d6686c",
-      "status": "published",
-      "title": "हंस साहित्योत्सव 2026: छोटे-छोटे ताजमहल चौखटें तोड़तीं आवाज़ें",
-      "date": "2026-12-04",
-      "confidence": "high",
-      "reasons": [
-        "possible duplicate of 'हंस साहित्योत्सव 2026 आवाज़ तेरी है' (616048ca65fd): same date and venue but different start time (11:00 and 11:30)"
-      ],
-      "poster": "posters/6c7b5f475dac.jpg",
-      "thumb": "thumbs/6c7b5f475dac.jpg",
-      "source_files": [
-        "done/IMG-20261204-WA0004.jpg"
-      ]
-    },
-    {
-      "id": "5e3dc9b86a1f",
-      "status": "published",
-      "title": "हंस साहित्योत्सव 2026: नयनों में सारी रात युवा कविता का स्वप्न (सत्र-2)",
-      "date": "2026-12-04",
-      "confidence": "high",
-      "reasons": [
-        "possible duplicate of 'हंस साहित्योत्सव 2026 आवाज़ तेरी है' (616048ca65fd): same date and venue but different start time (11:00 and 15:15)",
-        "possible duplicate of 'हंस साहित्योत्सव 2026: छोटे-छोटे ताजमहल चौखटें तोड़तीं आवाज़ें' (d5bc42d6686c): same date and venue but different start time (11:30 and 15:15)"
-      ],
-      "poster": "posters/04b42c78a4b0.jpg",
-      "thumb": "thumbs/04b42c78a4b0.jpg",
-      "source_files": [
-        "done/IMG-20261204-WA0006.jpg"
-      ]
-    },
-    {
       "id": "e98797c3ef2f",
       "status": "published",
       "title": "Bhanu Bharti's Nachni",
