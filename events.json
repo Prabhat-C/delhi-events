@@ -10124,43 +10124,6 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-04"
-    },
-    {
-      "id": "e88bde24ea84",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "IIC Winter Festival of Music: Hindustani Vocal Recital by Ustad Ghulam Abbas Khan",
-      "category": "Music",
-      "organiser": "India International Centre",
-      "description": "A Hindustani vocal recital by Ustad Ghulam Abbas Khan of the Rampur Sahaswan Gharana, with accompanists on vocal support, tabla and harmonium.",
-      "details": "iicdelhi IIC Winter Festival of Music\n\nHindustani Vocal Recital\nBy Ustad Ghulam Abbas Khan (Rampur Sahaswan Gharana) from Mumbai\n\nAccompanists: Ghulam Haider Khan ( Vocal Support); Ujith Udaya Kumar(Tabla) &\nZakir Dhaulpuri (Harmonium)\n\n08 Dec 2026\n06:30 PM\nC.D. Deshmukh Auditorium\n\nOPEN TO ALL",
-      "date": "2026-12-08",
-      "end_date": null,
-      "start_time": "18:30",
-      "end_time": null,
-      "venue": "C.D. Deshmukh Auditorium, India International Centre",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "Open to all.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/b8c546f1c857.jpg",
-      "thumb": "thumbs/b8c546f1c857.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAUCAwEEBv/EACcQAAICAgECBAcAAAAAAAAAAAECAxEABBIxQQUTIVFCUmFicYHw/8QAFwEBAQEBAAAAAAAAAAAAAAAAAQIAA//EABgRAQEBAQEAAAAAAAAAAAAAAAARAQIS/9oADAMBAAIRAxEAPwBGNQyAlOTAeyHrkZNGVqqNh+IzjCPXkK2nMqPlS8okPVRI4I+zOoKXiVWID3+qwy91tyeXK+9YYh1kexPGCIoFaPopPcYr2N4a28ziO5AhVgD8X9WbRZlFKxF+xxDOT5s7dw5yeurkVPO1OV4jISrK1+pKClv6XhmPD1VoGLKCeR6jDDLGf//Z",
-      "source_files": [
-        "done/Screenshot_2026-12-04-22-51-31-109_com.instagram.android~2.jpg",
-        "done/Screenshot_2026-12-04-22-51-38-799_com.instagram.android~2.jpg"
-      ],
-      "image_hashes": [
-        "b8c546f1c8574af94f738a36fb132f0309a8c98f8108ddad8e6eb445acb80e0f",
-        "409041a10f40b6520e47eec9318dd1634bbd0a70528040f7f5ed75073d2ad262"
-      ],
-      "source_labels": [
-        "poster",
-        "other"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-04"
     }
   ]
 }
