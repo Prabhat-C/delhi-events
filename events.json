@@ -10307,6 +10307,43 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-05"
+    },
+    {
+      "id": "be4cc2f0cad1",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Rangkshetra – A Meta-Theatrical Journey",
+      "category": "Theatre",
+      "organiser": "Shri Ram Centre for Performing Arts",
+      "description": "A production by the Weekend Students of Shri Ram Centre for Performing Arts that takes the audience behind the scenes of theatre, where rehearsals become reality and the creative process unfolds as a performance. Devised and directed by Yogesh Somi Bhatt.",
+      "details": "RANGKSHETRA – A META-THEATRICAL JOURNEY\n\nShri Ram Centre for Performing Arts proudly presents RANGAKSHETRA, a production by its Weekend Students.\n\nWhat happens when theatre becomes the story itself?\n\nRangakshetra takes the audience behind the scenes, exploring the world of theatre, where rehearsals become reality, performers become storytellers, and the creative process unfolds as a performance.\n\nA journey of imagination, expression, exploration and the collective spirit of theatre.\n\nDevised & Directed by: Yogesh Somi Bhatt",
+      "date": "2026-12-07",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Shri Ram Centre Auditorium, Mandi House, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry: first come, first served.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/11d000cf28d0.jpg",
+      "thumb": "thumbs/11d000cf28d0.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAECAwQG/8QAJBAAAgEEAgEEAwAAAAAAAAAAAQIRAAMSIQQxIgUGQWETUVL/xAAXAQADAQAAAAAAAAAAAAAAAAAAAgMB/8QAHBEAAgEFAQAAAAAAAAAAAAAAABEBAgMSMVEh/9oADAMBAAIRAxEAPwDIiI3lkqADe8h9VYPBdMDiO43FUzbDpAxkT47poQUViBuBJMGsY2M8Jlyp8WzEDaj6oqR/CYiOvhoooYYzwqWwZIV8GX96+Jp3VuhGJyuKu9ia2+3HZbfKZTBm30I/qnzSR64gBIB5W6XxF3Xlsw2L9qwhXkenXLzE5BgSBBA11RXbcQRxkI7Ik0UyglNyt7P/2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-05 at 10.38.09 PM.png",
+        "done/Screenshot 2026-12-05 at 10.38.29 PM.png"
+      ],
+      "image_hashes": [
+        "11d000cf28d0053a84c53fb4497bb12a8927c25a508baadae2b6804988f1838e",
+        "2d040677ebaf6b1c3b6049a4ef8a438e4bbc578091d519f483c21fb8802dc9d0"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-05"
     }
   ]
 }
