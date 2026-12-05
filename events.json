@@ -10344,6 +10344,111 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-05"
+    },
+    {
+      "id": "9b430418dda3",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bhaktirasadwayam",
+      "category": "Dance",
+      "organiser": "Manava Sewa Madhava Sewa",
+      "description": "A dance drama based on the inspiring lives of saint poets Melpathur and Poonthanam. Directed by Smt. Meera Sreeraj, with choreography by Ragini Nambiar and Anjali Sreekumar, performed by Krita Academy Ensemble.",
+      "details": null,
+      "date": "2026-12-06",
+      "end_date": null,
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Sree Ayyappa Temple, Dilshad Garden, Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/b7b48ff74d75.jpg",
+      "thumb": "thumbs/b7b48ff74d75.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIEBQED/8QAIxAAAgEEAQMFAAAAAAAAAAAAAQIAAwQRIRITIkExM1Fhkf/EABUBAQEAAAAAAAAAAAAAAAAAAAMC/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAEx/9oADAMBAAIRAxEAPwDcpNzt0LUTsctMPM4Qq76LHeu4Sdqwq2lJlZThQDkeRJFS2uz8Bg0jKvq3C49n1AOSYnnf1uVxhGyFGDrG4hrX7JijNSYcVG+4az9SwzADIankfAiJUxN1m06K1F5MnVJO2OoiIZH/2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-06 at 12.23.22 AM.png"
+      ],
+      "image_hashes": [
+        "b7b48ff74d75ae95c5d3f653bad32306e91954ae2d6cf0b76bf15cb0ea5bc767"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "d8687defea55",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Nautankibaaz",
+      "category": "Theatre",
+      "organiser": "Sukhmanch Theatre",
+      "description": "A play based on short stories by various writers, directed by Shilpi Marwaha.",
+      "details": null,
+      "date": "2026-12-06",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Lok Kala Manch Auditorium, Lodhi Road",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry is free, first come first basis.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/99eccde76993.jpg",
+      "thumb": "thumbs/99eccde76993.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBAUG/8QAJBAAAgICAgEDBQAAAAAAAAAAAQIAAwQREiExEyJRMkFScfH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwD/xAAaEQADAQADAAAAAAAAAAAAAAAAARESAiEx/9oADAMBAAIRAxEAPwDzqYlzDZNddevqfWpJsMMukvpLa8Acdn9yVRGPpvaS3Ls98fjqacjLDOylUavajXX38/2S070Vyn6cx63RuNqlWHkGJbZWFtdSeWj0T31EVFGXU31nZ9BHO/xlz5OOVKnFXfzxiIcqh0zN6tRJIQARETQS5H//2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-06 at 12.23.37 AM.png"
+      ],
+      "image_hashes": [
+        "99eccde76993f056e9e1b154356ceee1104819a402a985e373292dc82cf421f0"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "d5848b64d75b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Zindagi aa raha hun mai",
+      "category": "Music",
+      "organiser": "Sing With Soul",
+      "description": "An evening of evergreen melodies with Delhi/NCR's top singers, including voices in the style of Lata ji, Kishore Da, Rafi sahab and Asha ji. Performers include Khussboo, Arvind Sharma, Gulshan Prajapati, Indu Thakur, Anil Thakral, Kirat Sodhi, Meenu Malhotra and others.",
+      "details": null,
+      "date": "2026-12-06",
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue": "India Islamic Cultural Centre, Lodhi Road, New Delhi",
+      "registration_link": null,
+      "confidence": "medium",
+      "notes": "Personal invitation; RSVP to Anil Gupta (Organizer) on 93152-86152.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/25d621609ae2.jpg",
+      "thumb": "thumbs/25d621609ae2.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAxABQDASIAAhEBAxEB/8QAGgABAAMBAQEAAAAAAAAAAAAAAAEDBAUCBv/EACYQAAICAgECBgMBAAAAAAAAAAECAAMREiEEMQUTMkFRYSJCcaH/xAAYAQEBAQEBAAAAAAAAAAAAAAAAAQIDBP/EABkRAQACAwAAAAAAAAAAAAAAAAABERIxYf/aAAwDAQACEQMRAD8A+dUFief9mjqnFxQpWteq4OD3kVVvWFdkwr+kmWWM9lWdSVBwD9/E5vSyoSAefeJJQ1sVccgxKNnTsjCku9miE7ajOgkPqQyoWJL5UH4+ZkS0ojqMgH67yxeptLhvSVXUZElFwWurWMQdvuJUpODkY5iFdGtfC/IQWN1HmYG2o4z9Swr4Xsu7dT244E59dpdWpdytRO3A9/aent3/ADsb80UBBr3mceieqFBuz0hY14/fvmJUj5BJ75ia0Iq7t/ZYfUYiVFdXpP8AYiJB/9k=",
+      "source_files": [
+        "done/Screenshot 2026-12-06 at 12.26.53 AM.png",
+        "done/Screenshot 2026-12-06 at 12.27.29 AM.png"
+      ],
+      "image_hashes": [
+        "25d621609ae2306c70431aee3566454ab66e5bad5b7b8d0168e8391745f99c4d",
+        "6dfd4df30e3083adc10b93dcfae8d7d149b32526cd590e2e38963906ef827f32"
+      ],
+      "source_labels": [
+        "poster",
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-06"
     }
   ]
 }
