@@ -10273,6 +10273,40 @@
       ],
       "rung": "haiku-low",
       "added": "2026-11-30"
+    },
+    {
+      "id": "19409e0abaf0",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Inside/Outside Performance Evening",
+      "category": "Dance",
+      "organiser": null,
+      "description": "An evening with talks on arts and law and on Shilpanatanam, followed by dance performances in Mohiniyattam, Bharatanatyam, Shilpanatanam, contemporary and Odissi styles.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "17:30",
+      "end_time": "20:00",
+      "venue": "Natya Ballet Centre, 21, Bhai Veer Singh Marg, Near Gole Market, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Talks run 17:30 to 18:30, performances 18:30 to 20:00.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/9358f84c8e6e.jpg",
+      "thumb": "thumbs/9358f84c8e6e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACQQAAEEAAYCAwEAAAAAAAAAAAEAAgMRBBIhMVFxMkETM0LB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABsRAAICAwEAAAAAAAAAAAAAAAABAiEREjFB/9oADAMBAAIRAxEAPwDCfjALGR5I4ZuoZ8TLI+ySytKGifK067b8DlT5BJJlGhvUkUAOSpSQGhHjjK2xHlrTyQkmA4WSSIkOp2hHsUELPVeDeU7CXDzyPpriQT7ICZgmtwz5XOcxznN+MteLu1cPI9lJd9g7/i1g1m0S+ErKJfR/XvpCsi2d2hEp3wR//9k=",
+      "source_files": [
+        "done/Screenshot 2026-12-05 at 9.39.54 PM.png"
+      ],
+      "image_hashes": [
+        "9358f84c8e6ea736dcbbebc137960caa160a2de67d8fb2255df359699044d180"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-05"
     }
   ]
 }
