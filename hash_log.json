@@ -2494,7 +2494,7 @@
   "052745ea7efa81f9c40c4010bbdb833a98d1498f04aa4a5ec4a30e30bcdb0a7c": {
     "file": "Screenshot 2026-11-30 at 7.44.39 PM.png",
     "outcome": "published",
-    "event_id": "65ad5c1fac76",
+    "event_id": "4d51979c48c6",
     "title": "Unsuni Awaaze",
     "processed": "2026-11-30"
   },
@@ -3211,5 +3211,33 @@
     "event_id": "c382dcc772e7",
     "title": "IPSHITA: Desire for My Homeland, A Refugee Artisan Market",
     "processed": "2026-12-04"
+  },
+  "1c96ff8146ff993b0bec51402a6e03fde137da601d0e1e41ea4ffbe15e0bcc46": {
+    "file": "IMG-20261205-WA0107.jpg",
+    "outcome": "published",
+    "event_id": "c75ad991d521",
+    "title": "Book Launch under Gyanpath Series: Sarasvatam - Kathak ki Parchhai mein Thumri",
+    "processed": "2026-12-05"
+  },
+  "4684e485fedc012976002d7734fe61e814faedea76b1ad5fd65a38975e2993e1": {
+    "file": "IMG-20261205-WA0108.jpg",
+    "outcome": "published",
+    "event_id": "25f3e803847c",
+    "title": "Contemplative Ekadash: 11 Contemporary Voices from Bharat",
+    "processed": "2026-12-05"
+  },
+  "2705d70986856f4b97ebe723b6d59e9ece5eecbcf98fe637b678ffadff405179": {
+    "file": "IMG-20261205-WA0109.jpg",
+    "outcome": "published",
+    "event_id": "76a2cfc3f8e2",
+    "title": "All Living Things Environmental Film Festival (ALT EFF 2026)",
+    "processed": "2026-12-05"
+  },
+  "1c05d378d40a31541c21584a54b8d204bcd15ba805d630515a903d91b2b1eed6": {
+    "file": "IMG-20261205-WA0110.jpg",
+    "outcome": "published",
+    "event_id": "4d51979c48c6",
+    "title": "Theatre Show: Unsuni Awaaze",
+    "processed": "2026-12-05"
   }
 }

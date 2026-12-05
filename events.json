@@ -7943,40 +7943,6 @@
       "added": "2026-11-30"
     },
     {
-      "id": "65ad5c1fac76",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "Unsuni Awaaze",
-      "category": "Theatre",
-      "organiser": "Triveni Theatre Students",
-      "description": "A theatre performance by Triveni Theatre Students, directed by Arvind Gaur.",
-      "details": null,
-      "date": "2026-12-11",
-      "end_date": null,
-      "start_time": "19:00",
-      "end_time": null,
-      "venue": "Triveni Auditorium",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "First-come, first-served seating.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/052745ea7efa.jpg",
-      "thumb": "thumbs/052745ea7efa.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQH/xAAlEAACAgIBAgYDAAAAAAAAAAABAgADBBESIYEFEzFRcZFBU2H/xAAXAQEBAQEAAAAAAAAAAAAAAAABAwAC/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAEREiH/2gAMAwEAAhEDEQA/AMS/xCuwVk1+WFUL0XXL+ziZ1CErYrd16ybEx2zdKWVEB1tm69pf4hjccOhMvaWgkIdbJHsfj89pzywppwnsz8dmBUMBr2hM4oT6KB8QjA2zYxGsp481Xo29rsH01H5N6vTXXUrNxOz5rb+pNCBTKFlbf11fZhGQjTZR/9k=",
-      "source_files": [
-        "done/Screenshot 2026-11-30 at 7.44.39 PM.png"
-      ],
-      "image_hashes": [
-        "052745ea7efa81f9c40c4010bbdb833a98d1498f04aa4a5ec4a30e30bcdb0a7c"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-11-30"
-    },
-    {
       "id": "66a0b7bdcb40",
       "status": "published",
       "grouping_uncertain": false,
@@ -10168,6 +10134,145 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-04"
+    },
+    {
+      "id": "c75ad991d521",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Book Launch under Gyanpath Series: Sarasvatam - Kathak ki Parchhai mein Thumri",
+      "category": "Literature",
+      "organiser": "Indira Gandhi National Centre for the Arts",
+      "description": "Book launch of \"Kathak ki Parchhai mein Thumri\" by Dr. Khushboo Panchal, followed by a Kathak performance by Dr. Khushboo Panchal. Guests include Shri Gajendra Singh Shekhawat as Chief Guest.",
+      "details": null,
+      "date": "2026-12-08",
+      "end_date": null,
+      "start_time": "17:30",
+      "end_time": null,
+      "venue": "Samvet Auditorium, Ground Floor, IGNCA, Janpath building, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/1c96ff8146ff.jpg",
+      "thumb": "thumbs/1c96ff8146ff.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIFBAMG/8QAJhAAAgIBAwMDBQAAAAAAAAAAAQIAAxEEEiEFUXETMTQiIzJhgf/EABcBAQEBAQAAAAAAAAAAAAAAAAQBAgP/xAAbEQEAAgMBAQAAAAAAAAAAAAABABECEiEDMf/aAAwDAQACEQMRAD8Ar9P1y6jTDcdlvkZbwJrrdmbDF+/K4kLS9H1NHVK7hsNSspDM3JwO0s6dSPUIQVncVBJHPiF4HInKnJqOW54wIRCjn8QFGPYwh1bmgI7BLEV12s6fVXk8ZnJaFZq1eqsVn7rYY5Fn6mHoHwf6ZUb3WdhrkmRq1Fu1FNb7XsVT2JhPLa75lvmEmsRj4ifZ/9k=",
+      "source_files": [
+        "done/IMG-20261205-WA0107.jpg"
+      ],
+      "image_hashes": [
+        "1c96ff8146ff993b0bec51402a6e03fde137da601d0e1e41ea4ffbe15e0bcc46"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "25f3e803847c",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Contemplative Ekadash: 11 Contemporary Voices from Bharat",
+      "category": "Art",
+      "organiser": null,
+      "description": "Exhibition of works by 11 contemporary voices from Bharat, presented as an inauguration of the Contemplative Ekadash show.",
+      "details": null,
+      "date": "2026-12-05",
+      "end_date": "2026-12-10",
+      "start_time": "11:00",
+      "end_time": "19:00",
+      "venue": "Visual art Gallery, India Habitat Centre, New Delhi, India",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Inauguration on 5 December 2026 at 5:30 PM, inaugurated by Shri Miteshbhai Patel.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/4684e485fedc.jpg",
+      "thumb": "thumbs/4684e485fedc.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAEDBAUG/8QAJxAAAgIBAwIFBQAAAAAAAAAAAQIDEQAEEiEFMRMiI0GhMkJRcoH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAFxEBAQEBAAAAAAAAAAAAAAAAAQACEf/aAAwDAQACEQMRAD8A6wRgwghbNZOHZIfLTAd6GUv0FFHkdwaycflcEBif2xTlONklLwK9sMWpdfFI3CwBYvthhWUdFOxiljc3J4jbQp+3+5eFmL/S3xmnk0EjyOCVpmN05HF5JtFqYNWJtHKFAvaHctXxz75nlWpyR0Z2khnd73NOxa/zQwzN6foTBE6lgxLlib72BhlhPWhe3//Z",
+      "source_files": [
+        "done/IMG-20261205-WA0108.jpg"
+      ],
+      "image_hashes": [
+        "4684e485fedc012976002d7734fe61e814faedea76b1ad5fd65a38975e2993e1"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "76a2cfc3f8e2",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "All Living Things Environmental Film Festival (ALT EFF 2026)",
+      "category": "Film",
+      "organiser": null,
+      "description": "An environmental film festival presenting cinema on nature and ecology, framed by the theme \"Art as witness. Joy as resistance. Cinema as a path home to each other.\"",
+      "details": null,
+      "date": "2026-12-10",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": "21:00",
+      "venue": "Goethe-Institut/Max Mueller Bhavan, 3 Kasturba Gandhi Marg, New Delhi - 110 001",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2705d7098685.jpg",
+      "thumb": "thumbs/2705d7098685.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBAX/xAAjEAACAgICAQQDAAAAAAAAAAABAgMRAAQhMRIUIkFRYXHB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgED/8QAGxEAAwACAwAAAAAAAAAAAAAAAAERAhIDITH/2gAMAwEAAhEDEQA/AJL6Yr7m7A7J+szzzQmQKiUqnkrfP3kdeKGWNSdyQsaHikJJuusgNeeIXsqyPyQGFE/FjkHvMFjWR8b9Zu3JtNpQdNHWPx577wzlyxyKw8ZHUEXTXhj0Dqg1tyWKIRR/nqro/GLPPPKbdSeACW9xI/Z/mQhYq/HzlnlYKaOKR9GlpF3Z2tzzhi31hlDT/9k=",
+      "source_files": [
+        "done/IMG-20261205-WA0109.jpg"
+      ],
+      "image_hashes": [
+        "2705d70986856f4b97ebe723b6d59e9ece5eecbcf98fe637b678ffadff405179"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "4d51979c48c6",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Theatre Show: Unsuni Awaaze",
+      "category": "Theatre",
+      "organiser": "Triveni Theatre Students",
+      "description": "A theatre show titled \"Unsuni Awaaze\" performed by Triveni Theatre students, directed by Arvind Gaur.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "First come first served seating. First-come, first-served seating.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/1c05d378d40a.jpg",
+      "thumb": "thumbs/1c05d378d40a.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQF/8QAJhAAAgEDAwQBBQAAAAAAAAAAAQIRAAMEEiFRBRMxQRUjcYGRof/EABcBAAMBAAAAAAAAAAAAAAAAAAABAwL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAAjH/2gAMAwEAAhEDEQA/AOCmOox8dnsNPcbuHkeqf0lPoZCG0C5I0sTGmk42OHsXHyLzoQBogmDzP8/dT01j231liZHuhuNa2XSYMH7b0UEydqKS7LaGZdxbl1rhCAbExHnwanp+tkuE7GR6in2WPx1wyZEQfyKTjMxDSx8800I00vuRpbbkUVaaKS7/2Q==",
+      "source_files": [
+        "done/IMG-20261205-WA0110.jpg",
+        "done/Screenshot 2026-11-30 at 7.44.39 PM.png"
+      ],
+      "image_hashes": [
+        "1c05d378d40a31541c21584a54b8d204bcd15ba805d630515a903d91b2b1eed6",
+        "052745ea7efa81f9c40c4010bbdb833a98d1498f04aa4a5ec4a30e30bcdb0a7c"
+      ],
+      "source_labels": [
+        "poster",
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-11-30"
     }
   ]
 }
