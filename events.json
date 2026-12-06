@@ -10594,6 +10594,83 @@
       ],
       "rung": "haiku-high",
       "added": "2026-12-06"
+    },
+    {
+      "id": "0eb5b1384871",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Women Writers in Conversation: Githa Hariharan and Pallavi Aiyar",
+      "category": "Literature",
+      "organiser": "Instituto Cervantes New Delhi",
+      "description": "A conversation between writers Githa Hariharan and Pallavi Aiyar, moderated by Antonia Navarro Tejero, on literature, identity, belonging and the social and political realities that shape the world.",
+      "details": "WOMEN WRITERS IN CONVERSATION | Githa Hariharan and Pallavi Aiyar\n\nWhat does it mean to be a writer in a world shaped by multiple identities, competing histories and changing ideas of belonging?\n\nJoin two distinguished Indian writers, Githa Hariharan and Pallavi Aiyar, for a conversation on literature, identity and the social and political realities that shape our world.\n\n8 December 2026\n16:30\nInstituto Cervantes New Delhi\nFREE ENTRY\nRegister here: https://bit.ly/Form_InternationalConference\n\nChaired by Antonia Navarro Tejero (University of Córdoba), the discussion will explore how writers challenge established narratives, reflect on the many Indias that coexist within and beyond national borders, and navigate questions of travel, displacement and cultural identity. The conversation will also consider the role of literature in fostering plurality, dissent and critical reflection in times of democratic uncertainty and rapid technological change.\n\nAs part of the \"10th International Conference of AEEII: Spain and India at Academic Crossroads\"",
+      "date": "2026-12-08",
+      "end_date": null,
+      "start_time": "16:30",
+      "end_time": null,
+      "venue": "Instituto Cervantes New Delhi",
+      "registration_link": "https://bit.ly/Form_InternationalConference",
+      "confidence": "high",
+      "notes": "Free entry.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d1b6c5fb9d7f.jpg",
+      "thumb": "thumbs/d1b6c5fb9d7f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIGBQME/8QAJxAAAgEDAgUEAwAAAAAAAAAAAQIDAAQRBSESMUFhcTI0gcGRobH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAbEQACAgMBAAAAAAAAAAAAAAAAEQESAiExQf/aAAwDAQACEQMRAD8AqJTMsjYfCk7ZIH1TQGTAMsh7bqQf1WZrFtdyX0MkaxNEORbmpxjGPzT3NtcLcQTMFdI0PEwcIB8dql6NnoVVnky3DnfnwmitO3WGWIOiqVPXIP8AKKWCMQazA8yGS8iKlgW32Fdrq6029imAuwAVwWV8hcdcfFRQ5DxXstPYX3j6rVFBTk54VljqOmWMBjbUYXZ2Ls3pyT2oqDfp4oppAM//2Q==",
+      "source_files": [
+        "done/935837652_1638543153989413_1903439423756337769_n.png.jpg",
+        "done/IMG_20261206_172422.jpg"
+      ],
+      "image_hashes": [
+        "d1b6c5fb9d7fcba01983ee4287ceb6dd80611cf6a0359f9e1eadb858abf83b23",
+        "d7179125910e4eda0183738d950a349eee1aac06b2d3f96a62d2938b0272276e"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "8d0fad937fa4",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "2 Concerts & 3 Workshops",
+      "category": "Music",
+      "organiser": null,
+      "description": "A series of music and performing arts events bringing together Austrian and Ukrainian artists, combining a music-theatre performance, a percussion solo and workshops led by the participating artists. Includes the concerts POLYXENA by Fox On Ice and Rhythm of Calm by Oleksandr Seleznov.",
+      "details": null,
+      "date": "2026-12-08",
+      "end_date": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "venue": "Triveni (Sculpture Court and Triveni Auditorium)",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry, first-come, first-served seating. Workshops require registration via the link in the organiser's bio. Concerts run from 6:30 PM and 8:30 PM onwards.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/4a9071445921.jpg",
+      "thumb": "thumbs/4a9071445921.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwX/xAAiEAABAwMEAwEAAAAAAAAAAAABAAIRAyExEkFxsSIjMoH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQID/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A7AZdjHkvHlc5ytKZ1Mk7k9lKPZqn5kRzCdIFtMA5v2uTStLRsEJoQYGsAYnpUyqHG7o5hScpbKjYPacOB/UKKHweUKD/2Q==",
+      "source_files": [
+        "done/946066933_18393042448235018_5974659874823099385_n.jpg",
+        "done/942401285_18393042376235018_4006806983795758502_n.jpg",
+        "done/943265142_18393042379235018_6430410703704523314_n.jpg"
+      ],
+      "image_hashes": [
+        "4a9071445921b274cddef4f268ef02af1dc9d12d5cd1c4d42136bc52bcd66ea9",
+        "287b60c9f1e27c93f5753b915e9af1045e3bfcbe441eb71d47e3956f3407392d",
+        "970ba2cc4eafb347cfc2b1389e8fe45989aefba2e85827437ca7e07b47087117"
+      ],
+      "source_labels": [
+        "poster",
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-06"
     }
   ]
 }
