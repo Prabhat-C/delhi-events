@@ -10449,6 +10449,40 @@
       ],
       "rung": "sonnet-medium",
       "added": "2026-12-06"
+    },
+    {
+      "id": "53e2d71e8708",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "G'Day Namaste New Delhi",
+      "category": "Film",
+      "organiser": null,
+      "description": "New Delhi programme of the G'Day Namaste Film Festival 2026, a showcase of Australian content.",
+      "details": null,
+      "date": "2026-12-07",
+      "end_date": "2026-12-12",
+      "start_time": null,
+      "end_time": null,
+      "venue": null,
+      "registration_link": "https://mailchi.mp/mumbaifilmfest/mgw4qv5fqa",
+      "confidence": "low",
+      "notes": "Dates are those printed on the festival poster for the whole festival; the New Delhi screening dates and venue are not stated.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2fc73bede44d.jpg",
+      "thumb": "thumbs/2fc73bede44d.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCAwQG/8QAIRAAAgEEAgIDAAAAAAAAAAAAAQIAAwQRIQVBEmJxc+H/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AFfHXVCnaUleoFZScg08538Ri3JccG3ofV+TmaBPko9pfcMSUz1KM9yyvc1Xp7VnJGsazCQzkknswhH/2Q==",
+      "source_files": [
+        "done/IMG_20261206_124301.jpg"
+      ],
+      "image_hashes": [
+        "2fc73bede44d97d7ca8f2d044e70e5f2760970ae871b32c21db3bd8e5b27cfd3"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-06"
     }
   ]
 }

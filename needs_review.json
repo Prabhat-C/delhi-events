@@ -15,6 +15,23 @@
         "done/Screenshot 2026-12-06 at 12.26.53 AM.png",
         "done/Screenshot 2026-12-06 at 12.27.29 AM.png"
       ]
+    },
+    {
+      "id": "53e2d71e8708",
+      "status": "held",
+      "title": "G'Day Namaste New Delhi",
+      "date": "2026-12-07",
+      "confidence": "low",
+      "reasons": [
+        "confidence is low",
+        "venue missing",
+        "no poster"
+      ],
+      "poster": "posters/2fc73bede44d.jpg",
+      "thumb": "thumbs/2fc73bede44d.jpg",
+      "source_files": [
+        "done/IMG_20261206_124301.jpg"
+      ]
     }
   ]
 }
