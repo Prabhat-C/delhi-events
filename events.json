@@ -8221,43 +8221,6 @@
       "added": "2026-12-01"
     },
     {
-      "id": "65554c927784",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "Polyxena and Oleksandr Seleznov: Concerts and Workshops",
-      "category": "Music",
-      "organiser": null,
-      "description": "A performing arts concert, POLYXENA by Fox On Ice, blending theatre, cinema, literature and alternative rock on the silenced voices of women in war, and Rhythm of Calm, a percussion solo by Oleksandr Seleznov combining improvisation, meditative listening and sound healing.",
-      "details": null,
-      "date": "2026-12-08",
-      "end_date": null,
-      "start_time": "15:00",
-      "end_time": null,
-      "venue": "Triveni Auditorium",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "Free entry, first-come-first-served seating. Poster gives 3 PM onwards; the schedule lists POLYXENA at 6:30 PM and Rhythm of Calm at 8:30 PM.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/b2f4e6415d2b.jpg",
-      "thumb": "thumbs/b2f4e6415d2b.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAEDBAIF/8QAIxAAAgECBgIDAAAAAAAAAAAAAQIAESEDEjEyYXETIkFCov/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwD1whw2Zc5IYuw4sJVPWpJYlqG50t8TjG3LzmH5lEzeNKU2jXqc2lIRCtLwkEmTyVOhFct+KR+yqApW1PtxGu4THibn7lG5Ta7X7hMK6Qgf/9k=",
-      "source_files": [
-        "done/IMG-20261201-WA0013.jpg",
-        "done/IMG-20261201-WA0014.jpg"
-      ],
-      "image_hashes": [
-        "b2f4e6415d2b124ce157c114e5e515d828023d25693269b69d51197ab9e527cb",
-        "da5e6be0bb058a9d7b9940b437c9edf8c9ca7c3a4386bbc306321bbea5bbe821"
-      ],
-      "source_labels": [
-        "poster",
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-01"
-    },
-    {
       "id": "93f9e19df909",
       "status": "published",
       "grouping_uncertain": false,
