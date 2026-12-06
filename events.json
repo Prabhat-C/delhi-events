@@ -10483,6 +10483,111 @@
       ],
       "rung": "sonnet-medium",
       "added": "2026-12-06"
+    },
+    {
+      "id": "f2af1376bab5",
+      "status": "held",
+      "grouping_uncertain": true,
+      "title": "India-Germany: 75 Years of Diplomatic Relations",
+      "category": "Festivals",
+      "organiser": null,
+      "description": "Celebration of 75 years of diplomatic relations between India and Germany, 1951-2026.",
+      "details": null,
+      "date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue": null,
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/644c0cf538ce.jpg",
+      "thumb": "thumbs/644c0cf538ce.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECAwb/xAAeEAACAgIDAQEAAAAAAAAAAAAAAQIRAxIhcZExgf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A7MywZZZVPaDjrKi922qfhXGoxvWDj+EGgITtXTXYKGvH1+iubtgAEqVW32AAP//Z",
+      "source_files": [
+        "done/924253133_18659592118043453_4188471543360289014_n.jpg"
+      ],
+      "image_hashes": [
+        "644c0cf538ceeae88a3c0cd31cf91571d55b94cc67562cdb2198365be462c956"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "29a3da6e2d66",
+      "status": "published",
+      "grouping_uncertain": true,
+      "title": "Jazz Carnatic: The Jakob Manz Karthik Mani Project",
+      "category": "Music",
+      "organiser": null,
+      "description": "A jazz and Carnatic music performance by The Jakob Manz Karthik Mani Project, combining jazz with Carnatic music from India and Germany.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "The Piano Man Eldeco Centre, Saket (Eldeco Centre, Hauz Rani, Malviya Nagar, New Delhi, Delhi 110017)",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/3de2a4ba3c87.jpg",
+      "thumb": "thumbs/3de2a4ba3c87.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAcEAEAAgIDAQAAAAAAAAAAAAABAAIREiExQQP/xAAYAQACAwAAAAAAAAAAAAAAAAABAgAEBf/EABkRAQEAAwEAAAAAAAAAAAAAAAABAhExIf/aAAwDAQACEQMRAD8A7a1U8Jn9LVornIZVPJrRNQc4kXtT5vVS9+MMz94zzS7azLFgTpiRR2qPHJ51EF6aLeyda32tc2Q7YiQMuKxEQGf/2Q==",
+      "source_files": [
+        "done/926362438_18659592106043453_6569912544856214080_n.jpg"
+      ],
+      "image_hashes": [
+        "3de2a4ba3c87c2e5e62bd1ec1c06dd2e97216ed2dc8ca90d6a98c403be9db4db"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "22e929b40e10",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Werner Herzog The Great India Encounter",
+      "category": "Film",
+      "organiser": null,
+      "description": "A screening retrospective of films by Werner Herzog, including Fitzcarraldo, Aguirre, The Wrath of God, Grizzly Man and Nosferatu The Vampyre. It also includes a masterclass by Herzog with a Q & A moderated by Shivendra Singh Dungarpur.",
+      "details": null,
+      "date": "2027-01-29",
+      "end_date": "2027-01-31",
+      "start_time": "18:00",
+      "end_time": "19:00",
+      "venue": "PVR Plaza CP; India Habitat Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Screenings are at two venues across three days, so times differ by film. Start and end times are the first screening (6:00 PM, 29 January) and the last screening (7:00 PM, 31 January). The masterclass by Werner Herzog is on 30 January at 11:00 AM at India Habitat Centre.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/9a782e1bd91e.jpg",
+      "thumb": "thumbs/9a782e1bd91e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAAAAQFAQID/8QAJBAAAgEDAgYDAAAAAAAAAAAAAQIAAwQREjEFEyEiMkFRcXL/xAAYAQACAwAAAAAAAAAAAAAAAAACAwAEBf/EAB0RAAICAgMBAAAAAAAAAAAAAAABERICA0FRYZH/2gAMAwEAAhEDEQA/ALirVQOaYuAtU+KlhvCGqr4rOuMet5X3rlOIjTa27PrGl2fDE9PUk866yC1vTBG3cJjPXCXqLadpJ67bk/cSEK9+fG1Qj51xFUfa+h1Zxq0qp4sGFsSgYHmY6SwbWGGFYj9Cb+5mTLY8ongWlAiIiwj/2Q==",
+      "source_files": [
+        "done/941393576_18576328606072204_890182002415427636_n.webp",
+        "done/945279501_18576328630072204_1569906568303610177_n.webp"
+      ],
+      "image_hashes": [
+        "9a782e1bd91e6c7ddb7478cc4178c963b44c433f8f5cd2413201513596969305",
+        "1a871a65c4697b2f9a98bf6af55748b10b48d763063db5f5d77cf3df9f72c3a4"
+      ],
+      "source_labels": [
+        "poster",
+        "poster"
+      ],
+      "rung": "haiku-high",
+      "added": "2026-12-06"
     }
   ]
 }

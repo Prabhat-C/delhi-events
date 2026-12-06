@@ -1,3 +1,38 @@
 {
-  "review": []
+  "review": [
+    {
+      "id": "f2af1376bab5",
+      "status": "held",
+      "title": "India-Germany: 75 Years of Diplomatic Relations",
+      "date": null,
+      "confidence": "low",
+      "reasons": [
+        "date missing or not YYYY-MM-DD: None",
+        "confidence is low",
+        "grouping uncertain: check whether these screenshots belong to one post",
+        "venue missing",
+        "no poster"
+      ],
+      "poster": "posters/644c0cf538ce.jpg",
+      "thumb": "thumbs/644c0cf538ce.jpg",
+      "source_files": [
+        "done/924253133_18659592118043453_4188471543360289014_n.jpg"
+      ]
+    },
+    {
+      "id": "29a3da6e2d66",
+      "status": "published",
+      "title": "Jazz Carnatic: The Jakob Manz Karthik Mani Project",
+      "date": "2026-12-19",
+      "confidence": "high",
+      "reasons": [
+        "grouping uncertain: check whether these screenshots belong to one post"
+      ],
+      "poster": "posters/3de2a4ba3c87.jpg",
+      "thumb": "thumbs/3de2a4ba3c87.jpg",
+      "source_files": [
+        "done/926362438_18659592106043453_6569912544856214080_n.jpg"
+      ]
+    }
+  ]
 }
