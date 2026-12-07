@@ -10895,6 +10895,40 @@
       ],
       "rung": "haiku-medium",
       "added": "2026-12-07"
+    },
+    {
+      "id": "fce3926994b8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "IIC Winter Festival of Dance",
+      "category": "Dance",
+      "organiser": "India International Centre",
+      "description": "A dance festival featuring a Kuchipudi duet recital and an Odissi duet recital. Performers include Kiranmayee Madupu and PB Vaishnavi, and Surajit Som and Srijita Sanyal.",
+      "details": null,
+      "date": "2026-12-09",
+      "end_date": null,
+      "start_time": "17:30",
+      "end_time": null,
+      "venue": "C.D. Deshmukh Auditorium, India International Centre, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Kuchipudi duet recital at 05:30 PM; Odissi duet recital at 06:30 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/b0f9ee98cd9b.jpg",
+      "thumb": "thumbs/b0f9ee98cd9b.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBv/EACQQAAEDBAAGAwAAAAAAAAAAAAECBBIAAxExFBUhI0FRcZGh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQP/xAAbEQABBQEBAAAAAAAAAAAAAAACAAEREyEDEv/aAAwDAQACEQMRAD8AzvKroZhwQMQC4y6xzvVKU2ysJRmQGiMftXh3lhbbJWs24ARUBv59Uo2Y92WCNADI+jUQN99K5coiFK9b3G9+F0gqiDvxRVnBrcAXFLBJ2SMUU2C2JpJ9Zf/Z",
+      "source_files": [
+        "done/IMG-20261207-WA0008.jpg"
+      ],
+      "image_hashes": [
+        "b0f9ee98cd9b4362ea5500928370dc984af1563873cf11af3422da3f0206fe23"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-07"
     }
   ]
 }
