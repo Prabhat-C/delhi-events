@@ -10861,6 +10861,40 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-07"
+    },
+    {
+      "id": "7274919fd8e8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bars, Barricades & Beyond: Nurturing Hope in the face of Judicial Apathy",
+      "category": "Talks",
+      "organiser": "APCR",
+      "description": "A youth-led discussion on judicial apathy, held on the eve of Human Rights Day. Speakers include Neha Bora, Nashra Naeem, Gurmeher Kaur, Viraj, Danish Ali and Alfauz Azmi, moderated by Zeba and Aqsa.",
+      "details": null,
+      "date": "2026-12-09",
+      "end_date": null,
+      "start_time": "15:00",
+      "end_time": null,
+      "venue": "Press Club of India",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Attendees are asked to bring letters or solidarity messages, which will be collected at the venue.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/655e0fd2d358.jpg",
+      "thumb": "thumbs/655e0fd2d358.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFBAL/xAAtEAACAgECAwMNAAAAAAAAAAABAgMRAAQxEiFRBTLBFCIzQWFxcoKxstHh8P/EABcBAAMBAAAAAAAAAAAAAAAAAAACAwH/xAAZEQACAwEAAAAAAAAAAAAAAAAAAQIREiH/2gAMAwEAAhEDEQA/ALEvaEITzNTZsbx3f94ZyNUWSzrYwSO6Y+E5IVYWjp3Lc6ur5k+zpgW8qPHKrRFG5C9z12yKkVcS3Fq4o0qbUK7Xdj9YZEIWOlU0B1P5ww0aooYmmlTUMHXgj3L1uKxzJGhJbikoqKHqvNes9OvuP1yRJ3tV8v3DH5QtW0PMEANKzAWd0OGbNRunw+Jwwwg0z//Z",
+      "source_files": [
+        "done/IMG-20261207-WA0007.jpg"
+      ],
+      "image_hashes": [
+        "655e0fd2d3584f647631d771f8fa24dd00b4773a6490b373f66674bf9c6495df"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-07"
     }
   ]
 }
