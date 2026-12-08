@@ -14,6 +14,22 @@
       "source_files": [
         "done/IMG-20261208-WA0013.jpg"
       ]
+    },
+    {
+      "id": "3eab656922c5",
+      "status": "published",
+      "title": "Man on the Run",
+      "date": "2026-12-09",
+      "confidence": "high",
+      "reasons": [
+        "no poster"
+      ],
+      "poster": "posters/b1a7537d73e6.jpg",
+      "thumb": "thumbs/b1a7537d73e6.jpg",
+      "source_files": [
+        "done/IMG-20261209-WA0003.jpg",
+        "done/IMG-20261209-WA0004.jpg"
+      ]
     }
   ]
 }
