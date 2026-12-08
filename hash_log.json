@@ -3435,5 +3435,54 @@
     "event_id": "fce3926994b8",
     "title": "IIC Winter Festival of Dance",
     "processed": "2026-12-07"
+  },
+  "ab5bf8f7fcec0330aff4cd523a905e8c138fadaaa84d72c620c49b7e19549ef8": {
+    "file": "IMG-20261208-WA0005.jpg",
+    "outcome": "published",
+    "event_id": "9a8b39f3e35c",
+    "title": "Sanskriti 2026",
+    "processed": "2026-12-08"
+  },
+  "3509272af69c1eb6fba6d8d3e6e94cb12e910bea0ff11e13f1ade268b6c29b04": {
+    "file": "IMG-20261208-WA0006.jpg",
+    "outcome": "published",
+    "event_id": "cf957582f385",
+    "title": "Musical Evening: Michel Deneuve",
+    "processed": "2026-12-08"
+  },
+  "45cf9494e66e9ad93a8960041302abdbd18344c07a17fbc794510ec6f1b5e2a5": {
+    "file": "IMG-20261208-WA0008.jpg",
+    "outcome": "published",
+    "event_id": "fdca4c468e05",
+    "title": "SPAND: From the Pulse of Creation to the Wholeness of Being",
+    "processed": "2026-12-08"
+  },
+  "e1e2735c6c22e8d6a5eceee1a6369d2a3776810796a70c0bbc77f0b6e5029fc9": {
+    "file": "IMG-20261208-WA0009.jpg",
+    "outcome": "published",
+    "event_id": "a3152c055b41",
+    "title": "Lay of the Land: Communities, Data and the Making of Modern India",
+    "processed": "2026-12-08"
+  },
+  "f39f9f599dea724cfc81b6e434c0afa54b98eaadcb29c6daeaf4a66aa2e58774": {
+    "file": "IMG-20261208-WA0012.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "6c052ba191d1",
+    "title": "Flamenco Returns Home",
+    "processed": "2026-12-08"
+  },
+  "00c1ef3f1605dd04614e55e00789fbb6862620df73954b0636e18f78bd6d2356": {
+    "file": "IMG-20261208-WA0013.jpg",
+    "outcome": "published",
+    "event_id": "93527c9f99db",
+    "title": "Music Workshop: Discover the Magical Sounds of Cristal Baschet",
+    "processed": "2026-12-08"
+  },
+  "c3ef681e1f2953d44a614671e935229349c842f2fbf6830e511b8f55d3d8a408": {
+    "file": "IMG-20261208-WA0014.jpg",
+    "outcome": "published",
+    "event_id": "8444275605b3",
+    "title": "Hamsa Sutra: Flights of Love",
+    "processed": "2026-12-08"
   }
 }

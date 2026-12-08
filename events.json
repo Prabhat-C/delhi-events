@@ -8289,12 +8289,15 @@
       "thumb": "thumbs/ba73fc86bcc1.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYCAwUE/8QAJxAAAgIBAgUDBQAAAAAAAAAAAQIDEQAEIQUSEzFBFHKxIjNhccH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAZEQADAQEBAAAAAAAAAAAAAAAAAQIREjH/2gAMAwEAAhEDEQA/AFdYqDtIatSUF9zeNHBtZp4eCwQuoM781Hl/JrfFxNKWAkdX6d/SKu83NPpVkR5puYRwrzoY9r3ruRg3jw1mOodb4aKdSSJC6xkgEWVAvc4ZKydPpyA1GIHfc4ZRkcHQCxGtDNLKy0A6FANq8d8qGl1voo4ZFnPTVgwMZogm/isZG+/H7T85bJ2l9v8AMia1sWsFT0uqjAVYNTsPCMMMaz4/QwytA//Z",
       "source_files": [
-        "done/IMG-20261201-WA0025.jpg"
+        "done/IMG-20261201-WA0025.jpg",
+        "done/IMG-20261208-WA0012.jpg"
       ],
       "image_hashes": [
-        "ba73fc86bcc1bd7363189a2f05eaad81ee9ad498319a8d8454b2bbf93571fa82"
+        "ba73fc86bcc1bd7363189a2f05eaad81ee9ad498319a8d8454b2bbf93571fa82",
+        "f39f9f599dea724cfc81b6e434c0afa54b98eaadcb29c6daeaf4a66aa2e58774"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -10929,6 +10932,210 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-07"
+    },
+    {
+      "id": "9a8b39f3e35c",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Sanskriti 2026",
+      "category": "Festivals",
+      "organiser": "Saniddhya (A Cultural Society)",
+      "description": "A 2-day classical music and dance festival, held in collaboration with Maithili Bhojpuri Academy, Delhi.",
+      "details": null,
+      "date": "2026-12-09",
+      "end_date": "2026-12-10",
+      "start_time": "16:30",
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free event.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/ab5bf8f7fcec.jpg",
+      "thumb": "thumbs/ab5bf8f7fcec.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGQABAQEAAwAAAAAAAAAAAAAAAAQDAgUG/8QAJBAAAgIBBAICAwEAAAAAAAAAAQIDEQAEBRIxIWETQSJRkaH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAQD/xAAXEQEBAQEAAAAAAAAAAAAAAAAAATER/9oADAMBAAIRAxEAPwD0ahwWs2CbFnr1nGeVoYWkpWI6A+z0MxZZTOaekLerH+ZHuzKDHpZS3xspkaQdrX7GCTp1ftmpbXadpHQRskjIQDYNfYxk2x6uGbSSPyVblbrxfXnGS60VrLJ8vEheNnrvOi3nWiHcOc0bKDCVjAIs/kLJ9YximpcaDmt8I0lQklSTxr1/b84xjGL/2Q==",
+      "source_files": [
+        "done/IMG-20261208-WA0005.jpg"
+      ],
+      "image_hashes": [
+        "ab5bf8f7fcec0330aff4cd523a905e8c138fadaaa84d72c620c49b7e19549ef8"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "cf957582f385",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Musical Evening: Michel Deneuve",
+      "category": "Music",
+      "organiser": null,
+      "description": "A musical evening with Michel Deneuve, featuring the magical sounds of the Cristal Baschet.",
+      "details": null,
+      "date": "2026-12-12",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Alliance Française de Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry. Limited seats. Registration is by scanning the QR code on the poster.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/3509272af69c.jpg",
+      "thumb": "thumbs/3509272af69c.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFBgH/xAAkEAACAgIBBAEFAAAAAAAAAAABAgMRAAQhBRITQVExMkJhcf/EABcBAAMBAAAAAAAAAAAAAAAAAAABAgP/xAAZEQADAQEBAAAAAAAAAAAAAAAAAQIRMQP/2gAMAwEAAhEDEQA/AIfSYdd5HbZ+xFs/I/fOanWcNFGAn4hhaj3mLRkWyxPIpqNWMZj2ZvJGNcN3KwpgxAI+Mj0mq48NJpLqK+9DINgkUARYBrjDJnVdx126sk9ouz7wxpUlmibQgpkWPtaM8+wBjev1KSJ1aQyOi8gH6DJno/3OHKIKW7tRbU/k8jLwBVYZMwwA/9k=",
+      "source_files": [
+        "done/IMG-20261208-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "3509272af69c1eb6fba6d8d3e6e94cb12e910bea0ff11e13f1ade268b6c29b04"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "fdca4c468e05",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "SPAND: From the Pulse of Creation to the Wholeness of Being",
+      "category": "Art",
+      "organiser": "India International Centre",
+      "description": "A solo exhibition of 37 paintings by Sangeeta Gupta, inspired by the journey of AadiYogi Shiv and the rhythms of creation, consciousness and being.",
+      "details": null,
+      "date": "2026-12-05",
+      "end_date": "2026-12-16",
+      "start_time": "11:00",
+      "end_time": "19:00",
+      "venue": "Art Gallery, Kamala Devi Complex, Second Floor, India International Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "The inauguration by Shri N. N. Vohra, Former Governor of Jammu & Kashmir, is on 4 December 2026 at 5:30 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/45cf9494e66e.jpg",
+      "thumb": "thumbs/45cf9494e66e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAMBAgYEBf/EACQQAAICAQMCBwAAAAAAAAAAAAECABEDBSFBElExMzRxc4Gx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABoRAAIDAQEAAAAAAAAAAAAAAAABAhESIUH/2gAMAwEAAhEDEQA/ANA7BULAFiBsBzF4nN0ysObLXGm2UFRsRd2JWmAsC/sTKuGnpPXCULG+0JJVHJp+pJnwICrYwxqyNr7T0HrxUgVyZh8HpcfyD9mtx+UfaErg8jSUloawNwkniEBH/9k=",
+      "source_files": [
+        "done/IMG-20261208-WA0008.jpg"
+      ],
+      "image_hashes": [
+        "45cf9494e66e9ad93a8960041302abdbd18344c07a17fbc794510ec6f1b5e2a5"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "a3152c055b41",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Lay of the Land: Communities, Data and the Making of Modern India",
+      "category": "Art",
+      "organiser": "NutGraph Social Data Lab",
+      "description": "An exhibition marking ten years of documenting competing demands over land and natural resources across India, exploring land, ecology, identity and communities through data, storytelling and visual narratives.",
+      "details": null,
+      "date": "2026-12-08",
+      "end_date": "2026-12-11",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Open Palm Court Gallery & OPC Pathways",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e1e2735c6c22.jpg",
+      "thumb": "thumbs/e1e2735c6c22.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMEBQEC/8QAJBAAAgIBAwMFAQAAAAAAAAAAAQIAAxEEITESQZEFEyJCcYH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAIQH/2gAMAwEAAhEDEQA/ANfVa7VI4qoNHuFsfM4nq31KxbVC0l6ygcuAT33Ax3kN+nRi/RlWY7sTk/wxUly0GoXhBvjPH5IrSNNH61DDYEZwRvEq003smW1rEk/VRiI1MXAqg8DxOMBjgeIiI1KFAHEREQ//2Q==",
+      "source_files": [
+        "done/IMG-20261208-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "e1e2735c6c22e8d6a5eceee1a6369d2a3776810796a70c0bbc77f0b6e5029fc9"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "93527c9f99db",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Music Workshop: Discover the Magical Sounds of Cristal Baschet",
+      "category": "Music",
+      "organiser": null,
+      "description": "A music workshop to discover the sounds of the Cristal Baschet with French artist Michel Deneuve.",
+      "details": null,
+      "date": "2026-12-12",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Alliance Française de Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "The workshop will be in French. No registration fees. Limited seats. Scan the QR code on the poster to register.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/00c1ef3f1605.jpg",
+      "thumb": "thumbs/00c1ef3f1605.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgUE/8QAKBAAAgIBAgQFBQAAAAAAAAAAAQIAAwQRIQUSEzEUQUJRYSIycYHh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDezM3FSzwtzAMwB37fGplE6WJkUq6qj3NyIF01P8mHxrCyq+IPlNULa2bVGTf4AYTtxuG5D5VF+QVfo1qyH2I9P6mcjUtkxvwiasqq5SyHUA6HbzhCIKggEODv5aCTZYEIVVBBHvKt6fyI4faICceuvp/RXygntCdEJB//2Q==",
+      "source_files": [
+        "done/IMG-20261208-WA0013.jpg"
+      ],
+      "image_hashes": [
+        "00c1ef3f1605dd04614e55e00789fbb6862620df73954b0636e18f78bd6d2356"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "8444275605b3",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Hamsa Sutra: Flights of Love",
+      "category": "Dance",
+      "organiser": null,
+      "description": "A solo Bharatanatyam performance by Anandita Narayanan, inspired by the eternal ballad of Nala and Damayanti.",
+      "details": null,
+      "date": "2026-12-12",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free event.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c3ef681e1f29.jpg",
+      "thumb": "thumbs/c3ef681e1f29.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQFAgP/xAAjEAACAgICAQQDAAAAAAAAAAABAgADBBESIQUTFDFRQcHx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABkRAAMBAQEAAAAAAAAAAAAAAAABERIhAv/aAAwDAQACEQMRAD8AwcT03QK1YUkAbDamng49d2SitxqrI730P7JKMge2VePaqBviD+pb45DaTUGZR3vuQ3OmmajnKxkpt4Vs1gA7I+4nnkMUtKpYdD7iLTIiJES1VGm0AB+ZuePQVoja25+SYiL0Wnwkza3bIJQgDURESYQ//9k=",
+      "source_files": [
+        "done/IMG-20261208-WA0014.jpg"
+      ],
+      "image_hashes": [
+        "c3ef681e1f2953d44a614671e935229349c842f2fbf6830e511b8f55d3d8a408"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-08"
     }
   ]
 }

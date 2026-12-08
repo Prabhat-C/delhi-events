@@ -1,3 +1,19 @@
 {
-  "review": []
+  "review": [
+    {
+      "id": "93527c9f99db",
+      "status": "published",
+      "title": "Music Workshop: Discover the Magical Sounds of Cristal Baschet",
+      "date": "2026-12-12",
+      "confidence": "high",
+      "reasons": [
+        "possible duplicate of 'Musical Evening: Michel Deneuve' (cf957582f385): same date and venue but different start time (18:00 and 16:00)"
+      ],
+      "poster": "posters/00c1ef3f1605.jpg",
+      "thumb": "thumbs/00c1ef3f1605.jpg",
+      "source_files": [
+        "done/IMG-20261208-WA0013.jpg"
+      ]
+    }
+  ]
 }
