@@ -11309,6 +11309,312 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-09"
+    },
+    {
+      "id": "622891eb3da8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The World Is My Home",
+      "category": "Film",
+      "organiser": "Bindu Prasad, Sunand Prasad & Uphill Films",
+      "description": "A 57-minute film by Nirmal Chander about Devi Prasad, an artist, writer and educationist who was a lifelong pacifist. The film is in English and Hindi.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "CD Deshmukh Auditorium, India International Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Film runs 57 minutes, in English and Hindi.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a6424b169bda.jpg",
+      "thumb": "thumbs/a6424b169bda.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEBQP/xAAjEAACAgEDAwUAAAAAAAAAAAABAgADEQQSMSFBYQUiUXGR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AMZUtNIxWSp4IWdBpm2j2Nn6l9WiUISHYgdlPES1OoCHPjvLsTKy7UZHw67T8YhLbApbohI8kQjYZS6fV2JWdiAHncOZe3qZtpO7S1s7DBbOCZkafhoycmB0sbLk7fwwijiED//Z",
+      "source_files": [
+        "done/IMG-20261209-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "a6424b169bdad6815076bf93de67f05e4bd2c9e1302c8f5dd827656c9ceaf432"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "0ff350df0e9a",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "RASA: The Essence of Dance",
+      "category": "Dance",
+      "organiser": "Kathak Manch",
+      "description": "A kathak dance performance with live music, featuring kathak dancers and musicians on vocals, tabla, sarangi, drums, harmonium and pakhawaj.",
+      "details": null,
+      "date": "2026-12-10",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Stein Auditorium, Indian Habitat Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry is free.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/f8ec2cddc63b.jpg",
+      "thumb": "thumbs/f8ec2cddc63b.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFBgL/xAAnEAACAQQBAgUFAAAAAAAAAAABAgADBBESITFBExQiMlGBobHB4f/EABcBAAMBAAAAAAAAAAAAAAAAAAIDBAH/xAAhEQABAgQHAAAAAAAAAAAAAAAAAQIDERNRBBIUITGR8P/aAAwDAQACEQMRAD8A0huyATtk9hOad6Tnb8yI9xVIZkbhPURjqInzxZhozM6jHwOZAj3qkyym2cjRpcsFAdwzfIGISIt02o3I2746QilxDg9OhMtbpa1pUqAgsDjB4MT4tZQ5CqBnn7fyTratUVwA5ALDIj6tV10wx9x/UtRjeBWZd3FakFqpsbimuSeCYSK9eoW5bP0hNpQrAVYt/dn/2Q==",
+      "source_files": [
+        "done/IMG-20261209-WA0010.jpg"
+      ],
+      "image_hashes": [
+        "f8ec2cddc63bd08d21ce0f52e379417f98710d94d34ae8bc43c29a27ffe05cd8"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "71365b967e68",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Commemorating the 37th Anniversary of Nobel Peace Prize: Interfaith Dialogue on Spirituality and Preserving the Fragile Ecology",
+      "category": "Talks",
+      "organiser": "Tibet House New Delhi",
+      "description": "An interfaith dialogue on spirituality and preserving the fragile ecology, marking the 37th anniversary of the Nobel Peace Prize awarded to the 14th Dalai Lama. The programme also includes a course launch, a publication launch and certificate awards.",
+      "details": null,
+      "date": "2026-12-10",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": "19:30",
+      "venue": "Conference Hall, Tibet House, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Live streamed on the Tibet House Delhi 1965 YouTube channel. Registration is by QR code on the poster.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e282e1b0e1d8.jpg",
+      "thumb": "thumbs/e282e1b0e1d8.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQF/8QAIhAAAgEEAQUBAQAAAAAAAAAAAQIAAwQRITEFEkFRYbHB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwEE/8QAGREAAgMBAAAAAAAAAAAAAAAAAAEDESEC/9oADAMBAAIRAxEAPwDWLcMAMAY84lmtlIHwYjrgvSqhQDg8H3OVcXN0K1ULcEKrtrQ14A1uK5dAUOGs249QmjpS1bjp1GrXyajA5JGDyYRF2E4tOq6J3Y1n6ZBRFQszYUec6jKgHPmJqDut6uff9gGqi9JFZAyPlTwRCTaAC3QD7+wlslI//9k=",
+      "source_files": [
+        "done/IMG-20261209-WA0011.jpg"
+      ],
+      "image_hashes": [
+        "e282e1b0e1d8b4c19ac69bd8ad8c5e562b95be61b8fb6a8659118fd1ede47ad1"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "f7c78cb9b788",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Space: My Notebook",
+      "category": "Literature",
+      "organiser": "India International Centre",
+      "description": "A book discussion on Sharmila Ray's book Space: My Notebook, an exploration of self, memory, solitude and human experience. The panel includes poets, a former civil servant and the author.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Conference Room II, India International Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Tea and coffee will be served at 5:30 PM at the Lounge Verandah.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/badc66fc6990.jpg",
+      "thumb": "thumbs/badc66fc6990.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFBgT/xAAmEAACAgIBAgUFAAAAAAAAAAABAgMRAAQhEjEGMmGRoQUTIkHR/8QAFwEBAQEBAAAAAAAAAAAAAAAAAgMAAf/EABwRAAMAAQUAAAAAAAAAAAAAAAABIQIREhNBcf/aAAwDAQACEQMRAD8At6Win0vRWOJQzVbkeZz6Y6CUMQI+rnm3DV84l96FtgxstlDwbHv2xqxxP0kxg9a35VvD1ReDXYhjz84Y0AUOL4/eGS0EZHb2jFuSq6qSK5rntl3Wf7mnrPRpoge2SdTxLrzkLNrMkp7slEH3yw+1E0Yk/MKB2of3K1RhjqO5OnpHTVemGZ4+Jo0Zli12ZQatzR+MM3Hkzm/E/9k=",
+      "source_files": [
+        "done/IMG-20261209-WA0012.jpg"
+      ],
+      "image_hashes": [
+        "badc66fc699096d8f21a87860fbba74f9b5a88756fd148d3def26fcb0ed02ae9"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "76cda16ec699",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "SPAND: From the Pulse of Creation to the Wholeness of Being",
+      "category": "Literature",
+      "organiser": null,
+      "description": "A narrative experience woven through art, featuring Sundeep Verma and Sangeeta Gupta.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": "17:30",
+      "venue": "India International Centre, Art Gallery, 2nd floor, Kamla Devi Complex, Max Muller Marg, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry from Gate 1.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/9b17e0a1e841.jpg",
+      "thumb": "thumbs/9b17e0a1e841.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAIDBgEEBf/EACUQAAEEAAUDBQAAAAAAAAAAAAEAAgMRBBIhMUEFE1EGIjJhwf/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/ALK/uNiBjLQb1LtqWKxBr4kc0Fx/UHUDhZoYAwvBbmrjc7+Vo43Fvl6dEO4Y5AGmMF3uYL305/EIdixSCnkUhDZO9FHJoc7AbQqKdzQ4WdR9pQ1sh2BrTUJgHUAKrm0BpG1IkifYdXhCWS851Qkj/9k=",
+      "source_files": [
+        "done/IMG-20261209-WA0013.jpg"
+      ],
+      "image_hashes": [
+        "9b17e0a1e841820d961166c1a27c90b895f7532b61e08459b5a652d7f6207f27"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "e3229da67485",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Art Matters CXIII: Flowing With Ganga",
+      "category": "Talks",
+      "organiser": "The Raza Foundation",
+      "description": "A conversation with Paris-based writer and filmmaker Vijay Singh about Flowing With Ganga, with a still from the film Jaya Ganga.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Seminar Hall 2 & 3, Kamladevi Block, India International Centre, 40 Max Mueller Marg, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Tea at 5:45 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/40e251e2d9d4.jpg",
+      "thumb": "thumbs/40e251e2d9d4.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEBf/EACIQAAICAgEDBQAAAAAAAAAAAAECAAMRIQQFEzESIlFhof/EABQBAQAAAAAAAAAAAAAAAAAAAAL/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDbvDdxRr3AZ15jcq2xEwrMuNDH7GtRe5V8Ebi8is2F0BAwNQGnq6nZWnpKI/2fMJEwKsQcahEL/9k=",
+      "source_files": [
+        "done/IMG-20261209-WA0014.jpg"
+      ],
+      "image_hashes": [
+        "40e251e2d9d4602eeec80f715ba5700dc38b033021a9409c23b5d0cb169f2ea7"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "b17e7dff7485",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Swarangan 2026",
+      "category": "Music",
+      "organiser": "AntarHriday Connect Global Foundation",
+      "description": "An evening of music and dance featuring a Bhavai folk dance of Rajasthan, a vocal jugalbandi of the Banaras Gharana, violin, and tabla and harmonium accompaniment. Pt. Bholanath Mishra will be conferred the AntarHriday Connect Samman.",
+      "details": null,
+      "date": "2026-12-24",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "C. D. Deshmukh Auditorium, India International Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Tea at 5:30 PM; guests to be seated by 6:30 PM. Chief guest is Sardar Taranjit Singh Sandhu, Lieutenant Governor of Delhi.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c8fe2d67e32d.jpg",
+      "thumb": "thumbs/c8fe2d67e32d.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAgABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIDAQQG/8QAJRAAAgICAgEDBQEAAAAAAAAAAQIDEQAEEjFhEyFxFCJBUYGh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAD/8QAGREBAAIDAAAAAAAAAAAAAAAAAAFRESEx/9oADAMBAAIRAxEAPwDzC0WpiQPGX2HWQKaVSq8RxUC/nzmxTBmRXEcSqpXmE7+fOIXT0lVQpYEm69zmwJL13hm2TdivGGSVLqdUx0OV95Z5tc7Gs6xBY4UClR+T3d5TX2NSOBoz69uoD/atfzGabQMSx1NSkkMETkb/AGcz1R5m3DIweRmFCzft1hj7DQNIPp1cIBVMAD/mGOODL//Z",
+      "source_files": [
+        "done/IMG-20261209-WA0015.jpg"
+      ],
+      "image_hashes": [
+        "c8fe2d67e32d8185037ea7a800a229f8586ea7a0f6331441c38d4bdfe31e740c"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "b5250cf8cce4",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "गुनाहों का देवता",
+      "category": "Literature",
+      "organiser": "Museo Camera",
+      "description": "A discussion on Dharamvir Bharti's novel Gunahon ka Devta, moderated by Poonam Saxena.",
+      "details": null,
+      "date": "2026-12-18",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": "19:00",
+      "venue": "Museo Camera, Gurugram (nearest metro station: Iffco Chowk)",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry, seating on first-come, first-serve basis. Held in collaboration with Hans Magazine.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/28b52022f5f0.jpg",
+      "thumb": "thumbs/28b52022f5f0.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAwH/xAAkEAACAgICAQMFAAAAAAAAAAABAgADBBETISISMUFCUWGBof/EABcBAQEBAQAAAAAAAAAAAAAAAAQDAQL/xAAbEQEBAAIDAQAAAAAAAAAAAAABAAIRAwQxUf/aAAwDAQACEQMRAD8AvZRtopayitrn2PEt0BvsxbEy8y68JdiGuvR9T79oxnXV01q9rsi714jc5ZQCuxezfoQq6JBao9SKF5WbXyx2YRB6/I/P5hAvZzHyscWP2ZzrafGpxtt77QkfyZ5/NxqMYlCe2DKex9pQ+gzKuNQaJlqn133V1VpxgkKATxnuEon3hONW7v/Z",
+      "source_files": [
+        "done/IMG-20261209-WA0016.jpg"
+      ],
+      "image_hashes": [
+        "28b52022f5f0833f74a646b7ef24de4beb849dd0779daae8a48e04679ca8986a"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "696a589cda2e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The Mughals of India: Book Launch",
+      "category": "Literature",
+      "organiser": "Bloomsbury",
+      "description": "The launch of The Mughals of India, edited by Ziya Us Salam, formally unveiled by Salman Khurshid, followed by a panel discussion on the book.",
+      "details": null,
+      "date": "2026-12-09",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Seminar Halls 1, 2 and 3, Kamaladevi Complex, India International Centre, 40 Max Mueller Marg, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Tea will be served at 6:00 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/0d2a5d5426df.jpg",
+      "thumb": "thumbs/0d2a5d5426df.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAwUG/8QAKBAAAgICAAUBCQAAAAAAAAAAAQIDBAARBRITIUGxFCIxMjNRc6HR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABcRAQEBAQAAAAAAAAAAAAAAAAABMRH/2gAMAwEAAhEDEQA/AOjq1qxpwloYixRSSU3vtily5w+nY6T1VZho+7GNHYx6rv2Ovoj6a+mZt6aGO1fSWLnZo10QAfH6745oK8TMTSxPDGI0eINygAeThldz5av4F9ThmkxLagisNVhZLfIvTXS9JTrt98reg9hiZpo3J8muhOYWT/cnlM3xWLoTxxcwbljHcLryfGGIt8RhlE//2Q==",
+      "source_files": [
+        "done/IMG-20261209-WA0022.jpg"
+      ],
+      "image_hashes": [
+        "0d2a5d5426df05469a0669304607ee29bcad976c05142c0f99f6a9f91f17c753"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-09"
     }
   ]
 }
