@@ -11615,6 +11615,145 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-09"
+    },
+    {
+      "id": "72b5d59a7d2c",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Jashn-e-Jaun Elia",
+      "category": "Literature",
+      "organiser": "Naya Ehsaas Foundation",
+      "description": "A celebration of the poet Jaun Elia with a talk and discussion on his life and poetry, a mushaira, and ghazal singing. Performers include Parveen Mudgal, Farhat Ehsas and Ameer Imam.",
+      "details": null,
+      "date": "2026-12-14",
+      "end_date": "2026-12-14",
+      "start_time": "14:30",
+      "end_time": "18:00",
+      "venue": "Muktadhara Auditorium, Gole Market, Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Sessions include Daastaan-e-Jaun Elia (2:30-3:30 PM), Mushaira (3:30-4:30 PM) and Naghma Saraai ghazal singing (4:30-5:30 PM).",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/b39fe8a4b8a2.jpg",
+      "thumb": "thumbs/b39fe8a4b8a2.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwb/xAAjEAACAgIBBAIDAAAAAAAAAAABAgARAyESIjEyQQQ0UWFx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDl1Ryy1ZJNVubZMDqpLI2MAXZvf6iGZ8XUnEMDo2bEY+Xk2jnkrjYJJEhonBfA3Z3CXhvid+4QVGHlokgX3jbGAnMbA/AMZ7TVfrmIxGBug69wjxeJ/sIF/9k=",
+      "source_files": [
+        "done/IMG-20261209-WA0018.jpg",
+        "done/IMG_20261210_022018.jpg"
+      ],
+      "image_hashes": [
+        "b39fe8a4b8a25b6476cd6237139d27cc98f96846361a2b6363a8e6573130f7d9",
+        "6a2e2b4488575c9e6308e9fcb84a0b34bc4478361a7f7fb705ba5fcebcf83068"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "921325ab7464",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "मोटेराम का सत्याग्रह",
+      "category": "Theatre",
+      "organiser": "Asmita Theatre Group",
+      "description": "A stage production of Munshi Premchand's story Motaram ka Satyagrah, adapted by Habib Tanvir and Safdar Hashmi and directed by Arvind Gaur, with music by Dr Sangeeta Gaur.",
+      "details": null,
+      "date": "2026-12-18",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, Mandi House, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry; seating is first come, first served.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a111077e18a0.jpg",
+      "thumb": "thumbs/a111077e18a0.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUBAgT/xAAlEAACAQMDAgcAAAAAAAAAAAABAgMABBEFEiEiQRMjMVGRwdH/xAAVAQEBAAAAAAAAAAAAAAAAAAABA//EABgRAAMBAQAAAAAAAAAAAAAAAAADEQIi/9oADAMBAAIRAxEAPwBKdUuFZk8WYsHbkTAd/aqxajczTJGlxdFpCAAJx+cUybQ5zu82H1OOipj0O4iuIpVuEQxtuBRcH5qfJaMMiXd3HJMjXEuVcg5k3dh3HFFMo9FjAOWfJOT15+qKbkIw/9k=",
+      "source_files": [
+        "done/IMG-20261210-WA0000.jpg"
+      ],
+      "image_hashes": [
+        "a111077e18a0685c9dec0ef7a62e673e6708f9d74f1dd18fa9510198d5a54a94"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "908b1b559371",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Songs of the Dancing Women",
+      "category": "Music",
+      "organiser": "India International Centre",
+      "description": "An illustrated lecture by Justin McCarthy, a renowned Bharatanatyam dancer, on the musical characteristics of songs used in Bharatanatyam and the socio-cultural position of dancers in pre-Independence India, drawing on his book From the Corner of Her Eye.",
+      "details": null,
+      "date": "2026-12-10",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Annexe Lecture Room II, India International Centre, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/7d15694f31ef.jpg",
+      "thumb": "thumbs/7d15694f31ef.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFA//EAB4QAAICAwEAAwAAAAAAAAAAAAECAxEABBIhMUFR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAMEBf/EABoRAAIDAQEAAAAAAAAAAAAAAAABAhEhMUH/2gAMAwEAAhEDEQA/ANIol4HntfuOa2qkxYMWFLflWTkdGmaNVSUqwFFrvKWttSa3qgOxFHo/ORKr00JqXgrIoErqpvliMMTmGy8zuJuS7FiAPvDBoaoZ0//Z",
+      "source_files": [
+        "done/IMG-20261210-WA0002.jpg"
+      ],
+      "image_hashes": [
+        "7d15694f31ef72184871be170f209c3ca267cb01b3debb10e4ce194588aa3141"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "9ef30f422704",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Mid-Year Review of Indian Economy 2026-27: Manufacturing, Innovation and Viksit Bharat",
+      "category": "Talks",
+      "organiser": "India International Centre",
+      "description": "A mid-year review of the Indian economy with a lead presentation by Rana Hasan on manufacturing, innovation and Viksit Bharat, followed by discussion by TK Arun and Santosh Mehrotra. The event is organised in memory of Dr Malcolm S. Adiseshiah.",
+      "details": null,
+      "date": "2026-12-10",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Conference Room II, India International Centre, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/19629e865a08.jpg",
+      "thumb": "thumbs/19629e865a08.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAUE/8QAIBAAAgICAgIDAAAAAAAAAAAAAQIAEQMSBCEUQTFhkf/EABYBAQEBAAAAAAAAAAAAAAAAAAQBAv/EABgRAQADAQAAAAAAAAAAAAAAAAABAhMS/9oADAMBAAIRAxEAPwDMpOgZgdT7sQcin4sn8kvy20VTZAFQnM1e3BIrqj7jupByUHyHG1N1EmZeScj2Lr7iaiyZP//Z",
+      "source_files": [
+        "done/IMG-20261210-WA0003.jpg"
+      ],
+      "image_hashes": [
+        "19629e865a08049cf2b85f7e369fc7fcbc2d6a553582fe247c8a80cfec7c5d40"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-10"
     }
   ]
 }
