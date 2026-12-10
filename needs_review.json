@@ -1,3 +1,21 @@
 {
-  "review": []
+  "review": [
+    {
+      "id": "31ee493e2266",
+      "status": "published",
+      "title": "Triveni This Weekend",
+      "date": "2026-12-11",
+      "confidence": "medium",
+      "reasons": [
+        "confidence is medium",
+        "possible duplicate of 'Theatre Show: Unsuni Awaaze' (4d51979c48c6): same date and start time, and one venue is worded as a longer version of the other"
+      ],
+      "poster": "posters/cf9c4b3b4e60.jpg",
+      "thumb": "thumbs/cf9c4b3b4e60.jpg",
+      "source_files": [
+        "done/IMG-20261210-WA0010.jpg",
+        "done/IMG_20261210_222932.jpg"
+      ]
+    }
+  ]
 }

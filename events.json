@@ -11768,6 +11768,114 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-10"
+    },
+    {
+      "id": "92251825ca6d",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The Ghost on a White Cycle",
+      "category": "Theatre",
+      "organiser": "People's Theatre Group",
+      "description": "A play by Niloy Roy, presented by People's Theatre Group under the aegis of Deshbandhu Chittaranjan Memorial Society.",
+      "details": null,
+      "date": "2026-12-12",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Chittaranjan Bhavan, Deshbandhu Chittaranjan Memorial Society, Chittaranjan Park, New Delhi - 110019",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a2754e5a5583.jpg",
+      "thumb": "thumbs/a2754e5a5583.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAIDAQQG/8QAIhAAAQQBAwUBAAAAAAAAAAAAAQACESEDBBITIjEyQVFh/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOv4rJ5H2ZieyUPcTG3JX0BZgNJ6nGTMT2TTtYXWfdoGBJFiEIBkAj2hBAajC/UcIeeUDxhPk8XCZH6pHFjbqDlDAMhEbotTdqcjXECKMdkG4yNoHxCTTvL2EmKMUhB//9k=",
+      "source_files": [
+        "done/IMG-20261210-WA0008.jpg"
+      ],
+      "image_hashes": [
+        "a2754e5a5583ad66c0464b6d8238a136c512a75cf92f066fa2f686c948b01c14"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2369057f52a3",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Shankar's Fairies",
+      "category": "Film",
+      "organiser": "Nita Kumar Productions",
+      "description": "A 2021 Hindi film directed by Irfana Majumdar, set in India in 1962. Shankar, a devoted servant, wants to go home when his daughter falls sick.",
+      "details": "Set in India (1962) Shankar is the indispensable servant on the estate\nof the parents of little Anjana and\nher brother. The little girl loves his\nfantastical stories and follows him\naround. The mother handles the\nservants with a tough hand and the\nfather commands his police force with\nauthority. Meanwhile, in the village,\nShankar's daughter gets sick, and he\nwould like to go home...\n\nThe director would be present for a\npost screening Q and A.",
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "C.D. Deshmukh Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Director present for a post-screening Q and A. Film runs 90 minutes, Hindi with English subtitles.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a53d2e0ccd26.jpg",
+      "thumb": "thumbs/a53d2e0ccd26.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAQFAQIDBv/EACMQAAEEAgEDBQAAAAAAAAAAAAEAAgMRBDESIUFhBhMUMnH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQME/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEh/9oADAMBAAIRAxEAPwC+yJnQkkNvpdWq6L1DBNl/H9mQWQ3nff8AFPyiOZAFmgNaVLh4IbkySuDra/oOPjdrnraY9C2RpHQ2iiY7HNYRR2iI6SvkEjqi5jsQ+lsOQpzTRrRJNKQiowwlzQTvwiN+oRQf/9k=",
+      "source_files": [
+        "done/IMG-20261210-WA0009.jpg",
+        "done/IMG_20261210_222805.jpg"
+      ],
+      "image_hashes": [
+        "a53d2e0ccd260fc4fcd45bb56bc1bc16e8201190b14f00e2304904646e5cdf3a",
+        "98b23ac8f35b648b5d61782a31533f74f5d5811c8fadb49c4148699bcd1f055e"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "31ee493e2266",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Triveni This Weekend",
+      "category": "Festivals",
+      "organiser": "Triveni",
+      "description": "A weekend programme at Triveni with a theatre show, the Charvaha Utsav (Desi Oon festival), an art film screening, a Bharatanatyam solo performance and art exhibitions.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": "2026-12-13",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Triveni Auditorium, Triveni Amphitheatre, Triveni Gallery, Shridharani Gallery",
+      "registration_link": null,
+      "confidence": "medium",
+      "notes": "Schedule: Ansuni Awaaze theatre show by Triveni Theatre Students (director Arvind Gaur), 11 Dec 7 pm onwards, Triveni Auditorium. Charvaha Utsav 10-day festival, Triveni Amphitheatre, 11 Dec 10 am-7 pm. Charvaha Utsav exhibition Living Lightly - Journeys with Pastoralists, Triveni Gallery, 10 am-7 pm, 11 Dec onwards, Fri-Sun. Hamsa Sutra Bharatanatyam solo by Anandita Narayanan, 12 Dec 6:30 pm, Triveni Auditorium. Desi Oon film screening, 13 Dec 11 am-6 pm hourly, Triveni Auditorium. Penumbra - the imperfect shadows of being by Puja Kshatriya, Shridharani Gallery, 10 am-8 pm, 11 Dec onwards, Fri-Sun. First come first served seating for performances.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/cf9c4b3b4e60.jpg",
+      "thumb": "thumbs/cf9c4b3b4e60.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBAEF/8QAKhAAAgEDAQcCBwAAAAAAAAAAAQIAAwQRBhITFCExQeEFgRZRUnKRsdH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAwD/xAAYEQEAAwEAAAAAAAAAAAAAAAAAAREjIv/aAAwDAQACEQMRAD8AkdSMM5tO/wBfiSXULspYWowPnU8SDafdmI4unknpsnP7nPhurjHFLj7DHNHVoT1wsM7pfep4iUJp18crpDz7Kf7E3B0ehVF6ty7ULYMCeR3gGR+JuQuLfbrKEqDJKKdrHvESa1UqtjSpUQKQKqSWxg9TERCS/9k=",
+      "source_files": [
+        "done/IMG-20261210-WA0010.jpg",
+        "done/IMG_20261210_222932.jpg"
+      ],
+      "image_hashes": [
+        "cf9c4b3b4e608707a9a814c293e917f5f5e1d9025bc4f4f970af83291f4615f0",
+        "a52b806d79be3aaf1435f518295c529300245a775ba4734b88d7195d118549e2"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-10"
     }
   ]
 }
