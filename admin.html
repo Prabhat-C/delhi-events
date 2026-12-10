@@ -47,7 +47,7 @@
   @media (max-width: 560px) { .row { grid-template-columns: 1fr; } }
 
   /* Upload */
-  #drop { border: 2px dashed #c9c6bd; border-radius: var(--radius); background: var(--card); padding: 36px 16px; text-align: center; cursor: pointer; }
+  #drop { display: block; border: 2px dashed #c9c6bd; border-radius: var(--radius); background: var(--card); padding: 36px 16px; text-align: center; cursor: pointer; }
   #drop.over { border-color: var(--accent); background: var(--ok-bg); }
   #drop strong { display: block; font-size: 16px; margin-bottom: 4px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; margin-top: 14px; }
@@ -174,11 +174,12 @@
 
   <!-- Upload -->
   <section id="tab-upload" hidden>
-    <div id="drop" tabindex="0" role="button">
+    <!-- A <label> opens the picker natively (no script in between), which is the most reliable way on phones. -->
+    <label id="drop" for="file-in" tabindex="0" role="button">
       <strong>Drop screenshots here</strong>
       <span class="muted">or tap to choose images</span>
-      <input type="file" id="file-in" accept="image/*" multiple hidden>
-    </div>
+    </label>
+    <input type="file" id="file-in" accept="image/*" multiple hidden>
     <div class="grid" id="pending"></div>
     <div class="actions" id="pending-actions" hidden>
       <button class="btn primary" id="btn-upload">Upload</button>
@@ -339,7 +340,8 @@ let busy = false;
 async function withBusy(fn) {
   if (busy) { toast('Please wait for the current action to finish.', true); return; }
   busy = true; document.body.style.cursor = 'progress';
-  document.querySelectorAll('button, input[type=file]').forEach(b => { if (!b.closest('nav')) b.disabled = true; });
+  // The screenshot picker stays usable: choosing images only adds them to the list, it never clashes with a save.
+  document.querySelectorAll('button, input[type=file]').forEach(b => { if (!b.closest('nav') && b.id !== 'file-in') b.disabled = true; });
   try { return await fn(); }
   catch (e) { console.error(e); setStatus(esc(e.message || String(e)), 'err'); toast(e.message || String(e), true); }
   finally {
@@ -701,7 +703,12 @@ function showTab(name) {
   ['settings', 'upload', 'events', 'review'].forEach(t => { $('#tab-' + t).hidden = t !== name; });
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
 }
-$('#tabs').addEventListener('click', e => { const b = e.target.closest('button[data-tab]'); if (b) showTab(b.dataset.tab); });
+$('#tabs').addEventListener('click', e => {
+  const b = e.target.closest('button[data-tab]'); if (!b) return;
+  // Already on the Upload tab: tapping "Upload" again opens the image picker straight away.
+  if (b.dataset.tab === 'upload' && !$('#tab-upload').hidden) { $('#file-in').click(); return; }
+  showTab(b.dataset.tab);
+});
 ['#f-q', '#f-when', '#f-cat', '#f-status'].forEach(s => $(s).addEventListener('input', renderEvents));
 
 /* ---------------- Settings ---------------- */
@@ -730,9 +737,20 @@ $('#s-save').addEventListener('click', () => withBusy(async () => {
 /* ---------------- Upload ---------------- */
 let pending = [];
 const drop = $('#drop'), fileIn = $('#file-in');
-drop.addEventListener('click', () => fileIn.click());
+// Tapping the box opens the picker through the <label>; Enter/Space does the same from the keyboard.
 drop.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fileIn.click(); } });
-fileIn.addEventListener('change', () => { addFiles(fileIn.files); fileIn.value = ''; });
+// Remember that the picker is open. If Chrome reloads the tab while you're in the picker, the page finds this
+// note on reload and says what happened. Choosing images or cancelling the picker clears it.
+const PICK_KEY = 'events-admin-picking';
+const pickMark = on => { try { on ? sessionStorage.setItem(PICK_KEY, String(Date.now())) : sessionStorage.removeItem(PICK_KEY); } catch (e) { /* ignore */ } };
+fileIn.addEventListener('click', () => pickMark(true));
+fileIn.addEventListener('cancel', () => pickMark(false));
+fileIn.addEventListener('change', () => {
+  pickMark(false);
+  const files = [...(fileIn.files || [])];         // copy first: clearing the input empties its file list
+  fileIn.value = '';                                // so choosing the same image again still counts
+  if (files.length) addFiles(files);
+});
 ['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add('over'); }));
 ['dragleave', 'drop'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove('over'); }));
 drop.addEventListener('drop', e => addFiles(e.dataTransfer.files));
@@ -748,7 +766,9 @@ document.addEventListener('paste', e => {
 function addFiles(list) {
   let skipped = 0;
   for (const f of list) {
-    if (!f.type.startsWith('image/')) { skipped++; continue; }
+    // Android's photo picker sometimes gives no file type (e.g. images from Google Photos), so only skip
+    // files that clearly say they are something else.
+    if (f.type && !f.type.startsWith('image/')) { skipped++; continue; }
     if (pending.some(p => p.file.name === f.name && p.file.size === f.size)) continue;
     pending.push({ file: f, url: URL.createObjectURL(f) });
   }
@@ -782,12 +802,14 @@ function inboxName(file, used) {
 
 $('#btn-upload').addEventListener('click', () => withBusy(async () => {
   if (!pending.length) return;
+  const batch = pending.slice();                    // images chosen while this uploads stay in the list for the next upload
   const blobs = {}; const used = new Set();
-  for (const p of pending) blobs[inboxName(p.file, used)] = await fileToB64(p.file);
-  const n = pending.length;
+  for (const p of batch) blobs[inboxName(p.file, used)] = await fileToB64(p.file);
+  const n = batch.length;
   const commit = await commitChange(`Add ${n} screenshot${n > 1 ? 's' : ''} from admin page`, async () => ({ blobs }),
     (i, total) => setStatus(`Uploading image ${i} of ${total}…`, 'busy'));
-  pending.forEach(p => URL.revokeObjectURL(p.url)); pending = []; renderPending();
+  batch.forEach(p => URL.revokeObjectURL(p.url));
+  pending = pending.filter(p => !batch.includes(p)); renderPending();
   toast(`Uploaded ${n} image${n > 1 ? 's' : ''}.`);
   await reload();
   watchProcessing(commit);
@@ -1212,6 +1234,15 @@ async function start() {
   const runs = await activeRuns();
   if (runs.length) watchProcessing({ committer: { date: runs[0].created_at } });
 }
+// Chrome on Android sometimes closes a background tab to free memory while the photo picker is open, then
+// reloads it, which loses the images that were being chosen. Say so instead of failing silently.
+try {
+  const t = +sessionStorage.getItem(PICK_KEY);
+  sessionStorage.removeItem(PICK_KEY);
+  if (t && Date.now() - t < 15 * 60 * 1000) {
+    toast('Chrome reloaded this page while you were choosing images, so they were lost. Please choose them again.', true);
+  }
+} catch (e) { /* ignore */ }
 withBusy(start);
 </script>
 </body>
