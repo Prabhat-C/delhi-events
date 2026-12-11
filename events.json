@@ -10032,12 +10032,15 @@
       "thumb": "thumbs/21057670564b.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBQEE/8QAJRAAAQMDAwMFAAAAAAAAAAAAAQACEQMEEgUhMRNRkRUiQUJx/8QAGAEAAwEBAAAAAAAAAAAAAAAAAAMEAQL/xAAYEQEBAQEBAAAAAAAAAAAAAAAAARMSUf/aAAwDAQACEQMRAD8AtdcXLX4QM9vbInwoi7qF2L2kGfsstmo3QaZDXZDkj4Uq2p3NaoHv6YcBEBqRj7D+42muqRviP1wRYfq9yCcemB2wBRZhXWseJs47FvPB5XZ74+VWirTBMlERAf/Z",
       "source_files": [
-        "done/928406789_18469852774191361_9213080750922847041_n.jpg"
+        "done/928406789_18469852774191361_9213080750922847041_n.jpg",
+        "done/IMG_20261211_232540.jpg"
       ],
       "image_hashes": [
-        "21057670564bbffb46125a5e6d9f01425ba066628ea5a9e7cc5f888e3eb34182"
+        "21057670564bbffb46125a5e6d9f01425ba066628ea5a9e7cc5f888e3eb34182",
+        "baf7cbf4e4f87cc73ecf32e72472028d5ed7a7b69f46f14b0f066cfb57550185"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -12012,6 +12015,114 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-11"
+    },
+    {
+      "id": "364a6704aaa4",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Japan Is Back in Delhi! Konnichiwa Japan Edition 10",
+      "category": "Festivals",
+      "organiser": null,
+      "description": "A Japan-themed cultural festival returning to Delhi for its tenth edition.",
+      "details": null,
+      "date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Nexus Select City Mall, New Delhi",
+      "registration_link": "https://konnichiwajapan.in/register/",
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/dad221f0b1a2.jpg",
+      "thumb": "thumbs/dad221f0b1a2.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAAAAQFAgMG/8QAJxAAAgEDAwMDBQAAAAAAAAAAAQIDAAQREhMhBTFBBiOxFFFhceH/xAAYAQACAwAAAAAAAAAAAAAAAAACAwEEBf/EABoRAAMAAwEAAAAAAAAAAAAAAAABAhEhMVH/2gAMAwEAAhEDEQA/AL+PcshPJN7m5L7a575+P5Wiwuk3DGqkbp4Ytq0nHAxUjqLiC13Nou6kBFAONR/XequxnmS+jtr2AKZOY+GGD3Hn8Ula0WlDtOi+WRAMMwJ++KVkmdI1d/NKkQcLZXkVyWk6jNcSOrDAD8EVJaXpZZWX6iNlbIaNgD80pQPpoqcrpGT1H1GFdEcwZAcKZFDNjxk0pSjE4Xh//9k=",
+      "source_files": [
+        "done/IMG-20261211-WA0009.jpg",
+        "done/IMG_20261211_010617.jpg"
+      ],
+      "image_hashes": [
+        "dad221f0b1a240d6e0ff5b79eccc821aa3833d81db37d99e519033da6af3f7f7",
+        "ce5b749ef07677fae513cce2c131cf68cd5ed677896f73894346df08c75c98b1"
+      ],
+      "source_labels": [
+        "poster",
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "5b6906aa6455",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Wear Your Emotions!",
+      "category": "Art",
+      "organiser": "Iram Naaz & Mayank Arora",
+      "description": "A hands-on art workshop where participants paint their emotions and turn a plain T-shirt into wearable art, with no artistic skills needed.",
+      "details": "WHAT IF YOUR T-SHIRT COULD TELL YOUR STORY?\n\nYour emotions deserve more than words. Let’s turn them into colours, creativity and wearable art!\n\nThis Sunday, step away from the usual routine and let your inner artist take over. Pick up a brush, splash some colours, express yourself and create a T-shirt that's uniquely YOU!\n\nPaint your emotions\nExplore your creative side\nTurn a plain T-shirt into wearable art\nMeet creative souls and make new connections\n\nNO ARTISTIC SKILLS NEEDED. JUST YOUR IMAGINATION!\n\nSunday, 13 December 2026\n2 PM – 5 PM\nLodhi Garden, Delhi\n\nHosted by Iram Naaz & Mayank Arora\n\n8199955554 | 8860150181",
+      "date": "2026-12-13",
+      "end_date": null,
+      "start_time": "14:00",
+      "end_time": "17:00",
+      "venue": "Lodhi Garden, Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6fd76b0acbd1.jpg",
+      "thumb": "thumbs/6fd76b0acbd1.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAgMF/8QAJhAAAgEDAgUFAQAAAAAAAAAAAQIRAAMEEiETIjFRYRUyQXGBof/EABYBAQEBAAAAAAAAAAAAAAAAAAIDAf/EABsRAQEAAgMBAAAAAAAAAAAAAAEAAiEREjGR/9oADAMBAAIRAxEAPwDu38dc/AtkyBOsiDv+Umty1iqVtqRZSLesmRM7gT5/tNaspSYLACQANND41z09msqvGUcikCB47dz91Pbqq4htflNvJV0DK7Ce7Cil8PBzLuOrX3t22G2lkEx8TG1FY9iPOM9vxWBCxJ3M1u2nh8nTxWTdT9mtU9oqj5EoWSJMfq0Vc0UZX//Z",
+      "source_files": [
+        "done/IMG-20261211-WA0010.jpg",
+        "done/IMG_20261211_010644.jpg"
+      ],
+      "image_hashes": [
+        "6fd76b0acbd1d1c80edbaa4a959d4301f12d421b4925f84170ad37e352d7ba85",
+        "b80eb71700d760686bb6b39c4b43a62f46bf311f571dbdc2dc6598f6fc7fc358"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "edfe7f4b35d7",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "As Long As Space Remains",
+      "category": "Film",
+      "organiser": "Films of the Spirit",
+      "description": "A screening of a film by David Cherniack about his four-decade filmmaking relationship with the Dalai Lama and the personal transformation it has revealed. Part of the Films of the Spirit monthly film festival.",
+      "details": null,
+      "date": "2026-12-16",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Lecture Room 1, Annexe, India International Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2b7457b86cc9.jpg",
+      "thumb": "thumbs/2b7457b86cc9.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAECAwQGBf/EACYQAAEDAgUDBQAAAAAAAAAAAAEAAgMREgQFMTKBEyFBImFxkaH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABYRAQEBAAAAAAAAAAAAAAAAAAAREv/aAAwDAQACEQMRAD8A7rrbQLmtNPZNDmk93hvIVWXMcMyXoyTMDwbbS06/StCN9drRwinOANCKEU1CEhqN1OEIMtioJXZpKTDKR1hQ2EjUeVpzDJcfX2qrI2D4UakXSExuHn9QpHaoQr//2Q==",
+      "source_files": [
+        "done/IMG_20261211_232646.jpg"
+      ],
+      "image_hashes": [
+        "2b7457b86cc9262162e04935c6984fb90faffaa31fde6056a127490883e3f01d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-12"
     }
   ]
 }

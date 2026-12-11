@@ -3687,5 +3687,47 @@
     "event_id": "7f55b2ce58f8",
     "title": "Yamuna: Life Eternal",
     "processed": "2026-12-11"
+  },
+  "dad221f0b1a240d6e0ff5b79eccc821aa3833d81db37d99e519033da6af3f7f7": {
+    "file": "IMG-20261211-WA0009.jpg",
+    "outcome": "published",
+    "event_id": "364a6704aaa4",
+    "title": "Japan Is Back in Delhi! Konnichiwa Japan Edition 10",
+    "processed": "2026-12-12"
+  },
+  "ce5b749ef07677fae513cce2c131cf68cd5ed677896f73894346df08c75c98b1": {
+    "file": "IMG_20261211_010617.jpg",
+    "outcome": "published",
+    "event_id": "364a6704aaa4",
+    "title": "Japan Is Back in Delhi! Konnichiwa Japan Edition 10",
+    "processed": "2026-12-12"
+  },
+  "6fd76b0acbd1d1c80edbaa4a959d4301f12d421b4925f84170ad37e352d7ba85": {
+    "file": "IMG-20261211-WA0010.jpg",
+    "outcome": "published",
+    "event_id": "5b6906aa6455",
+    "title": "Wear Your Emotions!",
+    "processed": "2026-12-12"
+  },
+  "b80eb71700d760686bb6b39c4b43a62f46bf311f571dbdc2dc6598f6fc7fc358": {
+    "file": "IMG_20261211_010644.jpg",
+    "outcome": "published",
+    "event_id": "5b6906aa6455",
+    "title": "Wear Your Emotions!",
+    "processed": "2026-12-12"
+  },
+  "baf7cbf4e4f87cc73ecf32e72472028d5ed7a7b69f46f14b0f066cfb57550185": {
+    "file": "IMG_20261211_232540.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "c382dcc772e7",
+    "title": "Ipshita: Desire for My Homeland, A Refugee Artisan Market",
+    "processed": "2026-12-12"
+  },
+  "2b7457b86cc9262162e04935c6984fb90faffaa31fde6056a127490883e3f01d": {
+    "file": "IMG_20261211_232646.jpg",
+    "outcome": "published",
+    "event_id": "edfe7f4b35d7",
+    "title": "As Long As Space Remains",
+    "processed": "2026-12-12"
   }
 }
