@@ -11876,6 +11876,142 @@
       ],
       "rung": "sonnet-medium",
       "added": "2026-12-10"
+    },
+    {
+      "id": "fd6a2cf6223f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Winter Concert",
+      "category": "Music",
+      "organiser": "Delhi Creative Youth Orchestra, The Creative School of Music",
+      "description": "A winter concert performed by the Delhi Creative Youth Orchestra, with a full orchestra on stage. The poster describes it as music that is a lifetime of joy.",
+      "details": null,
+      "date": "2026-12-11",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": "19:30",
+      "venue": "Auditorium 1, Convention Center, JNU",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Audience should be seated by 5:45 pm. Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/148770adfa12.jpg",
+      "thumb": "thumbs/148770adfa12.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAMBAgX/xAAkEAACAgICAQMFAAAAAAAAAAABAgADESEEEhMxQVEFIiMygf/EABcBAAMBAAAAAAAAAAAAAAAAAAABAgP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAASH/2gAMAwEAAhEDEQA/APSROOKVDhu5GSQTmcIOPW35WLADWyP7Cc+qmis3djkEAL6aPvMH1GgZ7izOdYGzMdWlyfH5AamPUjPqYkuTy1a9x0/XW9e0QNtNKsq5J2dylfHVC1ndyytkZOs/MRAk77G5FrWWH7j8RERVUf/Z",
+      "source_files": [
+        "done/Screenshot 2026-12-11 at 2.36.44 PM.png"
+      ],
+      "image_hashes": [
+        "148770adfa129894603a4a7ad22dcdac00017bd756d251510630deb200a3d9ce"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "280e4cb71ad8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "अमृतसर आ गया",
+      "category": "Theatre",
+      "organiser": "Asmita Theatre Group",
+      "description": "A play based on stories of Bhisham Sahni, directed by Arvind Gaur, with music by Dr Sangita Gaur.",
+      "details": null,
+      "date": "2026-12-20",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, Mandi House, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry is free, on a first come, first seated basis.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/0a7f807d5520.jpg",
+      "thumb": "thumbs/0a7f807d5520.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIDBAUB/8QAKRAAAgEDAwIEBwAAAAAAAAAAAQIRAAMEEiExBRNBUWGBBhUjM5Ghwf/EABYBAQEBAAAAAAAAAAAAAAAAAAADAf/EABsRAAICAwEAAAAAAAAAAAAAAAACAVEREyIS/9oADAMBAAIRAxEAPwDIs9SvGwmruMwA5vET6+lIOpZD69Nwkkg/eMKOCPf+1XODdbEtlSDpuFCPImI/O1NY6e+UyKjwzLqhjEbxFTiFK92T3Or5CkCLo28LxNFdPw9cZmCvGg6TI8RzRWZQdji9OME7yyIbZZk7RvPtUdgDHudwXQYXZtBkEHjn91rfL8VUGmyonTxTDp2Lr1dkTJHJp6Wimp7KWPmdtG1ZCqWYsRAME+9FXF6fib/QTnyoplaGp7P/2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-11 at 2.37.03 PM.png"
+      ],
+      "image_hashes": [
+        "0a7f807d5520796c0f1f7f56ad6164d9b8c4e95ea9dff41e0f8ef947b79b0b2e"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "62286c7e0077",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Retro Sundowner",
+      "category": "Festivals",
+      "organiser": "Ethiopian Cultural Centre",
+      "description": null,
+      "details": null,
+      "date": "2026-12-13",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "7/50 G, Niti Marg, Chanakyapuri, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "RSVP by phone on +917428077338 or +917428077339.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/579d007d7f21.jpg",
+      "thumb": "thumbs/579d007d7f21.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIDAQQF/8QAJhAAAgIBAgUEAwAAAAAAAAAAAQIAEQMSIQQTMTNxIjJBUXOBwf/EABYBAQEBAAAAAAAAAAAAAAAAAAIDAf/EABgRAQEBAQEAAAAAAAAAAAAAAAABEgIh/9oADAMBAAIRAxEAPwDxkQNsUUC63sV5jvh0jYJQ+m6zVBOAOOo60KiB3JrW36MPN8OxoxgwjvmTC2hlLn5Nwi2zKHB5M3MKqLU+ptQl+eWylUxhNjTH7nKe4fJ/kvwXeXy0jVod1Ba1yBr3Jq4QT35vyNCAn//Z",
+      "source_files": [
+        "done/Screenshot 2026-12-11 at 2.38.08 PM.png"
+      ],
+      "image_hashes": [
+        "579d007d7f2184aab17fea6959fb8c32f7f608c62a0cca7220ba565fa7bf37d8"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "7f55b2ce58f8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Yamuna: Life Eternal",
+      "category": "Festivals",
+      "organiser": "The Mountain Climate Trust, India International Centre",
+      "description": "An evening celebrating the Yamuna river through music, song and dance, with vocals by Shoma Bannerjee and dance by Padma Shri Kathak Guru Shovana Narayan as Yamuna. The concept is by Mrs KN Saifullah, with narration and choreography by Guru Shovana Narayan and script and visuals by Tarini Sharma.",
+      "details": null,
+      "date": "2026-12-16",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "CD Deshmukh Auditorium, India International Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c8057bfe8bd0.jpg",
+      "thumb": "thumbs/c8057bfe8bd0.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgb/xAAjEAACAgEEAgIDAAAAAAAAAAABAgADBBESITEyQQUiUWFx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAGhEBAQACAwAAAAAAAAAAAAAAACEBAhESUf/aAAwDAQACEQMRAD8AbxvkKLmCrvDHjQrKdSgDyd/7OZwnONYdpJY9D8R8ZiYtJtrUizTrWYaWjVz1Cc1nnPFykW2EMgbhzxrCKQsz1nQsSp1HIEMi1bNtaMNQfIjiThGL5cROWMq6+uxV3I/19ev1CYXqEvbXwr//2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-11 at 3.02.58 PM.png"
+      ],
+      "image_hashes": [
+        "c8057bfe8bd0725e3011ec88fbc9ecf24c709c90e58d516f9adf4282369f3df6"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-11"
     }
   ]
 }
