@@ -12005,6 +12005,148 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-12"
+    },
+    {
+      "id": "1b5bdfb3608b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "कहाँ के नहीं हैं हम",
+      "category": "Literature",
+      "organiser": "TAC (The Artists Circle) and Sukhanzar",
+      "description": "A Rasm-e-Izra and mushaira featuring poets and writers, including Faiyyaz Farooqui, Alam Khurshid, Farooq Jaiasi (Sadarat), Athar Shakeel (Nizamat) and Umar Izhaar, among others. The book Kahan Ke Nahi Hain Hum is part of the programme.",
+      "details": null,
+      "date": "2026-12-12",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Aiwan-e-Ghalib Auditorium, ITO, New Delhi",
+      "registration_link": "https://allevents.in/new-delhi/kahan-ke-nahi-hain-hum-tickets/80003823075705?ref=aelinks-zsjgc",
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/7d68d4f8f8a7.jpg",
+      "thumb": "thumbs/7d68d4f8f8a7.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABQDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAAAAMEAQIF/8QAIhAAAgIBBAMAAwAAAAAAAAAAAQIAEQMEEiExFFFhBXGh/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEAf/EABkRAAMAAwAAAAAAAAAAAAAAAAABEQISIf/aAAwDAQACEQMRAD8AoafdqmFuUoWDdCT5tI+NCxe65IBFn+ST8aQdLittoHNmq7lh8gIIUu1lhVgDj9yCzkL267TjtqmQ7T2BEi1zDynuwfp5iEsE0buwdSMiYFxrtONdrX0T7m2R8m2y3X24iOEmfPw7EVsTllUKxBAs++oiIIVP/9k=",
+      "source_files": [
+        "done/IMG-20261212-WA0002.jpg",
+        "done/IMG_20261212_205042.jpg"
+      ],
+      "image_hashes": [
+        "7d68d4f8f8a70989cd81caa6ba631fc73dfd913a437494b9ee226558115800e9",
+        "84e507b8e895c69a610289dbee1034b7b70416b0b1bee8156840d0de62f9aba9"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "4e8f05cac765",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Akshar Kumbh",
+      "category": "Talks",
+      "organiser": "Brahmavadini (Center for Indic Studies)",
+      "description": "A one-day national seminar on women's writing and creativity, with sessions on women's literary voices and the literary tradition of Northeast India. Speakers include Manoj Singh, Vandana Yadav, Sushil Kumar Dwivedi and Vandana Vajpayee.",
+      "details": null,
+      "date": "2026-12-12",
+      "end_date": null,
+      "start_time": "15:00",
+      "end_time": null,
+      "venue": "Ekatmta Bhawan, 37 Deendayal Upadhyaya Marg, ITO, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/8de86b0f53a5.jpg",
+      "thumb": "thumbs/8de86b0f53a5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAAAAECAwQG/8QAIxAAAgICAgEEAwAAAAAAAAAAAQIAEQMhEjEiBBMyQVFxkf/EABYBAQEBAAAAAAAAAAAAAAAAAAABA//EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwD0ivjxrnCu3gxLk3r71LhARlCk+Ysd7H8lLMfetK4ml389Scic6Ku1Kks3IWswjRtw5UzqxxtYVip1Wx3Ex9PbI3NAhDEAA9j8xCLnJAFMd9icy2rAg7iJR3VX2T+4iIH/2Q==",
+      "source_files": [
+        "done/IMG-20261212-WA0003.jpg"
+      ],
+      "image_hashes": [
+        "8de86b0f53a54f24b4db6094267c275d8b6e2a6afae4be8f2bd3faf5ea9d9006"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "ae1682800289",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Lalka / The Doll",
+      "category": "Film",
+      "organiser": null,
+      "description": "A Polish historical drama set in 1870s Warsaw, following a wealthy merchant who falls in love with a beautiful aristocrat. Directed by Maciej Kawalski, with Marek Kondrat, Marcin Dorocinski and Kamila Urzedowska in the cast.",
+      "details": "Set in 1870s Warsaw, it follows wealthy merchant Stanislaw Wokulski, who falls in love with Izabela Lecka, a beautiful yet vain aristocrat. His unfulfilled love leads to make a series of foolish decisions, ultimately sealing his fate.",
+      "date": "2026-12-15",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Stein Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Event is open to all. Entry on first come first serve basis. Runs 162 mins, Polish with English subtitles.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d90452667312.jpg",
+      "thumb": "thumbs/d90452667312.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGwAAAQQDAAAAAAAAAAAAAAAAAAMEBQYBAgf/xAAnEAACAQMCBgEFAAAAAAAAAAABAgMABBETIQUSFCIxMoEGUWGxwf/EABgBAAIDAAAAAAAAAAAAAAAAAAIDAAEE/8QAHxEAAQIGAwAAAAAAAAAAAAAAAAERAxITFCIxQVFh/9oADAMBAAIRAxEAPwBjcWUcbPqFlWPIJ2G1K23B0mk5WZ07c5OD/Kzduj3c7RoWMx7iTsApIyft4qZ4IzdRICuWCgKpX1xgGlYuxorRETY3T6Yt5lDdXICNiBH4oqzqGxvyj8CijkQq4idnN5JLqOWZAtwBqN6ocYyaluA3FxrkCK4mcIcK7FNts7n9UjD4NbSevzS3TY2g3JcLbUkhDTK8TnOU1ObHzRVCoopyWvp//9k=",
+      "source_files": [
+        "done/IMG-20261212-WA0004.jpg",
+        "done/IMG_20261212_205133.jpg"
+      ],
+      "image_hashes": [
+        "d90452667312e09eca803caeaee643cb781255fbbf2c71218f04f65147a38042",
+        "4f452a2f17586e773e71497d635072eaaec6bee99ec8bf176401cfa90ce89e75"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "ba5d3592b548",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "An Evening of Indian Classical Music",
+      "category": "Music",
+      "organiser": null,
+      "description": "An evening of Indian classical music performed on the sarod by Shri Abir Hossain, a sarod player of the Senia-Shajahanpur Gharana, with accompanist Durjay Bhaumik.",
+      "details": null,
+      "date": "2026-12-18",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "C.D. Deshmukh Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/8912c00f3c14.jpg",
+      "thumb": "thumbs/8912c00f3c14.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAMBAgUEBv/EACgQAAICAQMCBAcAAAAAAAAAAAECAxEABBIxBSEiMlFxEyMzNEFysv/EABcBAAMBAAAAAAAAAAAAAAAAAAACAwH/xAAZEQEBAQADAAAAAAAAAAAAAAAAARECMVH/2gAMAwEAAhEDEQA/AMFYrUAugXmrF5E8KiM3Iov1Ix0ElLVbRzurnKTytLIsWnYu7Ggu3nJzsM2VSCBaGhXhOGWmRllZXXawNEVVYZRr2D6fTPAkZi7Rr4TfGK0/TenxfPl1Eiyt9LYPJ2/PbHt5D7Zy6b7B/c/ycjKfhNpU/Sun6iT4i6+QkjxHZdn1wyZeV/UYY58nj//Z",
+      "source_files": [
+        "done/IMG-20261212-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "8912c00f3c14f81baa74cd583395bf1d1a4926b969239ef72f96f288fb78b94d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-12"
     }
   ]
 }
