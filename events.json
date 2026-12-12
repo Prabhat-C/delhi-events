@@ -6516,40 +6516,6 @@
       "added": "2026-11-25"
     },
     {
-      "id": "da78e56aa880",
-      "status": "held",
-      "grouping_uncertain": true,
-      "title": "Sirat",
-      "category": "Film",
-      "organiser": null,
-      "description": "Screening of Sirat, a 2025 Spanish film directed by Oliver Laxe, shown as part of the 31st EUFF.",
-      "details": null,
-      "date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "venue": null,
-      "registration_link": null,
-      "confidence": "low",
-      "notes": "",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/0db4c1b2b75d.jpg",
-      "thumb": "thumbs/0db4c1b2b75d.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAMFAQIE/8QAJRAAAgIBAQkAAwAAAAAAAAAAAQIAEQMEBRITISIxMkFxcoHB/8QAFQEBAQAAAAAAAAAAAAAAAAAAAwL/xAAZEQEAAwEBAAAAAAAAAAAAAAABAAIRIUH/2gAMAwEAAhEDEQA/AIC0w6rLH3OyhwMrMb98hN0u5xsZyglL5gGjKW2Rp8eJUx4CrMgIYvdCJa6OSSpmyY+Vixuj9AhFt3hGMhKjkZiIxspPIXfUJ7doarFq+GMZtgu7VSY/ZPx/pmJ5r9EFoPYhfyMKEse37IEIpvIwidhvXZ//2Q==",
-      "source_files": [
-        "done/IMG-20261125-WA0018.jpg"
-      ],
-      "image_hashes": [
-        "0db4c1b2b75d2cf88c131bcbdfa81e5ba7d0fc71b7afc240342185faf8fd3ef5"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "sonnet-medium",
-      "added": "2026-11-25"
-    },
-    {
       "id": "23d7b7dfd93d",
       "status": "published",
       "grouping_uncertain": false,
@@ -8795,40 +8761,6 @@
       "added": "2026-12-02"
     },
     {
-      "id": "a21d81a36aab",
-      "status": "held",
-      "grouping_uncertain": false,
-      "title": "In-Rhythm: Bice Lazzari and Nasreen Mohamedi",
-      "category": "Art",
-      "organiser": null,
-      "description": "An art exhibition featuring the works of Bice Lazzari and Nasreen Mohamedi.",
-      "details": null,
-      "date": null,
-      "end_date": "2026-12-22",
-      "start_time": "10:30",
-      "end_time": null,
-      "venue": "Kiran Nadar Museum of Art, Saket",
-      "registration_link": null,
-      "confidence": "medium",
-      "notes": "Exhibition runs until 22 Dec; start date not stated. Hours: Tue-Fri 10:30-19:00, Sat-Sun 10:30-21:00.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/59d0e715a192.jpg",
-      "thumb": "thumbs/59d0e715a192.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAYFBP/EACQQAAEEAgIABwEAAAAAAAAAAAEAAgMRBCEFEkFRUmFxgZHB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwDOx8trYGNMT6DdkC9/q3+GlE2F2aCAHkC/r3UkxzOgBZevNUXCPLeLdXrdQvaDXfk8dDlyCSQu7VWii5oJpcePo0mRpPYEnYvwRISTDpUPDThmEGFt3If4iILSJaDVEfCIiQ//2Q==",
-      "source_files": [
-        "done/IMG-20261203-WA0002.jpg"
-      ],
-      "image_hashes": [
-        "59d0e715a192ffd2e0d91875ef37bfb9c23ea3d458a23efbb2f0cffd3deb8920"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "sonnet-medium",
-      "added": "2026-12-03"
-    },
-    {
       "id": "301fdc594cb4",
       "status": "published",
       "grouping_uncertain": false,
@@ -9144,40 +9076,6 @@
         "poster"
       ],
       "rung": "haiku-low",
-      "added": "2026-12-03"
-    },
-    {
-      "id": "758ceeef6259",
-      "status": "held",
-      "grouping_uncertain": false,
-      "title": "NCPA Connections India - Delhi Festival: Opening Day",
-      "category": "Theatre",
-      "organiser": "NCPA",
-      "description": "A youth theatre festival of 8 plays over 4 days, giving young theatre enthusiasts a stage. The opening day features No Regrets by Shiv Nadar School Faridabad and Hence Proven by Aagaaz Theatre Trust.",
-      "details": "Dilli walon, NCPA Connections India – Delhi Festival in partnership with British Council is officially here!\nBringing a dedicated platform for young theatre enthusiasts to take center stage.\n\n8 plays. 4 days. One stage for our brightest young thespians.\n\nJoin us for the first day and witness the opening shows!\n\nNO REGRETS\nPerformed by Shiv Nadar School Faridabad\n5 pm\n\nHENCE PROVEN\nPerformed by Aagaaz Theatre Trust\n7:30 pm\n\nOnline bookings is now full, but you might still make it to the show!\n\nLimited seats will be available on-the-spot at the venue. Please arrive at least 30 minutes before the show to check availability.\n\nSubject to availability. First come, first served!\n\nVenue: British Council, Delhi",
-      "date": null,
-      "end_date": null,
-      "start_time": "17:00",
-      "end_time": null,
-      "venue": "British Council, Delhi",
-      "registration_link": null,
-      "confidence": "low",
-      "notes": "Online bookings are full. Limited seats available on the spot, first come first served; arrive at least 30 minutes before the show. Event date is not visible in the screenshot. Shows: No Regrets at 17:00, Hence Proven at 19:30.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/8eaade953c34.jpg",
-      "thumb": "thumbs/8eaade953c34.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAfABQDASIAAhEBAxEB/8QAGQAAAQUAAAAAAAAAAAAAAAAAAAECAwQF/8QAJBAAAgIBAgYDAQAAAAAAAAAAAQIAEQMEIQUjMUFRYRKRo+H/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDK4bqNImiVc+Ml1ZjYQGXBxHh4rlfmswsJ5fWt/MUv7H3/ACIiLUMr6jK6ClZyQK7XCMIFmEonwgnFt8uvaBDDzfsCGAXj2UHfvHMQvVFF+oFYncwispu/MIH/2Q==",
-      "source_files": [
-        "done/IMG_20261203_041058.jpg"
-      ],
-      "image_hashes": [
-        "8eaade953c346fffea1325b661f69d8312aad9dddfa2bc1e99bf0581dc19e024"
-      ],
-      "source_labels": [
-        "text_caption"
-      ],
-      "rung": "sonnet-medium",
       "added": "2026-12-03"
     },
     {
@@ -10388,40 +10286,6 @@
       ],
       "image_hashes": [
         "2fc73bede44d97d7ca8f2d044e70e5f2760970ae871b32c21db3bd8e5b27cfd3"
-      ],
-      "source_labels": [
-        "other"
-      ],
-      "rung": "sonnet-medium",
-      "added": "2026-12-06"
-    },
-    {
-      "id": "f2af1376bab5",
-      "status": "held",
-      "grouping_uncertain": true,
-      "title": "India-Germany: 75 Years of Diplomatic Relations",
-      "category": "Festivals",
-      "organiser": null,
-      "description": "Celebration of 75 years of diplomatic relations between India and Germany, 1951-2026.",
-      "details": null,
-      "date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "venue": null,
-      "registration_link": null,
-      "confidence": "low",
-      "notes": "",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/644c0cf538ce.jpg",
-      "thumb": "thumbs/644c0cf538ce.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECAwb/xAAeEAACAgIDAQEAAAAAAAAAAAAAAQIRAxIhcZExgf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A7MywZZZVPaDjrKi922qfhXGoxvWDj+EGgITtXTXYKGvH1+iubtgAEqVW32AAP//Z",
-      "source_files": [
-        "done/924253133_18659592118043453_4188471543360289014_n.jpg"
-      ],
-      "image_hashes": [
-        "644c0cf538ceeae88a3c0cd31cf91571d55b94cc67562cdb2198365be462c956"
       ],
       "source_labels": [
         "other"
