@@ -1,19 +1,3 @@
 {
-  "review": [
-    {
-      "id": "6987af368ebf",
-      "status": "published",
-      "title": "Poetry, Philosophy and Possibilities of Peace",
-      "date": "2026-12-13",
-      "confidence": "high",
-      "reasons": [
-        "no poster"
-      ],
-      "poster": "posters/077f4b3a122f.jpg",
-      "thumb": "thumbs/077f4b3a122f.jpg",
-      "source_files": [
-        "done/IMG-20261213-WA0001.jpg"
-      ]
-    }
-  ]
+  "review": []
 }
