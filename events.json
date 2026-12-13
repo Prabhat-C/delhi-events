@@ -12357,6 +12357,74 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-13"
+    },
+    {
+      "id": "7a0018891711",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Mulk Raj Anand Memorial Lecture: Reviving the Forgotten Legacy of Mulk Raj Anand - The Controversial and Candid Connoisseur: Is It Time to Celebrate Him?",
+      "category": "Talks",
+      "organiser": "Indira Gandhi National Centre for the Arts, Kala Nidhi Division",
+      "description": "A memorial lecture on the life and legacy of the novelist and art connoisseur Mulk Raj Anand, delivered by Lady Kishwar Desai, with Dr. Sachchidanand Joshi as chair and Prof. (Dr.) K. Anil Kumar giving the welcome and introduction.",
+      "details": null,
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Samvet Auditorium, IGNCA, Janpath, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d14c55cb7012.jpg",
+      "thumb": "thumbs/d14c55cb7012.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIBBv/EACMQAAICAQMDBQAAAAAAAAAAAAECABEhAxIxEyJRQUJhkaH/xAAXAQEBAQEAAAAAAAAAAAAAAAABAgAD/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A6RtUabBV7R6iZeoms7BztaiFrjz9zduXLMzHqe4DAxgfE166hu5yUpWJsk5uIWqwfyIMgaKguyKq723tjk+ZTJua75iJQUgtQfMREC//2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-13 at 10.19.46 PM.png"
+      ],
+      "image_hashes": [
+        "d14c55cb7012e4d1f23abf071f31c0373926a5b3a6bd27250a3c42bf0b5b2a28"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "c81b7f62e31f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "From Vision to Reality: Inspiring Stories of Indian University Founders (Book Discussion)",
+      "category": "Talks",
+      "organiser": "India International Centre",
+      "description": "A book discussion on \"From Vision to Reality: Inspiring Stories of Indian University Founders\" by Bhushan Patwardhan and Pankaj Mittal, with a panel chaired by Dr. Vinay Sahasrabuddhe.",
+      "details": null,
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Conference Room-2, India International Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Tea/coffee will be served at 5:30 pm.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6d44b4a26793.jpg",
+      "thumb": "thumbs/6d44b4a26793.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAIBBQMEBv/EACgQAAIBAwMDAgcAAAAAAAAAAAECAwAEERITMSFBcTJhBSIzNVFzgf/EABcBAQEBAQAAAAAAAAAAAAAAAAECAAP/xAAZEQEAAgMAAAAAAAAAAAAAAAAAARECIUH/2gAMAwEAAhEDEQA/ALp5Uhimhtm2TbAZCqDqHg+eam0SVyjC4ID4LDbHUfis8owrtEqMy/U7ds0iMyyrG0agsM9ZBx4rhU8Xo8bCZdaKQMkYPsaKeAxzRB4MFPaiii12MMMjFkcNL8zGNGOfJA5pDNBuLJtyl1XSDstnGOPTVovFD+ikKwX9jaqqSTiEsNWhuhH87UVyHxH7jc/sNFakTnL/2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-13 at 10.20.03 PM.png"
+      ],
+      "image_hashes": [
+        "6d44b4a2679377c986b4c46a9c0b1d4df36ebc3ba9be5e046b30a51f0c0d2106"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-13"
     }
   ]
 }
