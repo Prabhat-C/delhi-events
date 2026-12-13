@@ -3771,5 +3771,40 @@
     "event_id": "ba5d3592b548",
     "title": "An Evening of Indian Classical Music",
     "processed": "2026-12-12"
+  },
+  "c4e9f903a1bbd097226bc4483218e17e5d102e70026a510cd5802480b8b61860": {
+    "file": "IMG-20261213-WA0000.jpg",
+    "outcome": "published",
+    "event_id": "2835bd2b6026",
+    "title": "Bade Bhai Sahab",
+    "processed": "2026-12-13"
+  },
+  "077f4b3a122f3e859092b1e9f660c35a101f46301441f65194811a48891fb85c": {
+    "file": "IMG-20261213-WA0001.jpg",
+    "outcome": "published",
+    "event_id": "6987af368ebf",
+    "title": "Poetry, Philosophy and Possibilities of Peace",
+    "processed": "2026-12-13"
+  },
+  "826e4db4f2d4e3b3b3a814ebf408699547d7fcb183d3863d409bd2c5476f8dbd": {
+    "file": "IMG-20261213-WA0002.jpg",
+    "outcome": "published",
+    "event_id": "767bac5ac742",
+    "title": "Nrityasudha",
+    "processed": "2026-12-13"
+  },
+  "352157a4cf503d3a8916f49ceb59760fca0a91ee2f5557fccdf122f617c216d8": {
+    "file": "IMG-20261213-WA0003.jpg",
+    "outcome": "published",
+    "event_id": "ff1cb736a2dc",
+    "title": "12th Annual Dance Program",
+    "processed": "2026-12-13"
+  },
+  "4eca2f62a0d574a28a7a3d08a888440a9e8d63cb63c8a650a61e471eda2c70a8": {
+    "file": "IMG-20261213-WA0005.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "62286c7e0077",
+    "title": "Retro Sundowner",
+    "processed": "2026-12-13"
   }
 }

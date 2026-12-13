@@ -11853,12 +11853,15 @@
       "thumb": "thumbs/579d007d7f21.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIDAQQF/8QAJhAAAgIBAgUEAwAAAAAAAAAAAQIAEQMSIQQTMTNxIjJBUXOBwf/EABYBAQEBAAAAAAAAAAAAAAAAAAIDAf/EABgRAQEBAQEAAAAAAAAAAAAAAAABEgIh/9oADAMBAAIRAxEAPwDxkQNsUUC63sV5jvh0jYJQ+m6zVBOAOOo60KiB3JrW36MPN8OxoxgwjvmTC2hlLn5Nwi2zKHB5M3MKqLU+ptQl+eWylUxhNjTH7nKe4fJ/kvwXeXy0jVod1Ba1yBr3Jq4QT35vyNCAn//Z",
       "source_files": [
-        "done/Screenshot 2026-12-11 at 2.38.08 PM.png"
+        "done/Screenshot 2026-12-11 at 2.38.08 PM.png",
+        "done/IMG-20261213-WA0005.jpg"
       ],
       "image_hashes": [
-        "579d007d7f2184aab17fea6959fb8c32f7f608c62a0cca7220ba565fa7bf37d8"
+        "579d007d7f2184aab17fea6959fb8c32f7f608c62a0cca7220ba565fa7bf37d8",
+        "4eca2f62a0d574a28a7a3d08a888440a9e8d63cb63c8a650a61e471eda2c70a8"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -12147,6 +12150,142 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-12"
+    },
+    {
+      "id": "2835bd2b6026",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bade Bhai Sahab",
+      "category": "Theatre",
+      "organiser": "Mitr Rangmanch",
+      "description": "A comedy play by Munshi Premchand, directed by Anil Sharma. The cast includes Aryan Bhardwaj, Abhishek Raj, Shivam and Ayushi.",
+      "details": null,
+      "date": "2026-12-13",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Mitr Rangmanch Studio, School of Acting & Performing Arts, A-3, Lane No. 1, Madhu Vihar, Patparganj, Delhi 110092",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry free, first come first served basis.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c4e9f903a1bb.jpg",
+      "thumb": "thumbs/c4e9f903a1bb.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAdABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQb/xAAmEAACAQQBAgYDAAAAAAAAAAABAgMABBEhEjFBBRMUIlGhFUJh/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQMEAv/EAB0RAQABBAMBAAAAAAAAAAAAAAEAERIhMQIDEyL/2gAMAwEAAhEDEQA/AJ/BD+NnzLGBL5fQnB3ur5r7hazxsPbJnJdyRn56Uq09LcSRygxvNwwMsM9O4zUN/wAhG0bPksC+VUHAB1qofpd4lrZtMzHuU5SBkAwVB0aKbcedazNG6nWxhcAjtj+UVQVpFPIjvD7K5YLIqlVYAqQRv7rVBv4CrQnnx/Uqqg/dc5A7FgmcDFOlJWMspOvmtPWsV6BikdeSSJOfUWwDt7hh+xNFZ5cscnqaKFgQ3z//2Q==",
+      "source_files": [
+        "done/IMG-20261213-WA0000.jpg"
+      ],
+      "image_hashes": [
+        "c4e9f903a1bbd097226bc4483218e17e5d102e70026a510cd5802480b8b61860"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "6987af368ebf",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Poetry, Philosophy and Possibilities of Peace",
+      "category": "Literature",
+      "organiser": "India Habitat Centre",
+      "description": "An evening exploring poetry, art and philosophy as paths to peace. Featuring Combating War by Art and Poetry by Mandira Ghosh and Line of Illumination by Dr. Sushri Sangita Mishra.",
+      "details": null,
+      "date": "2026-12-13",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Gulmohar, India Habitat Centre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/077f4b3a122f.jpg",
+      "thumb": "thumbs/077f4b3a122f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAhABQDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAIDAQQFBv/EACYQAAICAQIFBAMAAAAAAAAAAAECAAMRBAUGEhNBcSExMoEUYbH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAYEQEBAQEBAAAAAAAAAAAAAAAAAQIRIf/aAAwDAQACEQMRAD8A4+tvb826pUQ8rlAQoBwDgfydIcS6/SU119CjlRQoJB7D9GZ1HDe6Nrr7a0XkexiMXcpIJzI28N7s64FSjPvm/IP1iTkjV3rXlr0mxapt028aq9VV2dgQmQPSJLh3Q37fta0alQtgdjgHPoTErLYatctgdzIdM59eU+RLW+R8wO0C+kHpjOPqIr+Pb6iBSfc+ZenwXxEQJREQP//Z",
+      "source_files": [
+        "done/IMG-20261213-WA0001.jpg"
+      ],
+      "image_hashes": [
+        "077f4b3a122f3e859092b1e9f660c35a101f46301441f65194811a48891fb85c"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "767bac5ac742",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Nrityasudha",
+      "category": "Dance",
+      "organiser": null,
+      "description": "An evening of Odissi dance by Gaurie Dwivedi, presenting the choreographies of Guru Kelucharan Mohapatra.",
+      "details": null,
+      "date": "2026-12-13",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "C. D. Deshmukh Auditorium, IIC, Lodhi Estate, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "High tea at 5:30 pm. RSVP: 98106 86256 or 98111 45095.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/826e4db4f2d4.jpg",
+      "thumb": "thumbs/826e4db4f2d4.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAEEBQID/8QAIxAAAgEEAQMFAAAAAAAAAAAAAQIAAwQREiExQUIFMmFx0f/EABcBAQEBAQAAAAAAAAAAAAAAAAIBAAP/xAAZEQADAQEBAAAAAAAAAAAAAAAAAQIRITH/2gAMAwEAAhEDEQA/AKta7DXNUg+RnojtW9jDGMnjpM+6U0XK9T3OJ1Q1ajsWwWJGf2KqxGidNz027xbkZ8jEw6dy9ttTfhg3Iic2tYvCWuUrUGbLb/UoJVKbL2MRGwzxkFi52LjJ+DERKQ//2Q==",
+      "source_files": [
+        "done/IMG-20261213-WA0002.jpg"
+      ],
+      "image_hashes": [
+        "826e4db4f2d4e3b3b3a814ebf408699547d7fcb183d3863d409bd2c5476f8dbd"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "ff1cb736a2dc",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "12th Annual Dance Program",
+      "category": "Dance",
+      "organiser": "Swastik Kala Kendra",
+      "description": "The 12th annual dance programme of Swastik Kala Kendra, with guest performances by Skipper Crew (fire and LED skipping), tabla by Avadh Kr. Maurya and sarangi by Puneet Sisodiya. Chief guests include Guru Punita Sharma and Mr. Rishi Kr. Sharma.",
+      "details": null,
+      "date": "2026-12-13",
+      "end_date": null,
+      "start_time": "11:30",
+      "end_time": "14:40",
+      "venue": "Muktadhara Auditorium, 18-19 Bhai Veer Singh Marg, Gole Market, New Delhi-110001",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/352157a4cf50.jpg",
+      "thumb": "thumbs/352157a4cf50.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABQDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAAAAIEAQMF/8QAKBAAAQMDAQYHAAAAAAAAAAAAAQACEQMEIRIFExQiUXExQVJhorHB/8QAFwEBAQEBAAAAAAAAAAAAAAAAAQIAA//EABkRAQEBAAMAAAAAAAAAAAAAAAEAEQISMf/aAAwDAQACEQMRAD8A4NrcP3TG45QPST9KXFEgElmJBDtOR74UaFR7tnCzbSG8e/D5ExIP4t1dr7y9oVXtFGm06STBlwkx3KhDbp2UzapVry7HMB5jR17IrW0be1bduPCXJDocN2QGj4okRIeKONlhg2pGDIyOyhdOcLcAOIArSBKIs+xUqtR+oc7vDqiIqi//2Q==",
+      "source_files": [
+        "done/IMG-20261213-WA0003.jpg"
+      ],
+      "image_hashes": [
+        "352157a4cf503d3a8916f49ceb59760fca0a91ee2f5557fccdf122f617c216d8"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-13"
     }
   ]
 }
