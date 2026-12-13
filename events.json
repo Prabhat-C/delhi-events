@@ -12286,6 +12286,77 @@
       ],
       "rung": "haiku-medium",
       "added": "2026-12-13"
+    },
+    {
+      "id": "4f7689f138d8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Anjuman Film Screening and Discussion",
+      "category": "Film",
+      "organiser": "Arthshila Delhi",
+      "description": "Screening of Anjuman, directed by Muzaffar Ali (1986, Hindi and Urdu), followed by audience discussion. The event is preceded by a guided walkthrough of the ongoing exhibition.",
+      "details": null,
+      "date": "2026-12-20",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Arthshila Delhi, New Delhi",
+      "registration_link": "https://allevents.in/new-delhi/film-screening-anjuman-tickets/80001580323273",
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/292eeb1a987e.jpg",
+      "thumb": "thumbs/292eeb1a987e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQBBQIDBv/EACsQAAIBAwIEAwkAAAAAAAAAAAECAwAEERITBSExQQYicRYyUVSRk7HB0f/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwBmHxKY4jIUHnOohmc6c9ulQ3jDEWpYo2fHuZb84xVW9pboLdVDq724YqWPN+/p2piPhtlFcKlxA8gcAjGpcdfj36fSg3+2kvySfcP8oqr45ZQwXaLYwybTRBiObYPPvRQdG1hDccTnxdndkc4G0cpgYIB6VnFwKdJTJLe7nlxjbwPXrV9RQKWFqbaJ1aTXqbVyGMcgP1RTdFB//9k=",
+      "source_files": [
+        "done/958231893_17985628209132878_8645359041715363689_n.webp",
+        "done/IMG_20261213_195056.jpg"
+      ],
+      "image_hashes": [
+        "292eeb1a987e0a341cc0d2708a45cdf0999bb1490dde9b379b1f067158cc1d6b",
+        "75b790f29e29db78a7b0619ec2cf33c4bed0207eea2508538074258ce348afc3"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-13"
+    },
+    {
+      "id": "9cdcc324d0d8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Swami Haridas-Tansen Sangeet Nritya Mahotsava",
+      "category": "Festivals",
+      "organiser": "Uma Sharma School of Dance and Music (Bharatiya Sangeet Sadan)",
+      "description": "A three-day Sangeet Nritya Mahotsava featuring classical music performances on instruments and vocals, along with a Kathak performance by Dr. Uma Sharma and disciples.",
+      "details": null,
+      "date": "2027-01-08",
+      "end_date": "2027-01-10",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Modern School, Barakhamba Road, New Delhi",
+      "registration_link": "https://www.swamiharidastansen.org",
+      "confidence": "high",
+      "notes": "Entry is complimentary; all are invited.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/fb3d035d0459.jpg",
+      "thumb": "thumbs/fb3d035d0459.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAMABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQDBf/EACQQAAEDBAEDBQAAAAAAAAAAAAECAxEABBIhBRMicRYxQVGS/8QAFAEBAAAAAAAAAAAAAAAAAAAAAv/EABgRAAMBAQAAAAAAAAAAAAAAAAABAhMD/9oADAMBAAIRAxEAPwDpsco11EtqTqNrn28Vm1epsm3FmXsyB2kQDG/nxVSuEs04nFZ7o2qieEslZS2dH7ornKE6ZI6+HVZlxhuRICl7ilW+nrAzKF/qlDGBaUf/2Q==",
+      "source_files": [
+        "done/IMG-20261213-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "fb3d035d04593c963b78e6f8b58ec16b7266172e2923cbb1a31f91ad95a87008"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-13"
     }
   ]
 }
