@@ -12493,6 +12493,358 @@
       ],
       "rung": "haiku-medium",
       "added": "2026-12-14"
+    },
+    {
+      "id": "210983366303",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Triveni this week",
+      "category": "Festivals",
+      "organiser": "Triveni",
+      "description": "Weekly programme at Triveni featuring Charvaha Utsav, musical shows, theatre shows, exhibitions and more. Includes Bharatanatyam recital, theatre shows by Asmita theatre group, music performances and art exhibitions.",
+      "details": null,
+      "date": "2026-12-14",
+      "end_date": "2026-12-20",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Triveni Kala Sangam (Triveni Auditorium, Triveni Amphitheatre, Triveni Gallery, Shridharani Gallery)",
+      "registration_link": null,
+      "confidence": "medium",
+      "notes": "All free to enter. Some shows are first come first served seating.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2b1102046115.jpg",
+      "thumb": "thumbs/2b1102046115.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAIDBQT/xAAiEAACAgEEAgMBAAAAAAAAAAABAgADEQQSITFBURMUYXH/xAAXAQEBAQEAAAAAAAAAAAAAAAACAwEE/8QAGREBAQEAAwAAAAAAAAAAAAAAAQARAiEi/9oADAMBAAIRAxEAPwDQkDaotFfO4/kvtr07UAfdFDns8Eg+uZm0K1mqaxb9wVuR5Ixjr+5jEXLmeOG3ZWpQMGcvliRnx+RJRNhW011791gVgR0R5kLNPp6VLadcOeO88ehEQ53WXzU0uWQ/LhWB6iIipN//2Q==",
+      "source_files": [
+        "done/IMG-20261214-WA0003.jpg",
+        "done/IMG_20261215_030948.jpg"
+      ],
+      "image_hashes": [
+        "2b110204611582eac9d24efcbaa2b9fb7a5f693afccfe0395afcbbfcf11dfc29",
+        "cc0f39fc419632213125fe3c78c6d175d609384616763fe3882c7c279f7e2953"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "1e96e95a22fe",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Rolgol",
+      "category": "Film",
+      "organiser": "India International Centre, in collaboration with Centre for Pastoralism",
+      "description": "Rolgol, a 2016 Hindi film directed by Karan Worah with English subtitles, featuring Saidu and Bhachaya.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "12:25",
+      "end_time": null,
+      "venue": "Annexe Lecture Room I, India International Centre, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e496479fd2ac.jpg",
+      "thumb": "thumbs/e496479fd2ac.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQDBQYC/8QAJhAAAQQBAwEJAAAAAAAAAAAAAQACAxEEBTEyExIUISI0UXKRof/EABcBAQEBAQAAAAAAAAAAAAAAAAEDAgT/xAAZEQEBAQADAAAAAAAAAAAAAAAAARESITH/2gAMAwEAAhEDEQA/AM9DGx19Rzme1Nu0w7Hx3C+8Ua26dK/0fSZ8nT4Z45mMDhVEE7JeV0jHFpeDRIJql0bt6T8ZwgjcUhM6j6kfEIVAvdI16HCw4oHv4tqq4m/1Iy5cTpHv7bQHOJG+30qddHis8ZLpSZjxLKHCj5a8EKNCQ//Z",
+      "source_files": [
+        "done/IMG-20261215-WA0000.jpg"
+      ],
+      "image_hashes": [
+        "e496479fd2ac8d781bf42c4705d56744abab911a728c9d5860fa6c338f56d736"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "ace978fe9f29",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bhedchal",
+      "category": "Film",
+      "organiser": "India International Centre, in collaboration with Centre for Pastoralism",
+      "description": "Bhed Chal (Herd Walk), a 2024 film directed by Ankit Pogula, starring Neelkanth Mama and Vajir.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "16:30",
+      "end_time": null,
+      "venue": "Annexe Lecture Room I, India International Centre, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2083036c5fe5.jpg",
+      "thumb": "thumbs/2083036c5fe5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAIDBAUGAf/EACcQAAEEAQMDAwUAAAAAAAAAAAEAAgMRBAUSIRMiMRQyNEFRYXKh/8QAFwEBAQEBAAAAAAAAAAAAAAAAAQIDBP/EABgRAQEBAQEAAAAAAAAAAAAAAAABIQIR/9oADAMBAAIRAxEAPwDPQxsdfUc5n2pt2pDsfHcL9RRrx06VxpmHLLhwyMka3cAKIXJTI07TICeQe2l027jOVnCCPIpCk6j8kfqEKwscbUYY9NMAexsjmbTuYSPqkHKZyXPb5/PP8VQlH2qJzJfSczHiWUOFHtrhCbQqD//Z",
+      "source_files": [
+        "done/IMG-20261215-WA0001.jpg"
+      ],
+      "image_hashes": [
+        "2083036c5fe52afb0408fead1f95f9321a0b9ac4714e465f07a48ed2680aa987"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "e48a9a31b111",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Shepherdess of the Glaciers",
+      "category": "Film",
+      "organiser": "India International Centre, in collaboration with Centre for Pastoralism",
+      "description": "A documentary set in Ladakh, directed by Stanzin Dorjai Gya and Christiane Mordelet. Recipient of the Grand Prize at the Banff Mountain Film and Book Festival (2016).",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "11:00",
+      "end_time": null,
+      "venue": "Annexe Lecture Room I, India International Centre, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/363d5c1c63d5.jpg",
+      "thumb": "thumbs/363d5c1c63d5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQCAwYF/8QAJhAAAQQBAwEJAAAAAAAAAAAAAQACAxEEEyExEgUUIjI0QVFyof/EABcBAQEBAQAAAAAAAAAAAAAAAAABAwT/xAAYEQEBAQEBAAAAAAAAAAAAAAABABECIf/aAAwDAQACEQMRAD8Az0MbHXqOcz4pt2mHY+O4X3ijXGnScxpdKCPc30A7NtNvc4N3lBJ9g1dfR0Y2QlnCCORSEz2j6kfUIVkzHkxDGia2XpkDacCTX4Fe7Mj3tzedtzwuMpHyo6+MytzZBNMHCj4RdcIVSFJf/9k=",
+      "source_files": [
+        "done/IMG-20261215-WA0002.jpg"
+      ],
+      "image_hashes": [
+        "363d5c1c63d524f9c52e6a52ea96edddad50afe9200d6fd08833dbfd4291b09f"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "0298c32bcd65",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "I Will Come Back Dancing in the Dunes",
+      "category": "Film",
+      "organiser": "India International Centre, in collaboration with Centre for Pastoralism",
+      "description": "A 2022 Mongolian film directed by Christiane Mordelet and Stanzin Dorjai Gya, with English subtitles.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Annexe Lecture Room I, India International Centre, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/cd95ab6f1f3b.jpg",
+      "thumb": "thumbs/cd95ab6f1f3b.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQDBgECBf/EACQQAAEEAQMDBQAAAAAAAAAAAAEAAgMRBBMhMRIiUQUUMmGR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDBP/EABkRAAMBAQEAAAAAAAAAAAAAAAABEQIxIf/aAAwDAQACEQMRAD8Ar0MbHXqOczxTbtMOx8dwv3FGuNOk7jvMGHFJ1ctGwFptxd0i5Rv4atD1X4T50rZBHIpCZ9SFZPN9oQqAMvLJoY2a7GFrABYNh178fSddls3uRtXtzx+LkLY/FIsJOhtJMyQSzBwo9u9IUaEwD//Z",
+      "source_files": [
+        "done/IMG-20261215-WA0003.jpg"
+      ],
+      "image_hashes": [
+        "cd95ab6f1f3b88f4feeaab38b228210e2accf36e07fb9ae4c5e9df75669497dc"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "30b4c452871e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Between Herd & Horizon",
+      "category": "Film",
+      "organiser": "India International Centre, in collaboration with Centre for Pastoralism",
+      "description": "A 2026 documentary set in Ladakh, directed by Jaideep Singh Kanyal and Namgyal Tsering, with English subtitles.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "venue": "Annexe Lecture Room I, India International Centre, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2fb4a889a0b9.jpg",
+      "thumb": "thumbs/2fb4a889a0b9.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMEBQYC/8QAJBAAAQQBAwQDAQAAAAAAAAAAAQACAxEEBRIxEyEiURQyNNH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgME/8QAGREBAQEAAwAAAAAAAAAAAAAAAAERAhIh/9oADAMBAAIRAxEAPwDPQxsdfUc5nqm3akOx8dwv5FGuOnSvNJ02afAhmjmY0OFUWk0lv3tJa6XvZBpi0Xlt8TZsgjkUhSdS/TzfiEKgHw5TmdAx5Yi2M2ltH3akOy2EuJkbRPbn+KnXR+qTrJdHTMx4llDhR8a7IS0Jgf/Z",
+      "source_files": [
+        "done/IMG-20261215-WA0004.jpg"
+      ],
+      "image_hashes": [
+        "2fb4a889a0b96c666b5fef906bbe75540bab7b765dd16d518f43b25e524dfabb"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "08c0ad183724",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Nomads Under the Stars",
+      "category": "Film",
+      "organiser": "India International Centre, in collaboration with Centre for Pastoralism",
+      "description": "A 2026 Ladakhi film directed by Stanzin Dorjai Gya, with English subtitles.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "15:00",
+      "end_time": null,
+      "venue": "Annexe Lecture Room I, India International Centre, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/3fda66d65f9b.jpg",
+      "thumb": "thumbs/3fda66d65f9b.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAEDBAUGAv/EACUQAAEEAQIGAwEAAAAAAAAAAAEAAgMRBCExBRITFCIyNFFx0f/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAYEQEBAQEBAAAAAAAAAAAAAAAAARECIf/aAAwDAQACEQMRAD8Az0MbHX1HOZ9U27Uh2PjuF9xRrbp0rnhmDJLhQSMlDQ4V6E1+pJOdpLXSjQ0aYtF62+Js2QRuKQpPEvk734hCoCdBnMGHHD3JjptEAHQodlR8ziXtonTf+KoXR9Uk5kujbpzMeJZQ4UfGtEJtCYH/2Q==",
+      "source_files": [
+        "done/IMG-20261215-WA0005.jpg"
+      ],
+      "image_hashes": [
+        "3fda66d65f9bb1be7ece25b99f641ea9bc60905bcb7ca20e8f53b6718256e822"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "e6a121534f73",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Fantastic Voyage",
+      "category": "Film",
+      "organiser": "India International Centre",
+      "description": "A 1966 American film directed by Richard Fleischer, starring Stephen Boyd and Raquel Welch, about a voyage through the human body and into the brain.",
+      "details": null,
+      "date": "2026-12-24",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Annexe Lecture Room I, India International Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/5dd0c1016c01.jpg",
+      "thumb": "thumbs/5dd0c1016c01.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECBAX/xAAiEAABBAICAQUAAAAAAAAAAAABAAIDEQQhIzESIkFRceH/xAAYAQACAwAAAAAAAAAAAAAAAAAAAQMEBf/EABsRAAICAwEAAAAAAAAAAAAAAAABERICAyFB/9oADAMBAAIRAxEAPwDBLPHEeQvAvsDS2w4xnxmTMkaGOF2TS52ViukJc31fAJK2xvmbjiEScYFBpKo5Lig2Z2Wa8KolV3R+kSJgInl3lZo+1fqOjc3Z1aqpHaOiqwNBFKIGf//Z",
+      "source_files": [
+        "done/IMG-20261215-WA0007.jpg"
+      ],
+      "image_hashes": [
+        "5dd0c1016c018c1824635dbc2770605029a9744707c76daffb8d35f62c2a25d6"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "5ac5a1764e4e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Cine Hellas India: A Touch of Spice",
+      "category": "Film",
+      "organiser": "Embassy of Greece in New Delhi, in collaboration with the Greek Chair of Jawaharlal Nehru University",
+      "description": "Greek Movie Nights screening A Touch of Spice (Politiki Kouzina), a 2003 film by Tassos Boulmetis, a journey through flavours, memories, love and identity where food connects cultures and generations.",
+      "details": "The Embassy of Greece in New Delhi @greeceinindia, in collaboration with the Greek Chair of Jawaharlal Nehru University (JNU), presents:\n\nA TOUCH OF SPICE (Politiki Kouzina)\nA film by Tassos Boulmetis (2003)\n\nA captivating journey through flavours, memories, love and identity, where food becomes a universal language connecting cultures and generations.\n\nTuesday, 15 December 2026\n5:00 PM\nAuditorium-II, Convention Centre, JNU\nIn Greek with English subtitles",
+      "date": "2026-12-15",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Auditorium-II, Convention Centre, JNU",
+      "registration_link": "https://docs.google.com/forms/d/e/1FAIpQLSehNQPqCuyVA6kQy8lkh2Y6bOqSLciKy2sZKS85aDdkh_rP5w/viewform",
+      "confidence": "medium",
+      "notes": "In Greek with English subtitles.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/5740824e1bb4.jpg",
+      "thumb": "thumbs/5740824e1bb4.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFBgP/xAApEAACAQMDAwEJAAAAAAAAAAABAgMABBEFISISMUFREzI0Q2Fyc5Gy/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABoRAAIDAQEAAAAAAAAAAAAAAAABAhETIRL/2gAMAwEAAhEDEQA/AMt0E9K45EkVT022FxqVrHcBXRm6SAfAHY0kJYiCzKxmyMEHbA+lM6fdLHfQyS8UVsnp28GnF8Brpu4Rb20YiiVUQdlUYFFRhqtpjgFK+Czb0UZi0MhAjTyhVBZvQLnbydt8CqMEGm+yiFxM8bkEl0ckL6bYpbS/i0/G38muPyh9lQ4milQ4NOWbnaXiGInYycW/VFT090UVVC9H/9k=",
+      "source_files": [
+        "done/IMG-20261215-WA0011.jpg",
+        "done/IMG-20261215-WA0012.jpg",
+        "done/IMG-20261215-WA0013.jpg",
+        "done/IMG_20261215_030825.jpg"
+      ],
+      "image_hashes": [
+        "5740824e1bb486aaa0120aecfb6c2d920d476a49e35b3c7cb7ba5600401fb6e3",
+        "93fe85250e7348128a4e5ef58d2835a887a9152e58caed86cde21e85e7ca9c8f",
+        "b0926243c448d916357d8954edac1687e78400df640d5ae0a69b27db49bbc6a4",
+        "a937cf034a9dbe70332f3632ef7fe41c40645f2fb75789bf18b2cbeed977ecc3"
+      ],
+      "source_labels": [
+        "poster",
+        "poster",
+        "text_caption",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "5879242227a1",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "UNITY: The Story of the World's Tallest Statue, book launch",
+      "category": "Literature",
+      "organiser": "Political Science Society and Rupa Publications India",
+      "description": "Launch of UNITY: The Story of the World's Tallest Statue by Swadesh Singh, with Dr Mansukh Mandaviya as chief guest and Shri Anurag Singh Thakur as guest of honour.",
+      "details": null,
+      "date": "2026-12-15",
+      "end_date": null,
+      "start_time": "09:45",
+      "end_time": null,
+      "venue": "Seminar Hall, First Floor, Kamaladevi Complex, India International Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "RSVP to publicity@rupapublications.com.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c40253590910.jpg",
+      "thumb": "thumbs/c40253590910.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAQABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAADBf/EACAQAQACAwACAgMAAAAAAAAAAAECAwAEERIxFEFRYaH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABgRAQEBAQEAAAAAAAAAAAAAAAECABED/9oADAMBAAIRAxEAPwDrXb1tey1iEeoPMbOckieXsHgf3A36dvyLGqtkWHkyk/f45i4axG9vYLZKsrkh9cyXzihWnNdDzhlVvYCvl+8sz06Y6uvGqskRO+/eWNj3/9k=",
+      "source_files": [
+        "done/IMG-20261215-WA0014.jpg"
+      ],
+      "image_hashes": [
+        "c40253590910a9e91f1e95a01e42298202abe5757c65e2424a20a8298f671c24"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
     }
   ]
 }

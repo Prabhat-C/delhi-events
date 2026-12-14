@@ -1,3 +1,123 @@
 {
-  "review": []
+  "review": [
+    {
+      "id": "210983366303",
+      "status": "published",
+      "title": "Triveni this week",
+      "date": "2026-12-14",
+      "confidence": "medium",
+      "reasons": [
+        "confidence is medium"
+      ],
+      "poster": "posters/2b1102046115.jpg",
+      "thumb": "thumbs/2b1102046115.jpg",
+      "source_files": [
+        "done/IMG-20261214-WA0003.jpg",
+        "done/IMG_20261215_030948.jpg"
+      ]
+    },
+    {
+      "id": "5ac5a1764e4e",
+      "status": "published",
+      "title": "Cine Hellas India: A Touch of Spice",
+      "date": "2026-12-15",
+      "confidence": "medium",
+      "reasons": [
+        "confidence is medium"
+      ],
+      "poster": "posters/5740824e1bb4.jpg",
+      "thumb": "thumbs/5740824e1bb4.jpg",
+      "source_files": [
+        "done/IMG-20261215-WA0011.jpg",
+        "done/IMG-20261215-WA0012.jpg",
+        "done/IMG-20261215-WA0013.jpg",
+        "done/IMG_20261215_030825.jpg"
+      ]
+    },
+    {
+      "id": "ace978fe9f29",
+      "status": "published",
+      "title": "Bhedchal",
+      "date": "2026-12-19",
+      "confidence": "high",
+      "reasons": [
+        "possible duplicate of 'Rolgol' (1e96e95a22fe): same date and venue but different start time (12:25 and 16:30)"
+      ],
+      "poster": "posters/2083036c5fe5.jpg",
+      "thumb": "thumbs/2083036c5fe5.jpg",
+      "source_files": [
+        "done/IMG-20261215-WA0001.jpg"
+      ]
+    },
+    {
+      "id": "e48a9a31b111",
+      "status": "published",
+      "title": "Shepherdess of the Glaciers",
+      "date": "2026-12-19",
+      "confidence": "high",
+      "reasons": [
+        "possible duplicate of 'Rolgol' (1e96e95a22fe): same date and venue but different start time (12:25 and 11:00)",
+        "possible duplicate of 'Bhedchal' (ace978fe9f29): same date and venue but different start time (16:30 and 11:00)"
+      ],
+      "poster": "posters/363d5c1c63d5.jpg",
+      "thumb": "thumbs/363d5c1c63d5.jpg",
+      "source_files": [
+        "done/IMG-20261215-WA0002.jpg"
+      ]
+    },
+    {
+      "id": "0298c32bcd65",
+      "status": "published",
+      "title": "I Will Come Back Dancing in the Dunes",
+      "date": "2026-12-19",
+      "confidence": "high",
+      "reasons": [
+        "possible duplicate of 'Rolgol' (1e96e95a22fe): same date and venue but different start time (12:25 and 18:00)",
+        "possible duplicate of 'Bhedchal' (ace978fe9f29): same date and venue but different start time (16:30 and 18:00)",
+        "possible duplicate of 'Shepherdess of the Glaciers' (e48a9a31b111): same date and venue but different start time (11:00 and 18:00)"
+      ],
+      "poster": "posters/cd95ab6f1f3b.jpg",
+      "thumb": "thumbs/cd95ab6f1f3b.jpg",
+      "source_files": [
+        "done/IMG-20261215-WA0003.jpg"
+      ]
+    },
+    {
+      "id": "30b4c452871e",
+      "status": "published",
+      "title": "Between Herd & Horizon",
+      "date": "2026-12-19",
+      "confidence": "high",
+      "reasons": [
+        "possible duplicate of 'Rolgol' (1e96e95a22fe): same date and venue but different start time (12:25 and 14:00)",
+        "possible duplicate of 'Bhedchal' (ace978fe9f29): same date and venue but different start time (16:30 and 14:00)",
+        "possible duplicate of 'Shepherdess of the Glaciers' (e48a9a31b111): same date and venue but different start time (11:00 and 14:00)",
+        "possible duplicate of 'I Will Come Back Dancing in the Dunes' (0298c32bcd65): same date and venue but different start time (18:00 and 14:00)"
+      ],
+      "poster": "posters/2fb4a889a0b9.jpg",
+      "thumb": "thumbs/2fb4a889a0b9.jpg",
+      "source_files": [
+        "done/IMG-20261215-WA0004.jpg"
+      ]
+    },
+    {
+      "id": "08c0ad183724",
+      "status": "published",
+      "title": "Nomads Under the Stars",
+      "date": "2026-12-19",
+      "confidence": "high",
+      "reasons": [
+        "possible duplicate of 'Rolgol' (1e96e95a22fe): same date and venue but different start time (12:25 and 15:00)",
+        "possible duplicate of 'Bhedchal' (ace978fe9f29): same date and venue but different start time (16:30 and 15:00)",
+        "possible duplicate of 'Shepherdess of the Glaciers' (e48a9a31b111): same date and venue but different start time (11:00 and 15:00)",
+        "possible duplicate of 'I Will Come Back Dancing in the Dunes' (0298c32bcd65): same date and venue but different start time (18:00 and 15:00)",
+        "possible duplicate of 'Between Herd & Horizon' (30b4c452871e): same date and venue but different start time (14:00 and 15:00)"
+      ],
+      "poster": "posters/3fda66d65f9b.jpg",
+      "thumb": "thumbs/3fda66d65f9b.jpg",
+      "source_files": [
+        "done/IMG-20261215-WA0005.jpg"
+      ]
+    }
+  ]
 }
