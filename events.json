@@ -12425,6 +12425,74 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-13"
+    },
+    {
+      "id": "980733b1634e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Colombe Schneck in New Delhi",
+      "category": "Literature",
+      "organiser": null,
+      "description": "A conversation between author Colombe Schneck and publisher Arpita Das of Yoda Press, on memory, femininity and the inspirations behind Colombe's The Paris Trilogy. The conversation is moderated by Patricia Loison, Director of Alliance Francaise de Delhi.",
+      "details": null,
+      "date": "2026-12-14",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Alliance Francaise de Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Registration is by scanning a QR code on the poster.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/fa6bbf42e7cf.jpg",
+      "thumb": "thumbs/fa6bbf42e7cf.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAECAwQFBv/EACYQAAEDAwMCBwAAAAAAAAAAAAEAAgMEERIFITFBURMUQmFxkaH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABgRAQEBAQEAAAAAAAAAAAAAAAABESES/9oADAMBAAIRAxEAPwDfqauQPkibRmQAkerf6Ct+I5oFohewJGXVV5qqKkkmkc6V5G+DR+D5SQ1Dah0nmInRSNIBDXXHHewRqrLOLbY24g4BpPIQljxLBhcAd0JSx9b0yproZG0zow7MG7nltrb9lHpdLrMT8K19PURE3zDzk3343XRIRivV3UMTcGWNueiE93KEpvX/2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-14 at 3.07.31 PM.png"
+      ],
+      "image_hashes": [
+        "fa6bbf42e7cf34cc161413501359075b85b15575d718ae88f5d83a5bb2316b31"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "f6a24e9a9ea2",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "जश्न-ए-अमृत 2027",
+      "category": "Festivals",
+      "organiser": "DFTT (Documentary Film & Theatrical Trust), Hindi Bhawan and Braj Kala Kendra",
+      "description": "A three-day cultural festival inspired by the creative vision of Padma Bhushan Amritlal Nagar, spanning literature, films, theatre, music and discussions. The tagline reads \"where stories become culture.\"",
+      "details": null,
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Hindi Bhawan, 11, Vishnu Digambar Marg (Raouse Avenue), near Bal Bhawan, New Delhi - 110002",
+      "registration_link": "https://jashneamrit.com",
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e3263bcd82c0.jpg",
+      "thumb": "thumbs/e3263bcd82c0.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACMQAAICAQMDBQAAAAAAAAAAAAECAxEABAUhEyJBMWGBobH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGREAAgMBAAAAAAAAAAAAAAAAAAECEUFh/9oADAMBAAIRAxEAPwDciLR7SZY0ZnjYkKGP3Xrj9KZdZthsNDIwIUgkfOI2/nblvwx/crgHYffg5EcZtPV0nj0qgHqopYm+4XWGOkAUgC6rybwwYk3R/9k=",
+      "source_files": [
+        "done/Screenshot 2026-12-14 at 3.07.45 PM.png"
+      ],
+      "image_hashes": [
+        "e3263bcd82c08a476b7eec60fbf925d5fd25dbdaf32fdf6b1db36fbf8dca6191"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-14"
     }
   ]
 }
