@@ -12867,6 +12867,142 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-15"
+    },
+    {
+      "id": "6c44a3696545",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bhool Bhulaiya",
+      "category": "Theatre",
+      "organiser": "Weekend Workshop's students",
+      "description": "An Indian adaptation of William Shakespeare's The Comedy of Errors, staged with music, choreography and light design.",
+      "details": null,
+      "date": "2026-12-15",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Shri Ram Centre Auditorium, Safdar Hashmi Marg, Mandi House, Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry by invitation. Two shows are listed on the poster, at 5 PM and 7 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/9fa97d7eb75d.jpg",
+      "thumb": "thumbs/9fa97d7eb75d.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAgMF/8QAHxAAAQQCAwEBAAAAAAAAAAAAAQACESEDMQQSE0Ei/8QAGAEAAgMAAAAAAAAAAAAAAAAABAUBAgb/xAAcEQACAQUBAAAAAAAAAAAAAAAAARECBAUhMYH/2gAMAwEAAhEDEQA/AG28b0awnLjaHCb2EtyOK3E2W52ZDNgbWuIO9Q0P8y6uxqFTLyM2F/X0a+gZF/FNt1wXyvKZFS6YoUI0hQTJJOyhHGfOgezC3J+XdYomUq5/pyOwDGarQoQrpY7KCtdtj/L6VHpryTOQGhXxCxQjBA3LP//Z",
+      "source_files": [
+        "done/IMG-20261215-WA0020.jpg"
+      ],
+      "image_hashes": [
+        "9fa97d7eb75d7b4befce56320c781b86995ea33b99501a51c37937488e23ab1b"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "05578e2d682b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Ek Aviral Shaam Mohabbat Ke Naam",
+      "category": "Literature",
+      "organiser": "Robab Khan & Shahid Anjum",
+      "description": "A Sabrang evening titled Ek Aviral Shaam Mohabbat Ke Naam, with a line-up of speakers and performers shown on the poster.",
+      "details": null,
+      "date": "2026-12-18",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": "22:00",
+      "venue": "Dy. Speaker Hall, Constitution Club of India, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6000b9a51cb7.jpg",
+      "thumb": "thumbs/6000b9a51cb7.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAkEAACAQQBAwUBAAAAAAAAAAABAhEAAwQSIRMxURUiI0GBsf/EABUBAQEAAAAAAAAAAAAAAAAAAAMC/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERITH/2gAMAwEAAhEDEQA/AO2M7JKqVxoBIB2MR9f2l+qdNQ3SJV9iGj28dhP4arulrmIGJhtdpWRz+GlYq73bgZ7h0usq/IxEDyJ5oxHjhh8gXiHNhDIEE8yO9FWXdthDRx4oqcETc6f/2Q==",
+      "source_files": [
+        "done/IMG-20261215-WA0021.jpg"
+      ],
+      "image_hashes": [
+        "6000b9a51cb7601b5139b476f2853d298d635f356adf70038c1ce14145b5a72f"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "a52ccde67669",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "काकोरी शहीद शताब्दी समारोह",
+      "category": "Literature",
+      "organiser": "पं. रामप्रसाद बिस्मिल फाउंडेशन (पंजी.)",
+      "description": "A centenary commemoration of Pt. Ramprasad Bismil, Ashfaqulla Khan, Thakur Roshan Singh and Rajendra Lahiri, with a kavi sammelan and felicitation ceremony.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Pravasi Bhawan, Deendayal Upadhyay Marg",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/dd40896eae6d.jpg",
+      "thumb": "thumbs/dd40896eae6d.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAECAwQG/8QAJRAAAgEDAgUFAAAAAAAAAAAAAQIAAxEhEjEEEyJBYSNRscLS/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A6pkKq1qjnUb2xjwJXSD6sscG3aTpOXeorG4BsBEotxRUYUAGYVc28I23hAxnnvVqClqAU76lH1kFTiBVKhmLDJOtfzNjDpJGD4kEHXe5v7yh0hUC+qSWv3IPwBCWE5hIP//Z",
+      "source_files": [
+        "done/IMG-20261215-WA0022.jpg"
+      ],
+      "image_hashes": [
+        "dd40896eae6d10937a19ae13d141620a3052cd37a80ad40ef3a10cff6f4e8551"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "8c7896e5c544",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Baade Ki Gherabandi (Virasat)",
+      "category": "Theatre",
+      "organiser": "National School of Drama",
+      "description": "A play by Mahesh Elkunchwar, Baade Ki Gherabandi (Virasat), presented by second year students and directed by Abdul Lateef Khatana.",
+      "details": null,
+      "date": "2026-12-17",
+      "end_date": "2026-12-19",
+      "start_time": "15:00",
+      "end_time": null,
+      "venue": "Bahumukh, NSD, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Shows at 3:00 pm and 6:30 pm on each day. Limited seats. Entry passes are issued at the NSD reception 2 hours before performances on show days, on a first-come, first-served basis. Children below 8 years of age are not allowed.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/1c6abff1e826.jpg",
+      "thumb": "thumbs/1c6abff1e826.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAIDBAUGAf/EACMQAAICAgEEAgMAAAAAAAAAAAECABEDEiEFIjFRE3FBYcH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAH/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8AzOJe0DUV9f2LZFugPEMOQKvcLX65iyyub1JP6hKImVdnJIAv0KhHcoG/qE0Uzp6r8xYjjXww/PEbysMWfLsljbixO9MZ2yheNa8VLZ1sC6IIujMJn8jbMSqkD0BCXDZQpoAwlVH/2Q==",
+      "source_files": [
+        "done/IMG-20261215-WA0023.jpg"
+      ],
+      "image_hashes": [
+        "1c6abff1e826cca015e3cc54eeb2d38c7a97348724dceb84139df25d89fd8db2"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-15"
     }
   ]
 }
