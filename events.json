@@ -13457,40 +13457,6 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-16"
-    },
-    {
-      "id": "6e644d729877",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "8th Iqtida Festival of Music & Dance",
-      "category": "Festivals",
-      "organiser": "Guru Pradeep Shankar Academy of Promoting & Performing Arts; Saurang Parampara Music Society of Moradabad Gharana",
-      "description": "A two-day music and dance festival with sarangi, tabla, vocal, sitar and jugalbandi recitals, a retro Karwaan storytelling performance, and a Day 1 theme of Into the Future and a Day 2 theme of Heritage to Odyssey.",
-      "details": null,
-      "date": "2026-12-23",
-      "end_date": "2026-12-24",
-      "start_time": "19:00",
-      "end_time": null,
-      "venue": "The Theatre (23 December); Stein Auditorium (24 December)",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/3c4ba7784520.jpg",
-      "thumb": "thumbs/3c4ba7784520.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAyABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAECBQQD/8QAKRAAAgEDAwQBAwUAAAAAAAAAAQIAAxEhBBIxEyJBYRQFI1EycXKBwf/EABgBAQEBAQEAAAAAAAAAAAAAAAMCAQAE/8QAHxEAAgEEAgMAAAAAAAAAAAAAAAERAhIhMRNBUWFx/9oADAMBAAIRAxEAPwDCauWCqqm4NidxzPXpPu7WUj25nfT0CVtJsp6ZlrnuDXvuxjHiZhJUm6i45xMTk9aaL0Gba2T+r8xJonDXAB3ZEQ6tnSaVX6Qq6eko1RFcgsylr3/YD8cTg0ej6+tWi5uqZqDdY82tKvrnDBlq1OqGNzjGfEj7/VLgOWbJYAXP9xeiYcYNPfUpIiG7BVsBtA2+uDEzaVaowYlic+YhvZlp5BU3FmA5Ob+5G9iGK37BckHxBU7GdgApcqD75l26dBtLuW4dA5zz3Hn1EnBTqtRemppl1cWYNnPoRKV9b1azMqADAsMeIkNSHy+jqrKvwgNotdja0y2Zn+OHYsALC5viIlvSD8/RpT2N/L/BERDZh//Z",
-      "source_files": [
-        "done/IMG_20261216_032235.jpg"
-      ],
-      "image_hashes": [
-        "3c4ba7784520245eb658fdae85aa836a63534c6901fa07c7d939425606f7527c"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-16"
     }
   ]
 }
