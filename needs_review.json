@@ -1,3 +1,49 @@
 {
-  "review": []
+  "review": [
+    {
+      "id": "3f7e5c212b0b",
+      "status": "published",
+      "title": "Beyond 1991: India's Next Generation of Economic Reforms",
+      "date": "2026-12-16",
+      "confidence": "high",
+      "reasons": [
+        "no poster"
+      ],
+      "poster": "posters/e8a0fbeafa7c.jpg",
+      "thumb": "thumbs/e8a0fbeafa7c.jpg",
+      "source_files": [
+        "done/IMG-20261216-WA0006.jpg"
+      ]
+    },
+    {
+      "id": "6070fbee6527",
+      "status": "published",
+      "title": "Disaster Management and Response: The Role of Civil Society Organisations",
+      "date": "2026-12-16",
+      "confidence": "high",
+      "reasons": [
+        "no poster"
+      ],
+      "poster": "posters/47229966e51f.jpg",
+      "thumb": "thumbs/47229966e51f.jpg",
+      "source_files": [
+        "done/IMG-20261216-WA0007.jpg"
+      ]
+    },
+    {
+      "id": "23eebb559fe5",
+      "status": "published",
+      "title": "Varshik Utsav 2026",
+      "date": "2026-12-19",
+      "confidence": "high",
+      "reasons": [
+        "no poster"
+      ],
+      "poster": "posters/98501a97d483.jpg",
+      "thumb": "thumbs/98501a97d483.jpg",
+      "source_files": [
+        "done/IMG-20261216-WA0011.jpg"
+      ]
+    }
+  ]
 }

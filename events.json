@@ -11166,12 +11166,15 @@
       "thumb": "thumbs/4de565f0e0e8.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECAwX/xAAkEAACAgECBgMBAAAAAAAAAAABAgADERIhBBQxQaHhEyIykf/EABYBAQEBAAAAAAAAAAAAAAAAAAMBAv/EABoRAAMAAwEAAAAAAAAAAAAAAAABAhEhMXH/2gAMAwEAAhEDEQA/AOyUrXhhWlVioQPyyjBHbrLqwy2oWb9hZ7lOXICCpK1IbSCxztIWi0lATVpJORg9IM6XBH6aOvDuQxRWyM5YBvMTJuCS3S2Am3RW9RBa2bRql4avPx2jS2dJXf8AklLQzKCli7k5KnA8REWW8EcopzWn6pS5C7ZKkZiIgVTyVSj/2Q==",
       "source_files": [
-        "done/IMG-20261209-WA0005.jpg"
+        "done/IMG-20261209-WA0005.jpg",
+        "done/IMG-20261216-WA0000.jpg"
       ],
       "image_hashes": [
-        "4de565f0e0e83e5b943c68774f1ad0c88b8b48ae778aaf2dfb04af2fe805c740"
+        "4de565f0e0e83e5b943c68774f1ad0c88b8b48ae778aaf2dfb04af2fe805c740",
+        "d0130b5c2f1a9e9529f0a00fb43f576547e429478759c39cd6ec5bb9555673cc"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -11890,12 +11893,15 @@
       "thumb": "thumbs/c8057bfe8bd0.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgb/xAAjEAACAgEEAgIDAAAAAAAAAAABAgADBBESITEyQQUiUWFx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAGhEBAQACAwAAAAAAAAAAAAAAACEBAhESUf/aAAwDAQACEQMRAD8AbxvkKLmCrvDHjQrKdSgDyd/7OZwnONYdpJY9D8R8ZiYtJtrUizTrWYaWjVz1Cc1nnPFykW2EMgbhzxrCKQsz1nQsSp1HIEMi1bNtaMNQfIjiThGL5cROWMq6+uxV3I/19ev1CYXqEvbXwr//2Q==",
       "source_files": [
-        "done/Screenshot 2026-12-11 at 3.02.58 PM.png"
+        "done/Screenshot 2026-12-11 at 3.02.58 PM.png",
+        "done/IMG-20261216-WA0003.jpg"
       ],
       "image_hashes": [
-        "c8057bfe8bd0725e3011ec88fbc9ecf24c709c90e58d516f9adf4282369f3df6"
+        "c8057bfe8bd0725e3011ec88fbc9ecf24c709c90e58d516f9adf4282369f3df6",
+        "49630edf7af89d2ead9faae8f4f69d52f914afe27ba25563acc64efb4428187d"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -11998,12 +12004,15 @@
       "thumb": "thumbs/2b7457b86cc9.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAECAwQGBf/EACYQAAEDAgUDBQAAAAAAAAAAAAEAAgMREgQFMTKBEyFBImFxkaH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABYRAQEBAAAAAAAAAAAAAAAAAAAREv/aAAwDAQACEQMRAD8A7rrbQLmtNPZNDmk93hvIVWXMcMyXoyTMDwbbS06/StCN9drRwinOANCKEU1CEhqN1OEIMtioJXZpKTDKR1hQ2EjUeVpzDJcfX2qrI2D4UakXSExuHn9QpHaoQr//2Q==",
       "source_files": [
-        "done/IMG_20261211_232646.jpg"
+        "done/IMG_20261211_232646.jpg",
+        "done/IMG-20261216-WA0004.jpg"
       ],
       "image_hashes": [
-        "2b7457b86cc9262162e04935c6984fb90faffaa31fde6056a127490883e3f01d"
+        "2b7457b86cc9262162e04935c6984fb90faffaa31fde6056a127490883e3f01d",
+        "3e82b90e092756c10064afe62f9d413aa54b811f35594f4f2a3ae68e36f55a8d"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -13003,6 +13012,485 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-15"
+    },
+    {
+      "id": "22291a626ac8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Ekam Bharat 2026",
+      "category": "Dance",
+      "organiser": "Alaknanda Institute for Performing Arts",
+      "description": "A dance production featuring Padmashri Prathibha Prahlad, Dr Himanshu Srivastava, Alaknanda Dasgupta and Dr Shridhar Vasudevan.",
+      "details": null,
+      "date": "2026-12-16",
+      "end_date": "2026-12-17",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "The Stein, India Habitat Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/0bb2171ca440.jpg",
+      "thumb": "thumbs/0bb2171ca440.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAjEAACAQQBAwUAAAAAAAAAAAABAgMABBESIQVBURMiMXGh/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAEDBP/EABkRAAIDAQAAAAAAAAAAAAAAAAABERIhIv/aAAwDAQACEQMRAD8AQjELW8D3UTFjsy9t/FUQQqQ2xhQg41IBI+6mbppIgrOoGPairhVPkcfNO2N9FDaLHI8wk2JbUDHJzx3qTzUbeqmJcxj1Tq8WO2OPyin+p3kU9wrQXEhAQA7rjnJ8CinLBSf/2Q==",
+      "source_files": [
+        "done/IMG-20261216-WA0001.jpg"
+      ],
+      "image_hashes": [
+        "0bb2171ca44036a96dbd51c18bc394cbc4da9c604d3ac8769ecef15f367133b2"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "24eaa44991d5",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Hindutva and Hind Swaraj: History's Forgotten Doubles",
+      "category": "Literature",
+      "organiser": "India International Centre",
+      "description": "A book discussion on Makarand R. Paranjape's book examining the ideological clash between Gandhi and Savarkar, with speakers K. N. Shrivastava, Ms Shubhrastha, Sanjeev Chopra and the author.",
+      "details": null,
+      "date": "2026-12-16",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Conference Room - II",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e17916b4bf0b.jpg",
+      "thumb": "thumbs/e17916b4bf0b.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQG/8QAIhAAAgICAgICAwAAAAAAAAAAAQIAEQMSBCETYSIxI0Fx/8QAGAEAAwEBAAAAAAAAAAAAAAAAAAEDAgT/xAAaEQADAQEBAQAAAAAAAAAAAAAAARECEjFh/9oADAMBAAIRAxEAPwDoOfy245RQgYMO7NS+JtcaMqEbqGPy+iZXlYvLnxuH18fq7l9vxooYjUAdL1OdLV+Fdc8Kej1fYXRH6hIxta/ZPswg2ZQlxT9mr7ksmos2B/ZnGRiuNn+ZYd3HnKXYKQKgtqCg3EKTo3fcJi5GbLhy6pkYCvUJN7VGf//Z",
+      "source_files": [
+        "done/IMG-20261216-WA0002.jpg"
+      ],
+      "image_hashes": [
+        "e17916b4bf0b68f863639a62c0b0d8a1dc2d0f19022b6d2692cc45607777ecce"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "914c213d9f47",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Celebrating 55th Anniversary of Vijay Diwas",
+      "category": "Art",
+      "organiser": "The Secular Saviour",
+      "description": "An exhibition marking the 55th anniversary of Vijay Diwas, honouring the Indian armed forces, Mukti Bahini and other war heroes.",
+      "details": null,
+      "date": "2026-12-16",
+      "end_date": "2026-12-31",
+      "start_time": "11:00",
+      "end_time": null,
+      "venue": "Quadrangle Garden, India International Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "The exhibition is inaugurated at 11 AM on 16 December and runs until 31 December.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6070e4614dc0.jpg",
+      "thumb": "thumbs/6070e4614dc0.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUGAwT/xAAkEAABAwIFBQEAAAAAAAAAAAABAAIEA2EFERIi0RUhMYGR8P/EABYBAQEBAAAAAAAAAAAAAAAAAAMCBP/EABoRAAMBAAMAAAAAAAAAAAAAAAECAwARQbH/2gAMAwEAAhEDEQA/AKGNBNJoO34upjXN7N0/vaXnC5DfOLzDbbwsJMevSYT1KWDbTwjVJyGp6Fjyc3NfQcnEZ2Qo2vWkCqQZ8p1yQhGajpvdnNRv/9k=",
+      "source_files": [
+        "done/IMG-20261216-WA0005.jpg"
+      ],
+      "image_hashes": [
+        "6070e4614dc06b99892d513cadb15901cab24655f5f607a48af585356a3c4650"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "3f7e5c212b0b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Beyond 1991: India's Next Generation of Economic Reforms",
+      "category": "Talks",
+      "organiser": "Conversations on Public Policy",
+      "description": "A talk by Dr Montek Singh Ahluwalia on India's next generation of economic reforms, moderated by Prof. Rajat Kathuria.",
+      "details": null,
+      "date": "2026-12-16",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Gulmohar, India Habitat Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Collaboration with Shiv Nadar University.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e8a0fbeafa7c.jpg",
+      "thumb": "thumbs/e8a0fbeafa7c.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAkABQDASIAAhEBAxEB/8QAGwABAAICAwAAAAAAAAAAAAAAAAQFAQIDBgf/xAAvEAABBAECAAsJAAAAAAAAAAABAAIDEQQSIQUTFSIjMUFRcXOBBjI1U5KhsdHh/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAQBAv/EABsRAQACAgMAAAAAAAAAAAAAAAABAgMRIjFh/9oADAMBAAIRAxEAPwCPLDG91vfTiALFDq27lZxcLywQxxtdFpY0NFjsHqqqXMx4pXxvdT2ktdze0FY5QxW9ZP0FS84XTalu5XPKuSST0W57v6ij4WJLnwcfisDoiSLJA3CLd3cax+OuZbmDhTK1BrumfVuoDnFa5D4i3ZsV9hY8begXor42aieJhO/yxa10xj3seKvLH7VKRC9j/gTPMf8AlFcQBoiGhrWjubVfZEHDJE27re1rp2qzXgERBJi2jb4IiIP/2Q==",
+      "source_files": [
+        "done/IMG-20261216-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "e8a0fbeafa7cf7931e9f7551551455979b77785e95309f21c60f4f8bcdb1c689"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "6070fbee6527",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Disaster Management and Response: The Role of Civil Society Organisations",
+      "category": "Talks",
+      "organiser": "Prayas Juvenile Aid Centre (JAC) Society",
+      "description": "A talk on disaster management and the role of civil society organisations in disaster response.",
+      "details": null,
+      "date": "2026-12-16",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Casuarina, India Habitat Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/47229966e51f.jpg",
+      "thumb": "thumbs/47229966e51f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAfABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAUCAwQGB//EACkQAAEDAgUCBgMAAAAAAAAAAAECAxEABAUSISIxI3IGE0FRUmFikbH/xAAXAQEBAQEAAAAAAAAAAAAAAAAEAAEC/8QAGxEBAAICAwAAAAAAAAAAAAAAAAECESIjMWH/2gAMAwEAAhEDEQA/AMd1tpxUrWc0AEiBxp6CmTOMOstNtoUjKhISNp4FKnr9hp1xpwqzIUUq2zqDURiVsg8KnsouLwdNqT2dDFrhUqBbM/jRVNjaO4jbi4tgktkkbjBkUVu7jj8a7d7cUuSUA9ZcFUwNx10qNwoKTohCu0EEV0o+dJhI596Jf+Kf3SRCnwgCMDRIjqL/ALRTpvPk6gAV9UVJ/9k=",
+      "source_files": [
+        "done/IMG-20261216-WA0007.jpg"
+      ],
+      "image_hashes": [
+        "47229966e51feda9546b2842a74e6ca85389a4e7ecb9c1c4a8c8c53b45581bd7"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "94eddd729893",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Morila",
+      "category": "Theatre",
+      "organiser": "National School of Drama",
+      "description": "A dramatic adaptation of Balaram Kanwat's novel \"Morila\", directed by Asif Ali, with a cast and crew of second-year students of the National School of Drama.",
+      "details": null,
+      "date": "2026-12-17",
+      "end_date": "2026-12-20",
+      "start_time": "15:15",
+      "end_time": null,
+      "venue": "Chahumukh, NSD, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Showtimes on the poster are 3:15 PM and 6:45 PM. Limited seats; entry passes can be collected two hours before the performance from the NSD reception, first come first served. Children below 8 years are not allowed.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/3752b72fce4a.jpg",
+      "thumb": "thumbs/3752b72fce4a.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAIEAQMF/8QAIRABAAICAQQDAQAAAAAAAAAAAQACAxEhBBIxQRNRgZH/xAAYAQACAwAAAAAAAAAAAAAAAAACAwABBP/EABkRAAMBAQEAAAAAAAAAAAAAAAABERICIv/aAAwDAQACEQMRAD8AnzdX3YyvOh+iNjz1p3Ok3ZdpxzIa343ssHqU4+uzdpVuAcC1H8mlp6oK68ZNr1QvnX8hOdktq6KKQh0VCYu0OLeY3y2RN8b9xPUw+INGQW+SxZ43+wivmEhcP//Z",
+      "source_files": [
+        "done/IMG-20261216-WA0008.jpg"
+      ],
+      "image_hashes": [
+        "3752b72fce4aa874fec596725b6756ad972b9e4c55a8197f91d16562b11decfc"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "d458719b2ed5",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "8th Ibtida Festival of Music & Dance: Day 1, Into the Future",
+      "category": "Music",
+      "organiser": "Guru Pradeep Shankar Academy of Promoting & Performing Arts and Saurang Parampara Music Society of Moradabad Gharana",
+      "description": "Day 1 of the festival features sarangi, sitar, tabla and vocal performances, with Vaidehi Sahal as compere.",
+      "details": null,
+      "date": "2026-12-23",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "The Theatre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2816a29c360c.jpg",
+      "thumb": "thumbs/2816a29c360c.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUBAwQC/8QAKBAAAgAGAQIFBQAAAAAAAAAAAQIAAwQREiExIjIFNVFhcRNBcoHB/8QAGAEAAgMAAAAAAAAAAAAAAAAAAQMAAgT/xAAZEQEBAAMBAAAAAAAAAAAAAAABAAIRMSH/2gAMAwEAAhEDEQA/AETTy2KqpuDYnI7i36T5dLKR7uY3y6BJ1JhLpis89Qa/drWvtCwkqTdRcc6gDu1iXchmxbZ7vUwRMkmzXABy2IIXl2kym+DotPKUVJFQQWZSScvgD04jBR0Yn1qyXN1TcwZWPNrQ6XzaT+Tf2FC+c1H6hxzcpyTy25zJSInUwVbAWAx9uIIpbvb5giiQv//Z",
+      "source_files": [
+        "done/IMG-20261216-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "2816a29c360c18c6a13065d7a34051a36ce1f3d939120cbb38b73552352da71b"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "23eebb559fe5",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Varshik Utsav 2026",
+      "category": "Dance",
+      "organiser": "Birju Maharaj Parampara",
+      "description": "A Kathak festival by students of Birju Maharaj Parampara, with a musical recital by Pt. Vishwa Mohan Bhatt, a special screening and the horror-themed Kathak production Timir.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "17:30",
+      "end_time": null,
+      "venue": "Kamani Auditorium 1, Copernicus Marg, Mandi House, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/98501a97d483.jpg",
+      "thumb": "thumbs/98501a97d483.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAeEAACAgMBAAMAAAAAAAAAAAABAgADBBEhEjFBYf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEh/9oADAMBAAIRAxEAPwDi+PRW9VVoKeiNso7JuclaZxWpmasE+f2O5OShr0KyzHgLH4k/JtUOWVNd536g2qZC9lhSxvII2dwm7T7beyOQiF//2Q==",
+      "source_files": [
+        "done/IMG-20261216-WA0011.jpg"
+      ],
+      "image_hashes": [
+        "98501a97d4833821d83769d480a5b874536c00918dd517d67daad80958025058"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "0d16aea3fc0e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "RASAVENI",
+      "category": "Festivals",
+      "organiser": "Rasaja Foundation",
+      "description": "A two-day festival of music and dance featuring Carnatic vocal, Bharatanatyam, sitar and Kathak performances. The performers are Sudha Raghuraman, Natya Dance Theatre, Soumendra Goswami and Pagrav Dance Company.",
+      "details": null,
+      "date": "2026-12-21",
+      "end_date": "2026-12-22",
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, Tansen Marg, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Day 1 (Monday, 21 Dec): 6.30 pm Carnatic vocal by Sudha Raghuraman; 7.30 pm Bharatnatyam by Natya Dance Theatre. Day 2 (Tuesday, 22 Dec): 6.30 pm sitar recital by Soumendra Goswami; 7.30 pm Kathak by Pagrav Dance Company. RSVP: foundationrasaja@gmail.com or 01143007536.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/7f2bb23dcec1.jpg",
+      "thumb": "thumbs/7f2bb23dcec1.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAECAwQF/8QAJxAAAgICAQIEBwAAAAAAAAAAAQIDEQAEIRIiEzFxwQVBUWGBkaH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwD/xAAbEQEAAwADAQAAAAAAAAAAAAABAAIRITGRQf/aAAwDAQACEQMRAD8A4bbCwv4XSGewR97Hl/ckmw0gJTXFD51dYl2IxspL1EBGB4TkkCvzkY9zwZ5DFZQv1crXr75mp8iLr3EzOp7oWGGayj7lSpN2+Qta98MOVO09jFeh8hrwQP8AD3KtHHsgkgOTZP1vyGUxwBNQ67hWlc0ZBRAHrjhZlPBI9DljyPQ72/eGLiW6ipqQ+EZFPcSKN8YZjJsknk4ZFprssXwwn//Z",
+      "source_files": [
+        "done/IMG-20261216-WA0012.jpg"
+      ],
+      "image_hashes": [
+        "7f2bb23dcec1f034aec6b2cb452cdaa79bcdcda7b57da5d3f0f74ca20105d87f"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "0cff32a3c4d6",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Milan: Baithak Edition-2026",
+      "category": "Music",
+      "organiser": "Swar Saanjh Music Academy",
+      "description": "A Baithak Edition music evening by Swar Saanjh Music Academy featuring traditional instrumental performances.",
+      "details": null,
+      "date": "2026-12-27",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Jhankar Hall, Kamani Auditorium, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/3d72a87ade1f.jpg",
+      "thumb": "thumbs/3d72a87ade1f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQCAwEFBv/EACgQAAICAQEGBgMAAAAAAAAAAAECAAMRBBIhIjE0QQUTUWFxgTNisf/EABUBAQEAAAAAAAAAAAAAAAAAAAME/8QAGhEAAwEAAwAAAAAAAAAAAAAAAAERMQIhYf/aAAwDAQACEQMRAD8A52mi3UWvhyqg+vvL7tE6LwvYCOeZmhzU52dxyd/eMPqeE7XHn9os5XwnolRtBCGJyD6wk6yCCfeERIN6XVaO1qW1RGKlfBOM98cpOzwuwWKqWKysAQc9u+YxpunHzLK/w/cN26Mmphq/KeiyypxvViPmEZ1nUN9fyERYC32f/9k=",
+      "source_files": [
+        "done/IMG-20261216-WA0013.jpg"
+      ],
+      "image_hashes": [
+        "3d72a87ade1fc5e5c48c742cfee219f689f8f5c85afef604a23d37a44e3e205c"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "bf6ddf3c552e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Charvaha Geet: Mukhtiyar Ali",
+      "category": "Music",
+      "organiser": null,
+      "description": "An evening of traditional Rajasthani Sufi folk music and poetry performed by Mukhtiyar Ali.",
+      "details": null,
+      "date": "2026-12-16",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/0164e1e27155.jpg",
+      "thumb": "thumbs/0164e1e27155.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAIFBgT/xAAnEAABBAEBBwUBAAAAAAAAAAABAAIDEQRRBQYhIjEyQRIUIzNy0f/EABgBAAMBAQAAAAAAAAAAAAAAAAIDBAAB/8QAHBEAAQQDAQAAAAAAAAAAAAAAAAIRIVEBEhMx/9oADAMBAAIRAxEAPwDRyOc0crQdbdVKAfJfYL/Y/ipzvPikfVIOUGg4Hr4UXbz4zKJhmFgeW6WodM0OYv0WedvdiANPt5jYurbwRbmqjjlK+PAiEPxSHy/nPEaLrycfZpD55I5T6+hDqrVETJiSiKIw7N2fLE15ZKSRfd0REQZUp/QtU0f/2Q==",
+      "source_files": [
+        "done/IMG-20261216-WA0014.jpg"
+      ],
+      "image_hashes": [
+        "0164e1e27155f8d305a4c87e77a7355ffeff170cc812a4664821fe34dd0b59c1"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "7072f4ac525c",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Natya Vaibhavam",
+      "category": "Dance",
+      "organiser": "Nrityalaya (Regd.)",
+      "description": "Dance performances in Bharatanatyam, Mohiniattam and Kathak by students of Nrityalaya.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Sri Ayyappa Temple, Dilshad Garden, Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "The programme is followed by Laghubhakshanam by parents and students of Nrityalaya.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/ada86b888c58.jpg",
+      "thumb": "thumbs/ada86b888c58.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAMCBP/EACIQAAIDAAIBBAMAAAAAAAAAAAECAAMRBCFREyIjQXGS8P/EABgBAAIDAAAAAAAAAAAAAAAAAAMFAAIE/8QAGhEAAwADAQAAAAAAAAAAAAAAAAECESExMv/aAAwDAQACEQMRAD8A3xq3RUdASQwbr7yda8nkYfir78LOSvmOlYCqPbvXnxMjn2lwy1KoOA/j+2K0rS0xnWKrhG6nLD9RJ28i5mBKEnOzkSKax0OrReuwVhl9Kt9O6y6ZQXjR8FP6REsuAL9EiNJPk7ERBGlH/9k=",
+      "source_files": [
+        "done/IMG-20261216-WA0015.jpg"
+      ],
+      "image_hashes": [
+        "ada86b888c58b859906512858d96994f0c0da406a9422b22f4cf6d02097281bb"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "4a5f39c11d87",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Janma Shatabdi Samaroh",
+      "category": "Festivals",
+      "organiser": "Guru Kundanlal Gangani Foundation",
+      "description": "A centenary celebration of Pandit Kundanlal Gangani Ji, with tabla, vocal, kathak and other music and dance performances by the Gangani family and invited artistes. The programme runs over two days.",
+      "details": null,
+      "date": "2026-12-28",
+      "end_date": "2026-12-29",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Kamani Auditorium, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Programme: Monday 28 December and Tuesday 29 December 2026, 6 PM onwards.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/21700e4a74be.jpg",
+      "thumb": "thumbs/21700e4a74be.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAMCBQQGB//EACQQAAICAgAGAgMAAAAAAAAAAAECAxEABAUSITFRkRMiQXGx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIEA//EABcRAQEBAQAAAAAAAAAAAAAAAAABEjH/2gAMAwEAAhEDEQA/ALvV1o9eOo7pqpRXu8hrbPzySK0boq9mvv1rxjwWC3yigKstWKgi5JZXRQWkNkF/5ksUUrZ4dqySlmjPMe5Bq/WGZTX05hR8XeGJTy0mRNmUhYpIREVHR4yTf7vIrBuBiyy69jvcR6nNU4Tt7IcoNiUKPxzmst9vZnSElZpFNdwxGacCrr7hV+YhnrqVBA9YZz+bYmkkLPLIx8licMGTZf/Z",
+      "source_files": [
+        "done/IMG-20261216-WA0016.jpg",
+        "done/IMG_20261216_032156.jpg"
+      ],
+      "image_hashes": [
+        "21700e4a74be1abff8db8b506c369b86cdd306fba7599a22b1e079f789dc1214",
+        "7dc1ae5c47662ce2948e773cdb6a1c8f5faca4060fb8290f90449b7df489da3b"
+      ],
+      "source_labels": [
+        "poster",
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "6e644d729877",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "8th Iqtida Festival of Music & Dance",
+      "category": "Festivals",
+      "organiser": "Guru Pradeep Shankar Academy of Promoting & Performing Arts; Saurang Parampara Music Society of Moradabad Gharana",
+      "description": "A two-day music and dance festival with sarangi, tabla, vocal, sitar and jugalbandi recitals, a retro Karwaan storytelling performance, and a Day 1 theme of Into the Future and a Day 2 theme of Heritage to Odyssey.",
+      "details": null,
+      "date": "2026-12-23",
+      "end_date": "2026-12-24",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "The Theatre (23 December); Stein Auditorium (24 December)",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/3c4ba7784520.jpg",
+      "thumb": "thumbs/3c4ba7784520.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAyABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAECBQQD/8QAKRAAAgEDAwQBAwUAAAAAAAAAAQIAAxEhBBIxEyJBYRQFI1EycXKBwf/EABgBAQEBAQEAAAAAAAAAAAAAAAMCAQAE/8QAHxEAAgEEAgMAAAAAAAAAAAAAAAERAhIhMRNBUWFx/9oADAMBAAIRAxEAPwDCauWCqqm4NidxzPXpPu7WUj25nfT0CVtJsp6ZlrnuDXvuxjHiZhJUm6i45xMTk9aaL0Gba2T+r8xJonDXAB3ZEQ6tnSaVX6Qq6eko1RFcgsylr3/YD8cTg0ej6+tWi5uqZqDdY82tKvrnDBlq1OqGNzjGfEj7/VLgOWbJYAXP9xeiYcYNPfUpIiG7BVsBtA2+uDEzaVaowYlic+YhvZlp5BU3FmA5Ob+5G9iGK37BckHxBU7GdgApcqD75l26dBtLuW4dA5zz3Hn1EnBTqtRemppl1cWYNnPoRKV9b1azMqADAsMeIkNSHy+jqrKvwgNotdja0y2Zn+OHYsALC5viIlvSD8/RpT2N/L/BERDZh//Z",
+      "source_files": [
+        "done/IMG_20261216_032235.jpg"
+      ],
+      "image_hashes": [
+        "3c4ba7784520245eb658fdae85aa836a63534c6901fa07c7d939425606f7527c"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
     }
   ]
 }
