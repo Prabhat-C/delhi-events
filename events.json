@@ -13770,6 +13770,41 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-16"
+    },
+    {
+      "id": "983274640c05",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Screen Printing Workshop",
+      "category": "Art",
+      "collective": false,
+      "organiser": null,
+      "description": "A hands-on screen printing workshop where participants make and take home their own custom postcard and poster.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "17:30",
+      "end_time": null,
+      "venue": "Delhi Art Centre, F-208, Lado Sarai, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free live screen printing.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/0e390103c888.jpg",
+      "thumb": "thumbs/0e390103c888.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMCBAUB/8QAJRAAAgIBAwMEAwAAAAAAAAAAAQIDEQAEEiETMUEUIjKBUVKR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDAP/EABoRAAIDAQEAAAAAAAAAAAAAAAABAhEhA0H/2gAMAwEAAhEDEQA/ANSV5bJ6sqoCRZar54rBpnLDbK/uA4JIyWuDxy+thA6kZ2sD2YYqR5ddJFHtZdOy73Avnvxf1jR5WlK8A51npagmYKwm6xYH96rDLUT1GFWMqq8AV4wyBQTqtPIzbgzCjYK+PrKA00gcW7uT8e9f3xmmXa/ke/5zm9gTRI5zCuKY7TqwhUSL7vN84ZGN2K8k4YBj/9k=",
+      "source_files": [
+        "done/958103460_18352408936266316_4005103858287935458_n.jpg"
+      ],
+      "image_hashes": [
+        "0e390103c8885e417e79b0bd95a7c6e540ae732dddb9cc1b86c43e6cc8d1e3b5"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-17"
     }
   ]
 }
