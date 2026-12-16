@@ -22,14 +22,20 @@ Pipeline
      originals in done/ (poster screenshot first), which are never modified. If the display poster cannot be made, "poster"
      falls back to the original in done/. "poster_blur" is a tiny base64 JPEG (about 20 px wide) of the same image,
      used by the zoom view as a placeholder; anything that replaces "poster" must replace "poster_blur" too. "source_labels" holds one label per source file.
-     "extra_posters" (optional, added from admin.html) is a list of {"poster", "poster_blur"} shown after "poster" in the
-     zoom view. "poster" can be null when the owner deleted every poster (the page then shows the title). Merges and
-     replacements keep the extra posters; only the owner removes them.
+     "extra_posters" (optional) is a list of {"poster", "poster_blur"} shown after "poster" in the zoom view. When an
+     event has several screenshots labelled "poster" (a title poster plus a programme page, or Day 1 / Day 2), the
+     chosen one becomes "poster" and the others become extra_posters, in upload order. Merged entries keep the
+     posters of both. A picture that is already in the slideshow (a repost) is not added twice. More can be added
+     from admin.html. "poster" can be null when the owner deleted every poster (the page then shows the title).
+     "collective" is true for one card that lists several separate events (a venue's weekly or monthly programme).
+     A collective card never merges with a single-event card. Two collective cards merge only when they have the
+     same title and cover the same period (see match_kind).
      "category" is one of CATEGORIES (prompt rule 18). A missing or unknown value is stored as null and gets a
      needs_review.json reason, but never holds the event or causes a retry.
   7. Merge step (after all batches): events from this run are compared with each other and with the existing
      entries by date + normalised venue + start_time (title ignored). Matches are merged into one entry;
-     same date and venue with a different start time goes to needs_review.json instead.
+     same date and venue with a different start time goes to needs_review.json instead, but only when the titles
+     have a word in common. Unrelated titles (several films in one hall on one day) are separate events.
   8. Image overrides (no API call): an inbox file named poster-<key>, thumb-<key> or zoom-<key> replaces the card
      thumbnail and zoom poster (poster-), only the thumbnail (thumb-) or only the zoom poster (zoom-) of the event
      the key points to (event id, or words from its title). Applied after the merge step.
@@ -89,6 +95,8 @@ BLUR_WIDTH = 20            # poster_blur placeholder: tiny JPEG of the poster, b
 BLUR_QUALITY = 40
 SANE_PAST_DAYS = 366       # a date older than this is treated as a misread, not as "expired"
 SANE_FUTURE_DAYS = 730
+SAME_PICTURE = 10          # largest local brightness difference (0 to 255) at which two posters are the same picture
+COLLECTIVE_START_GAP = 7   # two collective cards whose start dates are this many days apart are different issues
 
 # Every key the model must return (order matches sample_events.json).
 EVENT_KEYS = [
@@ -100,7 +108,8 @@ STORED_KEYS = [k for k in EVENT_KEYS if k != "images"]  # "images" is batch-rela
 # One category per event, chosen by the model (prompt rule 18) and editable on the admin page. It is optional like
 # poster_image: a missing or unknown value never holds an event or causes a retry; it only adds a review reason.
 CATEGORIES = ("Film", "Literature", "Music", "Theatre", "Talks", "Dance", "Festivals", "Art")
-ENTRY_FIELDS = STORED_KEYS[:STORED_KEYS.index("title") + 1] + ["category"] + STORED_KEYS[STORED_KEYS.index("title") + 1:]
+# "collective" (prompt rule 19) is optional in the same way; a missing value means false.
+ENTRY_FIELDS = STORED_KEYS[:STORED_KEYS.index("title") + 1] + ["category", "collective"] + STORED_KEYS[STORED_KEYS.index("title") + 1:]
 CATEGORY_MISSING = "category missing or not one of the 8: pick one on the admin page"
 TEXT_FIELDS = ["title", "organiser", "description", "details", "venue", "notes", "recurrence"]
 COMPLETENESS_FIELDS = [
@@ -382,6 +391,36 @@ def guess_label(path: Path) -> Optional[str]:
     return "text_caption" if dark / total >= 0.5 else "poster"
 
 
+_sig_cache: dict = {}
+
+
+def picture_sig(path: Path) -> Optional[bytes]:
+    """The image as 64x64 grey pixels, or None when the file cannot be read."""
+    try:
+        key = (str(path), path.stat().st_mtime_ns)
+        if key not in _sig_cache:
+            with Image.open(path) as raw:
+                _sig_cache[key] = ImageOps.exif_transpose(raw).convert("L").resize((64, 64), Image.LANCZOS).tobytes()
+        return _sig_cache[key]
+    except Exception:
+        return None
+
+
+def same_picture(a: Path, b: Path) -> bool:
+    """True when two files show the same poster (recompressed or resized). The pictures are compared in 64 blocks and
+    the block that differs most decides, so two films on one venue's template are different even though most of the
+    picture matches. A cropped copy counts as different: an extra slide is better than a lost poster."""
+    sa, sb = picture_sig(a), picture_sig(b)
+    if not sa or not sb:
+        return False
+    for by in range(0, 64, 8):
+        for bx in range(0, 64, 8):
+            diff = sum(abs(sa[y * 64 + x] - sb[y * 64 + x]) for y in range(by, by + 8) for x in range(bx, bx + 8))
+            if diff / 64 > SAME_PICTURE:
+                return False
+    return True
+
+
 def stored_labels(e: dict) -> list:
     """source_labels of a stored entry, one per source file; None where the label is unknown (older entries)."""
     files = e.get("source_files") or []
@@ -429,10 +468,36 @@ def norm_venue(v) -> str:
     return " ".join(words)
 
 
+def collective_match(a: dict, b: dict) -> tuple[Optional[str], str]:
+    """match_kind for two collective cards: same title, start dates less than a week apart, and at least half of the
+    shorter period shared. Next week's "Triveni This Week" therefore gets its own card even when one long
+    exhibition makes the two periods touch."""
+    da, db = parse_iso(a.get("date")), parse_iso(b.get("date"))
+    if da is None or db is None or norm_title(a.get("title") or "") != norm_title(b.get("title") or ""):
+        return None, ""
+    ea, eb = parse_iso(a.get("end_date")) or da, parse_iso(b.get("end_date")) or db
+    shared = (min(ea, eb) - max(da, db)).days + 1
+    if shared * 2 < min((ea - da).days, (eb - db).days) + 1:
+        return None, ""
+    if abs((da - db).days) < COLLECTIVE_START_GAP:
+        return "merge", ""
+    return "borderline", "two collective cards with the same title and overlapping dates"
+
+
+def titles_related(a: dict, b: dict) -> bool:
+    """False only when both titles are known and share no word of 4 or more letters (two films in one hall)."""
+    wa, wb = ({w for w in norm_title(str(e.get("title") or "")).split() if len(w) >= 4} for e in (a, b))
+    return not wa or not wb or bool(wa & wb)
+
+
 def match_kind(a: dict, b: dict) -> tuple[Optional[str], str]:
     """('merge', '') for the same event, ('borderline', why) for a pair a person should look at, or (None, '').
     Same date + same normalised venue + same start_time (or a start_time missing on either side) is a merge,
-    provided the end dates also agree. Titles are ignored."""
+    provided the end dates also agree. Titles are ignored. A collective card and a single event never match."""
+    if bool(a.get("collective")) != bool(b.get("collective")):
+        return None, ""
+    if a.get("collective"):
+        return collective_match(a, b)
     da, db = parse_iso(a.get("date")), parse_iso(b.get("date"))
     if da is None or da != db:
         return None, ""
@@ -441,7 +506,7 @@ def match_kind(a: dict, b: dict) -> tuple[Optional[str], str]:
         return None, ""
     sa, sb = a.get("start_time"), b.get("start_time")
     if sa and sb and sa != sb:
-        if va == vb:
+        if va == vb and titles_related(a, b):    # unrelated titles: simply two events in the same hall on one day
             return "borderline", f"same date and venue but different start time ({sa} and {sb})"
         return None, ""
     if va == vb:
@@ -464,6 +529,33 @@ def poster_paths(e: dict) -> list:
 
 def extra_posters(e: dict) -> list:
     return [x for x in (e.get("extra_posters") or []) if isinstance(x, dict) and isinstance(x.get("poster"), str)]
+
+
+def add_posters(base: Path, e: dict, items: list) -> int:
+    """Add {"poster", "poster_blur"} items to the end of an entry's slideshow, skipping pictures it already shows.
+    Returns how many were added. An entry with no main poster is left alone (it can have no extras)."""
+    if not e.get("poster"):
+        return 0
+    extras, added = extra_posters(e), 0
+    for x in items:
+        shown = [e["poster"]] + [y["poster"] for y in extras]
+        if x["poster"] in shown or any(same_picture(base / x["poster"], base / q) for q in shown):
+            continue
+        extras.append({"poster": x["poster"], "poster_blur": x.get("poster_blur")})
+        added += 1
+    if extras:
+        e["extra_posters"] = extras
+    else:
+        e.pop("extra_posters", None)
+    return added
+
+
+def slides(base: Path, e: dict) -> list:
+    """The entry's posters as slideshow items. The main one is left out when it is not a real poster (for example
+    a caption screenshot that was used because the event had no poster)."""
+    main = [{"poster": e["poster"], "poster_blur": e.get("poster_blur")}] \
+        if e.get("poster") and poster_label(base, e) == "poster" else []
+    return main + extra_posters(e)
 
 
 def remove_derived(base: Path, rel, keep, dry_run: bool = False) -> None:
@@ -513,8 +605,12 @@ def _longer(a, b):
 def merge_pair(store: MergeStore, w: dict, l: dict) -> None:
     """Fold entry l into entry w (in place). w keeps its id, title, poster and thumbnail. l's source images are
     added to w; a registration link is kept if either has one; the longer details and the better (longer)
-    description are kept; empty fields are filled from l. l's thumbnail and display poster files are deleted."""
+    description are kept; empty fields are filled from l. l's posters join w's slideshow, and l's thumbnail and
+    poster files that are not used any more are deleted.
+    Two collective cards: the dates are widened to cover both and the two event lists are joined."""
     base = store.base
+    l_slides, l_files = slides(base, l), [l.get("thumb")] + poster_paths(l)
+    both_collective = bool(w.get("collective") and l.get("collective"))
     labels, l_labels = entry_labels(base, w), entry_labels(base, l)
     files, hashes = list(w.get("source_files") or []), list(w.get("image_hashes") or [])
     l_hashes = l.get("image_hashes") or []
@@ -527,13 +623,17 @@ def merge_pair(store: MergeStore, w: dict, l: dict) -> None:
             hashes.append(l_hashes[k])
     w["source_files"], w["image_hashes"], w["source_labels"] = files, hashes, labels
 
+    if both_collective:
+        ends = [x for x in (w.get("end_date") or w.get("date"), l.get("end_date") or l.get("date")) if x]
+        w["date"], w["end_date"] = min(w["date"], l["date"]), max(ends)
     for k in ("title", "category", "organiser", "start_time", "end_time", "end_date", "venue", "recurrence"):
         if not w.get(k) and l.get(k):
             w[k] = l[k]
     w["recurring"] = w.get("recurrence") is not None
     if not w.get("registration_link") and l.get("registration_link"):
         w["registration_link"] = l["registration_link"]
-    w["details"] = _longer(w.get("details"), l.get("details"))
+    w_details = w.get("details")
+    w["details"] = _longer(w_details, l.get("details"))
     w["description"] = _longer(w.get("description"), l.get("description"))
     wn, ln = (w.get("notes") or "").strip(), (l.get("notes") or "").strip()
     w["notes"] = wn if (not ln or ln in wn) else (f"{wn} {ln}" if wn else ln)
@@ -545,29 +645,29 @@ def merge_pair(store: MergeStore, w: dict, l: dict) -> None:
     if added:
         w["added"] = min(added)
 
-    # Posters added on the admin page are kept from both entries (w's first). If the owner deleted every poster of w,
-    # l's poster and thumbnail fill the gap, like any other empty field.
-    seen = set(poster_paths(w))
+    # The posters of both entries are kept, w's first. If the owner deleted every poster of w, l's poster and
+    # thumbnail fill the gap, like any other empty field.
     if not w.get("poster") and l.get("poster"):
         w["poster"], w["poster_blur"] = l["poster"], l.get("poster_blur")
         if not w.get("thumb"):
             w["thumb"] = l.get("thumb")
-        seen.add(l["poster"])
-    extras = extra_posters(w)
-    for x in extra_posters(l):
-        if x["poster"] not in seen:
-            extras.append(x)
-            seen.add(x["poster"])
-    if extras:
-        w["extra_posters"] = extras
-    else:
-        w.pop("extra_posters", None)
+    new_posters = add_posters(base, w, l_slides)
+    if both_collective and new_posters and w_details and l.get("details"):
+        # l brought new posters, so it probably lists events that w does not. (A plain repost adds nothing.)
+        have = {" ".join(x.split()).casefold() for x in w_details.split("\n")}
+        extra = [x for x in l["details"].split("\n") if x.strip() and " ".join(x.split()).casefold() not in have]
+        w["details"] = "\n".join([w_details] + extra)
+        if extra:
+            add_review(store, w, "two sets of posters were joined into this collective card: check the list in details")
 
     for h in l_hashes:                                     # the hash log must point at the surviving entry
         if h in store.hashlog:
             store.hashlog[h]["event_id"] = w["id"]
-    remove_derived(base, l.get("thumb"), w.get("thumb"), store.dry_run)
-    remove_derived(base, l.get("poster"), w.get("poster"), store.dry_run)
+    used = {q for e in store.events if e is not l for q in [e.get("thumb")] + poster_paths(e)}
+    used.update([w.get("thumb")] + poster_paths(w))
+    for f in l_files:
+        if f not in used:
+            remove_derived(base, f, None, store.dry_run)
 
     # needs_review.json: l's item goes away, w's item is brought up to date
     l_item = next((r for r in store.review if r.get("id") == l.get("id")), None)
@@ -623,7 +723,10 @@ def merge_events(store: MergeStore, only_ids=None) -> list[str]:
                 a, b = ev[i], ev[j]
                 if not looked_at(a, b) or match_kind(a, b)[0] != "merge":
                     continue
-                if entry_rank(base, b) > entry_rank(base, a):
+                rank_a, rank_b = entry_rank(base, a), entry_rank(base, b)
+                if a.get("collective"):      # the older card keeps its place (and any edits) unless it has no poster
+                    rank_a, rank_b = rank_a[:1], rank_b[:1]
+                if rank_b > rank_a:
                     w, l, li = b, a, i
                 else:
                     w, l, li = a, b, j
@@ -794,6 +897,10 @@ def natural_key(p: Path):
 _NAME_TIME_RE = re.compile(r"(\d{4})-(\d{2})-(\d{2})\D+?(\d{1,2})[.:](\d{2})[.:](\d{2})\s*([AaPp][Mm])?")
 
 
+# Phone downloads: "IMG-20261216-WA0018.jpg" has the day and a running number, but no time
+_WA_NAME_RE = re.compile(r"IMG-(\d{4})(\d{2})(\d{2})-WA(\d+)", re.I)
+
+
 def inbox_sort_key(p: Path):
     """Order inbox images by time, so a poster and its caption screenshot sit next to each other. The time in the
     file name is used first (a GitHub checkout resets every file's modified time), then the file's modified time."""
@@ -806,6 +913,13 @@ def inbox_sort_key(p: Path):
             if ap:
                 h = h % 12 + (12 if ap == "pm" else 0)
             ts = datetime(y, mo, d, h, mi, s, tzinfo=IST).timestamp()
+        except ValueError:
+            ts = None
+    w = _WA_NAME_RE.search(p.name) if ts is None else None
+    if w:
+        try:    # the running number stands in for the time, so a set of posters stays together and in order
+            y, mo, d, num = (int(x) for x in w.groups())
+            ts = datetime(y, mo, d, tzinfo=IST).timestamp() + min(num, 86399)
         except ValueError:
             ts = None
     if ts is None:
@@ -979,6 +1093,31 @@ class Ctx:
             log.warning("blur placeholder failed for %s: %s", src.name, e)
             return None
 
+    def make_slides(self, imgs: list, rels: list, labels: list) -> list:
+        """Display posters for the images labelled "poster" (already moved to done/), as slideshow items in the
+        given order. When the same poster came both as a screenshot and as a download, the download is used."""
+        picked: list = []
+        order = sorted(range(len(imgs)), key=lambda k: (is_screenshot_name(imgs[k].name), k))
+        for k in order:
+            src = self.base / rels[k]
+            if labels[k] == "poster" and not any(same_picture(src, self.base / rels[j]) for j in picked):
+                picked.append(k)
+        out = []
+        for k in sorted(picked):
+            src = self.base / rels[k]
+            rel = self.make_poster(src, imgs[k].sha)
+            if rel:
+                out.append({"poster": rel, "poster_blur": self.make_blur(src)})
+        return out
+
+    def remove_unused(self, made_for: list) -> None:
+        """Delete display posters made for these images that no event ended up using (a repost, for example)."""
+        used = {q for e in self.events for q in poster_paths(e)}
+        for im in made_for:
+            rel = f"posters/{im.sha[:12]}.jpg"
+            if rel not in used:
+                self.remove_derived(rel, keep=None)
+
     def remove_derived(self, rel, keep) -> None:
         """Delete a superseded thumbnail or display copy. Only files directly inside thumbs/ or posters/ are
         ever removed, never done/."""
@@ -988,7 +1127,7 @@ class Ctx:
     def call(self, rung: Rung, imgs: list, bump: float = 1.0) -> str:
         content = []
         for i, im in enumerate(imgs, 1):
-            content.append({"type": "text", "text": f"Screenshot {i}:"})
+            content.append({"type": "text", "text": f"Screenshot {i} (file name: {im.name}):"})
             content.append(self.image_block(im))
         content.append({"type": "text", "text": "Return the JSON object."})
         max_tokens = min(MAX_TOKENS_CAP, int((2000 + 800 * len(imgs) + THINKING_ALLOWANCE[rung.effort]) * bump))
@@ -1129,6 +1268,7 @@ def evaluate(ctx: Ctx, raw: dict, rung_name: str, sticky_uncertain: bool, number
     labels = parse_labels(raw.get("image_labels"), numbers)
     ev = {k: raw.get(k) for k in STORED_KEYS}
     ev["category"] = norm_category(raw.get("category"))
+    ev["collective"] = raw.get("collective") is True
     ev["grouping_uncertain"] = bool(ev["grouping_uncertain"]) or sticky_uncertain
     if isinstance(ev.get("confidence"), str):
         ev["confidence"] = ev["confidence"].strip().lower()
@@ -1212,7 +1352,7 @@ def finalize_event(best: Optional[Attempt], sticky: bool):
     """Returns (event, status, reasons, link_problem)."""
     if best is None:
         ev = {k: None for k in ENTRY_FIELDS}
-        ev.update(grouping_uncertain=sticky, notes="", confidence="low", recurring=False)
+        ev.update(grouping_uncertain=sticky, notes="", confidence="low", recurring=False, collective=False)
         return ev, "held", ["extraction failed: no usable model output on any rung"], None
     ev = dict(best.event)
     reasons = [msg for code, msg in best.problems if code != "link"]
@@ -1244,11 +1384,12 @@ def _real_poster(e: dict) -> int:
 
 def upsert(ctx: Ctx, entry: dict) -> tuple[str, str, Optional[dict]]:
     """Insert into events, merging duplicates (same normalised title + start date).
-    Returns (action, id, replaced_entry); replaced_entry is the old entry when action == "replaced"."""
+    Returns (action, id, replaced_entry); replaced_entry is the old entry when action == "replaced".
+    Collective cards are skipped here: the merge step joins them, including their dates and event lists."""
     key = dedupe_key(entry)
-    if key:
+    if key and not entry.get("collective"):
         for i, ex in enumerate(ctx.events):
-            if dedupe_key(ex) != key:
+            if dedupe_key(ex) != key or ex.get("collective"):
                 continue
             merged_files = ex.get("source_files", []) + entry["source_files"]
             merged_hashes = ex.get("image_hashes", []) + entry["image_hashes"]
@@ -1260,8 +1401,6 @@ def upsert(ctx: Ctx, entry: dict) -> tuple[str, str, Optional[dict]]:
                          (_real_poster(ex), completeness(ex), CONF_RANK.get(ex.get("confidence"), 0))
             if new_better:
                 entry["id"] = ex["id"]
-                if extra_posters(ex):                        # posters added on the admin page stay with the event
-                    entry["extra_posters"] = extra_posters(ex)
                 if ex.get("category"):                       # the event keeps its category (it may be the owner's fix)
                     entry["category"] = ex["category"]
                 entry["source_files"], entry["image_hashes"], entry["source_labels"] = new_files, new_hashes, new_labels
@@ -1324,6 +1463,12 @@ def commit(ctx: Ctx, imgs: list, out: Outcome) -> None:
         reasons = [r for r in reasons if r != CATEGORY_MISSING]
     if action == "duplicate":
         ctx.remove_derived(entry.get("thumb"), keep=None)   # the thumbnail made for the losing entry is not used
+        ex = next(e for e in ctx.events if e["id"] == final_id)
+        if has_poster and not ctx.args.dry_run:             # a poster the event does not show yet joins its slideshow
+            n_new = add_posters(ctx.base, ex, ctx.make_slides(ordered, rel_paths, source_labels))
+            ctx.remove_unused(made_for=ordered)
+            if n_new:
+                log.info("added %d poster(s) to the slideshow of %r", n_new, ex.get("title"))
     elif not ctx.args.dry_run:
         # The display poster is made only now, for the entry that was kept, so a losing duplicate leaves no
         # file behind. It comes from the chosen poster screenshot (the one the thumbnail uses).
@@ -1333,7 +1478,18 @@ def commit(ctx: Ctx, imgs: list, out: Outcome) -> None:
         else:
             entry["poster"] = poster_rel
         entry["poster_blur"] = ctx.make_blur(ctx.base / rel_paths[0])   # same image as the display poster
-        if replaced:   # the old entry's thumbnail and display copy are superseded; a legacy done/ path is never deleted
+        # every other poster of this event goes into the zoom slideshow, in upload order
+        add_posters(ctx.base, entry, ctx.make_slides(ordered[1:], rel_paths[1:], source_labels[1:]))
+        if replaced:
+            add_posters(ctx.base, entry, slides(ctx.base, replaced))
+            shown = poster_paths(entry)
+            for old in extra_posters(replaced):
+                if old["poster"] not in shown:
+                    ctx.remove_derived(old["poster"], keep=None)
+        ctx.remove_unused(made_for=ordered)
+        if replaced and replaced.get("poster") in poster_paths(entry):
+            ctx.remove_derived(replaced.get("thumb"), keep=entry["thumb"])
+        elif replaced:   # the old entry's thumbnail and display copy are superseded; a legacy done/ path is never deleted
             ctx.remove_derived(replaced.get("poster"), keep=entry["poster"])
             ctx.remove_derived(replaced.get("thumb"), keep=entry["thumb"])
 
@@ -1530,7 +1686,7 @@ def apply_overrides(ctx: Ctx) -> None:
         ev["image_hashes"] = [r[1] for r in rest_all if r[1]]
         ev["source_labels"] = [r[2] for r in rest_all]
         for old, new in ((old_poster, ev.get("poster")), (old_thumb, ev.get("thumb"))):
-            if old != new and not _derived_in_use(ctx, old, ev["id"]):
+            if old != new and old not in poster_paths(ev) and not _derived_in_use(ctx, old, ev["id"]):
                 ctx.remove_derived(old, keep=new)
         kept = []
         for r in ctx.review:
