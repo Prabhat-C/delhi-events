@@ -1,35 +1,3 @@
 {
-  "review": [
-    {
-      "id": "b304d3e33502",
-      "status": "held",
-      "title": "Hindustani Rang-o-Utsav",
-      "date": "2026-12-17",
-      "confidence": "low",
-      "reasons": [
-        "confidence is low",
-        "venue missing"
-      ],
-      "poster": "posters/2338ba250596.jpg",
-      "thumb": "thumbs/2338ba250596.jpg",
-      "source_files": [
-        "done/IMG-20261216-WA0026.jpg"
-      ]
-    },
-    {
-      "id": "0a65e51fc156",
-      "status": "published",
-      "title": "Of Inhuman Humans and Rational Birds and Beasts: The Moral Ecology of The Mahabharata",
-      "date": "2026-12-17",
-      "confidence": "high",
-      "reasons": [
-        "no poster"
-      ],
-      "poster": "posters/2ba29269f6c5.jpg",
-      "thumb": "thumbs/2ba29269f6c5.jpg",
-      "source_files": [
-        "done/IMG-20261216-WA0027.jpg"
-      ]
-    }
-  ]
+  "review": []
 }
