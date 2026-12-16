@@ -13457,6 +13457,74 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-16"
+    },
+    {
+      "id": "dec0c40acd14",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "तेनालीरामन",
+      "category": "Theatre",
+      "organiser": "AADYANTARA",
+      "description": "A Hindi stage production of the Tenali Raman stories, directed by Mukesh Jha, presented by Barahmasa under Dr. Madhuri Subodh's Budding Director Fellowship 2026.",
+      "details": null,
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Sammukh Sabhagar, Rashtriya Natya Vidyalaya (NSD), Mandi House, New Delhi - 01",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Two shows on 26 December 2026, at 4 PM and 7 PM. Contact: M-9910671203, barahmasa@gmail.com.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/35f9906fe5ed.jpg",
+      "thumb": "thumbs/35f9906fe5ed.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIFBP/EACUQAAIBAwMEAgMAAAAAAAAAAAECAwAEERIhMQUGIkFxkRRRof/EABYBAQEBAAAAAAAAAAAAAAAAAAMCBP/EABsRAQEBAAIDAAAAAAAAAAAAAAEAEQIhAxJB/9oADAMBAAIRAxEAPwCr0yKCx6cu+7AMxG5OeOBWpbyKZ0TJDE7eJGf5WaeGEwtIVYmKPCqmc4p47O3dA4Z19kazQGZloe3aD1Swh/LLxyaVkGsD5+aKuvBbXAUuhJVQu/OBRRK/Jzymd2zCaV8WOr2BmkiiEeWOlvREe/3UR+4kRyj25IUem3+6VO4rZclLNhnny5pgM2B4c68wRTjiio6dcEy6xAQD+2oolxr9G//Z",
+      "source_files": [
+        "done/IMG-20261216-WA0019(1).jpg"
+      ],
+      "image_hashes": [
+        "35f9906fe5edec5ae504e92bf9b8e5b36cadd6e32bcd0ea2be713115d32c7c50"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "548fa0c0c56c",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Chokher Bali",
+      "category": "Theatre",
+      "organiser": "National School of Drama",
+      "description": "A second-year student presentation of a stage adaptation of Rabindranath Tagore's novel Chokher Bali. Conceptualisation and direction by Salim Arif, with stage adaptation by Amitabh Srivastava and Salim Arif.",
+      "details": null,
+      "date": "2026-12-17",
+      "end_date": "2026-12-20",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Abhimanch Auditorium, National School of Drama, Bhagwan Das Road, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Performance schedule: 17-18 December 2026 at 6:30 PM; 19-20 December 2026 at 3:00 PM and 6:30 PM. Entry is free. Entry passes are available at the NSD Reception from 16 December, 11:00 AM-1:00 PM and 2:00 PM-5:00 PM, on a first-come, first-served basis. Entry is permitted for children aged 8 years and above. Contact: 01123071120/21/25, website www.nsd.gov.in.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d171d778188a.jpg",
+      "thumb": "thumbs/d171d778188a.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAgUD/8QAKhAAAgEDAgMHBQAAAAAAAAAAAQIDABEhBBIFMWEGExRBQmKRcYGx4fD/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQID/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAEhQf/aAAwDAQACEQMRAD8A1I+NQbGfuZce69/mkOI9ppImj8LAuxrhjIcg/bpScUDsARlS9rH++tNLpIywE8TFUOBt5nlXPrdmFzx/WPYqyp0H7ord02j0wiAXTrz9SZoqoIoI1luqKCMYq8yK42vkXBtaugWxuPzQbsLHA6GgrAAiEKLC/neipAC4z80VB//Z",
+      "source_files": [
+        "done/IMG-20261216-WA0020.jpg"
+      ],
+      "image_hashes": [
+        "d171d778188a0a7ba822e79def88964a39b30f619de0ae7ccfa9bbea69036470"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-16"
     }
   ]
 }
