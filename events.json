@@ -9735,40 +9735,6 @@
       "added": "2026-12-04"
     },
     {
-      "id": "287f7fce2c8f",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "SPIC MACAY Overnight Concerts, IIT Delhi",
-      "category": "Music",
-      "organiser": "SPIC MACAY Heritage Club under BRCA of IIT Delhi",
-      "description": "An overnight series of classical Indian music performances, including Carnatic violin duet, vocal, Mohan Veena, sarod and dhrupad. It is a curtain raiser to the Golden Jubilee year celebrations of SPIC MACAY.",
-      "details": null,
-      "date": "2026-12-19",
-      "end_date": null,
-      "start_time": "20:00",
-      "end_time": "06:00",
-      "venue": "Seminar Hall, IIT Delhi",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "Registration is mandatory to participate; scan the QR code on the poster to register. Each performance has its own time slot.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/62fdb50670fd.jpg",
-      "thumb": "thumbs/62fdb50670fd.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAf/EACQQAAICAgEDBAMAAAAAAAAAAAECAxEAIQQSEzEiMkFRkaHR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEBf/EABoRAAICAwAAAAAAAAAAAAAAAAABAhIRIlH/2gAMAwEAAhEDEQA/AFxzchmswpHSgBSnn+ayqJ0aTol7ai9gAXf1io07wvkupujdk/nWUrBxWJLyAkkEkA7rx8ZnSUSzZGTJxOvbqDW/SMMXJHBG5Cylb37fP6wxdY9Yatg//9k=",
-      "source_files": [
-        "done/934543947_1662655888969368_6686295963157902235_n.png.webp"
-      ],
-      "image_hashes": [
-        "62fdb50670fd992de191f8862560e5a23c93732e1ad978fa8fa08ff61f0eaf40"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-04"
-    },
-    {
       "id": "000253000403",
       "status": "published",
       "grouping_uncertain": false,
@@ -13805,6 +13771,53 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-17"
+    },
+    {
+      "id": "c318246cfa20",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "ANHAD Overnight Concerts",
+      "category": "Music",
+      "collective": false,
+      "organiser": "SPIC MACAY",
+      "description": "An overnight series of classical concerts with Carnatic violin duet, Hindustani vocal, Mohan Veena, Sarod and Dhrupad recitals by Vidwan Lalgudi GJR Krishnan and Vidushi Lalgudi Vijayalakshmi, Vidushi Ashwini Bhide Deshpande, Pt. Vishwa Mohan Bhatt, Pt. Tejendra Narayan Majumdar and Ustad Wasifuddin Dagar.",
+      "details": "From 8:00 PM to 6:00 AM — experience a winter night where the music never stops.\n\nANHAD — Overnight Concerts at IIT Delhi returns on 19th December 2026 as a special curtain-raiser to SPIC MACAY's Golden Jubilee Year!\n\nFeaturing five unforgettable recitals by Vidwan Lalgudi GJR Krishnan & Vidushi Lalgudi Vijayalakshmi, Vidushi Ashwini Bhide Deshpande, Pt. Vishwa Mohan Bhatt, Pt. Tejendra Narayan Majumdar, and Ustad Wasifuddin Dagar—accompanied by an extraordinary ensemble of maestros.\n\nSeminar Hall, IIT Delhi | 19th Dec 2026 | 8:00 PM – 6:00 AM\n\nScan the QR code on the poster to register. For queries, contact Shreyansh (9599207724) or Mr. Kalpen Shukla (9820143447).\n\nPresented with SRF, IIT Delhi, and the IIT Delhi Alumni Association.\n\n#SPICMACAY #Anhad2026 #IITDelhi #OvernightConcert #GoldenJubilee IndianClassicalMusic DelhiDiaries",
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "20:00",
+      "end_time": "06:00",
+      "venue": "Seminar Hall, IIT Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Performances run past midnight into 20 December. Registration is by scanning the QR code on the poster; contact Shreyansh (9599207724) or Mr. Kalpen Shukla (9820143447) for queries. Registration is mandatory to participate; scan the QR code on the poster to register. Each performance has its own time slot.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a49805b46801.jpg",
+      "thumb": "thumbs/a49805b46801.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAIDBAX/xAAjEAACAgICAQQDAAAAAAAAAAABAgMRABIEITETQVFhIjKB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIFA//EABkRAQEBAQEBAAAAAAAAAAAAAAEAAhExIf/aAAwDAQACEQMRAD8A9FHhiUeuV2++8K8K9y+mA360PP3mHMi48mjTS6sADW1Y5EPDCQCSYLS0tv5GQTOXnv2opdNR0PSor8jGREiRwosLbIB0bvGZxp5HEhlUtIWVgvdeayJV47xQRlXZG/Ff5851SEhQfcDJB2VdqNHrrxj42nFfJVbPjmJoEMF6d1Zv3OMq9QAoCgDoAUMYE69jf//Z",
+      "source_files": [
+        "done/958232580_18513110980102682_8996688238558970722_n.heic.jpg",
+        "done/Screenshot_2026-12-17-04-51-53-598_com.instagram.android.jpg",
+        "done/934543947_1662655888969368_6686295963157902235_n.png.webp"
+      ],
+      "image_hashes": [
+        "a49805b46801b8ead16cd710e1dba97911c1b3c82d60b0fa8e8c81039df86384",
+        "4477b79ff7b8af8491e9095202d0069f4e4d00639265deee949a85450217e578",
+        "62fdb50670fd992de191f8862560e5a23c93732e1ad978fa8fa08ff61f0eaf40"
+      ],
+      "source_labels": [
+        "poster",
+        "other",
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-04",
+      "extra_posters": [
+        {
+          "poster": "posters/62fdb50670fd.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAf/EACQQAAICAgEDBAMAAAAAAAAAAAECAxEAIQQSEzEiMkFRkaHR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEBf/EABoRAAICAwAAAAAAAAAAAAAAAAABAhIRIlH/2gAMAwEAAhEDEQA/AFxzchmswpHSgBSnn+ayqJ0aTol7ai9gAXf1io07wvkupujdk/nWUrBxWJLyAkkEkA7rx8ZnSUSzZGTJxOvbqDW/SMMXJHBG5Cylb37fP6wxdY9Yatg//9k="
+        }
+      ]
     }
   ]
 }

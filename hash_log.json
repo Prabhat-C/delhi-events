@@ -3124,7 +3124,7 @@
   "62fdb50670fd992de191f8862560e5a23c93732e1ad978fa8fa08ff61f0eaf40": {
     "file": "934543947_1662655888969368_6686295963157902235_n.png.webp",
     "outcome": "published",
-    "event_id": "287f7fce2c8f",
+    "event_id": "c318246cfa20",
     "title": "SPIC MACAY Overnight Concerts, IIT Delhi",
     "processed": "2026-12-04"
   },
@@ -4176,6 +4176,20 @@
     "outcome": "published",
     "event_id": "983274640c05",
     "title": "Screen Printing Workshop",
+    "processed": "2026-12-17"
+  },
+  "a49805b46801b8ead16cd710e1dba97911c1b3c82d60b0fa8e8c81039df86384": {
+    "file": "958232580_18513110980102682_8996688238558970722_n.heic.jpg",
+    "outcome": "published",
+    "event_id": "c318246cfa20",
+    "title": "ANHAD Overnight Concerts",
+    "processed": "2026-12-17"
+  },
+  "4477b79ff7b8af8491e9095202d0069f4e4d00639265deee949a85450217e578": {
+    "file": "Screenshot_2026-12-17-04-51-53-598_com.instagram.android.jpg",
+    "outcome": "published",
+    "event_id": "c318246cfa20",
+    "title": "ANHAD Overnight Concerts",
     "processed": "2026-12-17"
   }
 }
