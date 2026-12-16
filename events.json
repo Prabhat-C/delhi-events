@@ -13525,6 +13525,251 @@
       ],
       "rung": "haiku-medium",
       "added": "2026-12-16"
+    },
+    {
+      "id": "7985127aad03",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Jashn-e-Adab Sahityotsava",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "Cultural Kaarva",
+      "description": "A four-day festival of music, art, culture and literature with classical singing, classical dance, poetic symposium, panel discussions, Sufi and folk singing, plays, dastangoi, open mic, book releases and ghazal and qawwali performances. Ranjan Nigam (poet) is among the featured artists, and the edition commemorates the 229th birth anniversary of Mirza Ghalib.",
+      "details": null,
+      "date": "2026-12-25",
+      "end_date": "2026-12-28",
+      "start_time": null,
+      "end_time": null,
+      "venue": "India Habitat Centre - IHC, Lodhi Road, New Delhi & IIC - New Delhi",
+      "registration_link": "https://www.jashneadab.org",
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/cda3ef3711df.jpg",
+      "thumb": "thumbs/cda3ef3711df.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAMEAgUG/8QAKxAAAgEDAgMGBwAAAAAAAAAAAQIDABEhBBITIjEFFFFzscEyNEJFcXLw/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDBP/EABoRAAIDAQEAAAAAAAAAAAAAAAABAhEhEjH/2gAMAwEAAhEDEQA/AOmkeLSqjzWIc7VCpfNr+1EEsMibi8fNkC1iKxni7zBGqqkpQg2YkWxa9JRX0a7zFDDEvxNc4F/xRpUPo6XhhyBY2wcUUiR0kbixyK6ScykeH8KKk4Js0RWFUcxkCgGRAoA6CzYqHtfXLDDLplDSTCMOT4Zx6UnTfLQ+WK1/3zWeUnpVmjL4XQSldPGrbSQDkdDck+9FRRfV+xooDdyP/9k=",
+      "source_files": [
+        "done/IMG-20261216-WA0022.jpg"
+      ],
+      "image_hashes": [
+        "cda3ef3711df83fa2ba9bd9704e0f706d8d95d2a659ec41ba9f5fe7f28c1a927"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "1727301f6ebc",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "समकालीन भारतीय साहित्य, अंक - 247 एवं 248 पर केंद्रित परिचर्चा",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Sahitya Akademi",
+      "description": "A focused discussion on issues 247 and 248 of Samkalin Bharatiya Sahitya, the Sahitya Akademi journal, with four panellists: Ravi Tekchandani, Hemant Kukreti, Alka Sinha and Rajkumar Upadhyay 'Mani'.",
+      "details": null,
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "15:30",
+      "end_time": null,
+      "venue": "Tritiya Tal Sabhakaksh, Rabindra Bhawan, 35 Feroze Shah Marg, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6f266e353170.jpg",
+      "thumb": "thumbs/6f266e353170.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEDBAb/xAAjEAACAgEDAwUAAAAAAAAAAAABAgADEQQSISIyQQUxcYGx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgMB/8QAGBEBAQEBAQAAAAAAAAAAAAAAABEBAiH/2gAMAwEAAhEDEQA/AOsGMk7SSfIirJIO7J+pj1tlml0htTBbcF6s45ktN6ituo09G3LWICzKeAcHP5IZuQo1l2XpQYUcDMJcKo8QkoVBFdqMtiq6+VIyJOiipG3ClFYexCgEQTtf4jq7jKZ14OmwbJwYSkII2v/Z",
+      "source_files": [
+        "done/IMG-20261216-WA0023.jpg"
+      ],
+      "image_hashes": [
+        "6f266e3531708a63dd85339d5ceb50bf730ea0de0a07c1605d15ff4db3b2208d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "4fef809af94e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Lancet Commission Report on Threats to Global Health in the 21st century: How should India Prepare?",
+      "category": "Talks",
+      "collective": false,
+      "organiser": "Council for Social Development",
+      "description": "A discussion of the Lancet Commission Report on threats to global health in the 21st century and how India should prepare, with opening remarks by N.N. Vohra and discussants from public health and medicine.",
+      "details": null,
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "17:30",
+      "end_time": null,
+      "venue": "India International Centre, Seminar Rooms 1, 2, 3, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e2e6563e6caf.jpg",
+      "thumb": "thumbs/e2e6563e6caf.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAEDBAb/xAAeEAACAwACAwEAAAAAAAAAAAABAgADERIhMUFRYf/EABcBAAMBAAAAAAAAAAAAAAAAAAABAgP/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDVWF1Ymsgk+iZFXfbYTi4B5LDMlgA8j31BkJXFxT9mSjrGKBy5fsIq1KrjHTCIP//Z",
+      "source_files": [
+        "done/IMG-20261216-WA0024.jpg"
+      ],
+      "image_hashes": [
+        "e2e6563e6caff17d14a77d276e683d689584c24498d4d7dc72ec385e7b82c821"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "b74bb1a92d22",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Vidhi Sangam: Symposium on Media & Copyright Law",
+      "category": "Talks",
+      "collective": false,
+      "organiser": "Spread Law Foundation",
+      "description": "A symposium on media and copyright law, with Harish Salve as chief guest.",
+      "details": null,
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "15:30",
+      "end_time": "18:30",
+      "venue": "Samvet Auditorium, Indira Gandhi National Centre for the Arts, Janpath, New Delhi 110001",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2f9a5be0046a.jpg",
+      "thumb": "thumbs/2f9a5be0046a.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCAwYE/8QAKBAAAgEDAgUDBQAAAAAAAAAAAQIDAAQRMUEGEhQhcQUTgSI1UXKR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQMC/8QAHBEAAgEFAQAAAAAAAAAAAAAAAAESAhETIUEy/9oADAMBAAIRAxEAPwDQSR9OvJBHKiIQAI8AabVVcsphQzQszLkL7u5/PxUp723MrBZJjykggKxGRriqpHF2mLeVudT9RmU9s79/BqbfCqTW2hdN04KNMxid1DEI2Ads9vFFcD8PySSO3UucnUL2NFCj0XLg+aO5kJlivYmidiVKwAj+5qUfUwIXkmSUsQFHthMY1pbwfo/7U/v9R4ofm5upRqiLUvFReW6mVZBsmcY2orK+tfcZPiisRvstjR//2Q==",
+      "source_files": [
+        "done/IMG-20261216-WA0025.jpg"
+      ],
+      "image_hashes": [
+        "2f9a5be0046a8f6d8369e6e13f8b99d4d2832c92f6d40b58ed4052b88013b4d5"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "b304d3e33502",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "Hindustani Rang-o-Utsav",
+      "category": "Music",
+      "collective": false,
+      "organiser": "Urdu Academy, Delhi",
+      "description": "A day-long festival of ghazal, Sufi music and qawwali, opening with a ghazal recital competition for students. Performers include AK Brothers, Johny Foster, Akil Husain, Amrish Mishra and Rais Anis Sabri.",
+      "details": null,
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "12:00",
+      "end_time": "21:30",
+      "venue": null,
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "Venue not stated on the poster. Schedule: Ghazal Sarai 12:00, Sufi Tarang 13:30, Rang-e-Ghazal 15:00, Suroon Ki Mehfil 16:30, Surmayi Shaam 18:00, Rang-e-Qawwali 19:30.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2338ba250596.jpg",
+      "thumb": "thumbs/2338ba250596.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAgABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwb/xAAnEAACAQQCAQEJAAAAAAAAAAABAgMAERIhIjFxBBMyM0FSgZGxwf/EABcBAAMBAAAAAAAAAAAAAAAAAAACAwT/xAAZEQADAQEBAAAAAAAAAAAAAAAAARECITH/2gAMAwEAAhEDEQA/AOpQiJQZJdWCgMQN1EMi2kDTDk5xOYON/lSmzJDK7KvkW/RqLke6/Z+pe/xU8+DwuVHLfGkFhbiBuimbiwY8rborJrTr6OsqCJK4qXJFtnW6qU4SCzW43uNVnEzLGg0TYC5Gx5q/bWyIy4kg5DvxVltQWGfqHRZAD6oxa60fvRUSyK5DPCZCR2FH9oqT2qEP/9k=",
+      "source_files": [
+        "done/IMG-20261216-WA0026.jpg"
+      ],
+      "image_hashes": [
+        "2338ba250596007fab68766be485ac3fb3b1f8d452314530b25aad13c5926b6b"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "0a65e51fc156",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Of Inhuman Humans and Rational Birds and Beasts: The Moral Ecology of The Mahabharata",
+      "category": "Talks",
+      "collective": false,
+      "organiser": "IHC - ICPR Study Circle, Lecture Series",
+      "description": "A talk by Prof. Arindam Chakrabarti on the moral ecology of the Mahabharata, with Padma Shri Dr. Meenakshi Jain as chief guest and Prof. Bindu Puri as co-convenor.",
+      "details": null,
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Gulmohar, India Habitat Centre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2ba29269f6c5.jpg",
+      "thumb": "thumbs/2ba29269f6c5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAhABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIDBQEE/8QAKhAAAQQBAwEGBwAAAAAAAAAAAQACAxEEBRIhBhMUIjFBYTJxcoGRscH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAYEQEBAQEBAAAAAAAAAAAAAAAAAQIRIf/aAAwDAQACEQMRAD8Axst8js+eJgZ4HlgOwDgGv4tQdQ5+JjxsjjxnMjaG3TjwPuF6cnpV0uXLN36EB73O2uYT5n5qEnSb3gXm4wr1EZv9qckau9a8tbWg5T9VwDk5DWteZC2mcDhFdoWnnTMDu5lbL4y7c0UOUVZXndvdZFWfRcsXy+vwVF+wk1V2VSTMJAW9l2fmeDuQaTKLQW0R7Iowu3RtPHuiCGP8cv1K9EQEREH/2Q==",
+      "source_files": [
+        "done/IMG-20261216-WA0027.jpg"
+      ],
+      "image_hashes": [
+        "2ba29269f6c5fe20a1347c01bd083eb679502129f71dbe4e87a295cc8dfd891d"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "aa78095de35b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Samarpan Utsav '26",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Samarpan Kala Kendra",
+      "description": "A Kathak performance by Sara Syed & Group, with Sara Syed as guest Kathak artist of the Lucknow gharana.",
+      "details": null,
+      "date": "2026-12-17",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Kamani Auditorium, Mandi House, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2c90524d0d8c.jpg",
+      "thumb": "thumbs/2c90524d0d8c.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQABAQEAAwAAAAAAAAAAAAAABgADBAUH/8QAJBAAAgEDBAEFAQAAAAAAAAAAAQIDABESBAUhMUEUIlFhcYH/xAAYAQACAwAAAAAAAAAAAAAAAAACAwABBP/EABkRAAMBAQEAAAAAAAAAAAAAAAABAhEhEv/aAAwDAQACEQMRAD8A6bRyKm4xtJGZAsgCqOB9U5Lxhich1agEE2EbuA2VwQcre4fFqa7dL6nRQzvG6Myg99/dKtGulzTRwGa9qq1VVA8/2qk4Vp5+ELQIAy3JJNyB5pvt8yzbfA0RjYBApA5sR2KKwxiaOIuSTljfjgXpIyJtOgL6VBmVuWbkn9p9tYFfcOVJqtPA2M8sUbkXsTaqjDCTUMZpJpMnNz0QPy4qoPJFKP/Z",
+      "source_files": [
+        "done/IMG-20261216-WA0028.jpg"
+      ],
+      "image_hashes": [
+        "2c90524d0d8cabbe24aa7fa639a437112702e25797f59bd66d18a46314595e7d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-16"
     }
   ]
 }
