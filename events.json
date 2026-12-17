@@ -14064,6 +14064,44 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-18"
+    },
+    {
+      "id": "d351ba462f8f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bhed Chāl (The Herd Walk)",
+      "category": "Film",
+      "collective": false,
+      "organiser": "Someplace Else",
+      "description": "A film by Ankit Pogula about pastoral life and the thin line of coexistence between herding communities and the world around them. It is screened as part of the Pastoral Feature Films programme at Charvaha Utsav 2026.",
+      "details": "herdwalk_bhedchal.film Upcoming screening in New Delhi!\nHappy to announce that Bhed Chāl (The Herd Walk) will be screening at Someplace Else – Pastoral Feature Films, as part of Living Lightly in New Delhi, at Charvaha Utsav 2026.\nA wonderful coming together of powerful films that bring us closer to the lives, landscapes and stories of communities who find stability in movement.\nWe look forward to sharing the stories of Mama and Vajir alongside an incredible line-up of films celebrating pastoral lives and cultures.\nAnnexe Lecture Room 1, India International Centre (IIC), New Delhi\nSaturday, 19 December 2026\n4:30 PM\nDo join us for the screening!",
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "16:30",
+      "end_time": null,
+      "venue": "Annexe Lecture Room 1, India International Centre (IIC), New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Part of Charvaha Utsav 2026. Film runs 63 minutes, in Hindi, Kannada and Marathi with English subtitles.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a7a2e78b75ac.jpg",
+      "thumb": "thumbs/a7a2e78b75ac.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUBAgMG/8QAJRAAAgEDAwQCAwAAAAAAAAAAAQIAAxEhBBIxEyJBYRRxQoGh/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAIDBP/EABkRAQADAQEAAAAAAAAAAAAAAAABEVECIv/aAAwDAQACEQMRAD8Abs6rUYE1MeLG0sjByV7/ALIt/Zcgl+McwZ9ikqjNY2IXJEoRGzbjP7MJKncASpW/huYRisVDVq1NnputRFJUi4U/cXa/UdDW6evR09XqIxWqERjuXzfGTedLYd2Bnn3D8l9AzNF6vNE/y6rdy0jtORdDCOUwgtiEPWiucf/Z",
+      "source_files": [
+        "done/956297220_17957498691321310_4837348332067440599_n.jpg",
+        "done/IMG_20261218_030919.jpg"
+      ],
+      "image_hashes": [
+        "a7a2e78b75acd8abf13a2c6e6f3e71af73e682e96c0e4ac5904f874dfa507bcf",
+        "086efe0572bb12dd2381538a2605a4da171a266b53c2334f7446109346206c08"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-18"
     }
   ]
 }
