@@ -13819,6 +13819,251 @@
           "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEAf/EACQQAAICAgEDBAMAAAAAAAAAAAECAxEAIQQSEzEiMkFRkaHR/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEBf/EABoRAAICAwAAAAAAAAAAAAAAAAABAhIRIlH/2gAMAwEAAhEDEQA/AFxzchmswpHSgBSnn+ayqJ0aTol7ai9gAXf1io07wvkupujdk/nWUrBxWJLyAkkEkA7rx8ZnSUSzZGTJxOvbqDW/SMMXJHBG5Cylb37fP6wxdY9Yatg//9k="
         }
       ]
+    },
+    {
+      "id": "4685d9aeb347",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "छावनी (Chhavani)",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Triveni Kala Sangam",
+      "description": "A Chhau dance performance based on the artistic genealogy of Chhau, with concept, choreography and direction by Guru Sapan Kumar Acharya.",
+      "details": null,
+      "date": "2026-12-22",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": null,
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/b39e7e60bad8.jpg",
+      "thumb": "thumbs/b39e7e60bad8.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgH/xAAmEAACAgIBAwIHAAAAAAAAAAABAgARAyEEEiIxE3EzQmFzgbGy/8QAFwEBAQEBAAAAAAAAAAAAAAAAAwQBAv/EABsRAAMAAgMAAAAAAAAAAAAAAAABAgMSETJR/9oADAMBAAIRAxEAPwBGMFSRerPmO6R0M7dDIB3AuF17mULx1BNOQSb1+oji3mLg5GYDtvoAo3sQtl6XVlrjhIn4eVX4yshZlPguN1CW5OIGbtIArWqhM3n07nLSSWpo9YcurqMWrrZ1MYVzh8hfIDiOkFDf1uNHwvyZLw/OD7J/ow56MnruihRVj1BCd+ZveEIY/9k=",
+      "source_files": [
+        "done/IMG-20261218-WA0000.jpg"
+      ],
+      "image_hashes": [
+        "b39e7e60bad8499ebaaaf452d8ec47dc8f58452e725f92f481a7cd3aae901e59"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "fad211c11ee6",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Daastan-e-Rafi",
+      "category": "Music",
+      "collective": false,
+      "organiser": "Three Arts Club",
+      "description": "A musical tribute to Mohammed Rafi on his 102nd birth anniversary, written and directed by Nidhikant Pandey, with vocals by Devanand Jha and a music ensemble.",
+      "details": null,
+      "date": "2026-12-24",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "First come, first serve seating.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/f23acb31af82.jpg",
+      "thumb": "thumbs/f23acb31af82.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYBBAUD/8QAKhAAAgEDAwAJBQAAAAAAAAAAAQIDAAQRBRIhExUiQUJRcYGxMTJhcqH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQMC/8QAHREAAgIBBQAAAAAAAAAAAAAAAAEREgIhQVFSYf/aAAwDAQACEQMRAD8A6Wus3rh3itUYFj9zt68VY64v+M2kXP7YrKjtLVNHedyZJZBlDu2lD5Dz76zUbkZ5HvWKostRlbWtRQ4Fij55yu44opdl7LADI4/IopQOEX7VJVjt4pYXMTwsrExsQpJJGcCq0dhPtz0THI+jRtx/Kd/CPU/NR30X8JQ9mJD2NyWIWBzjg7VNFPXib2+BRRdcCjLsf//Z",
+      "source_files": [
+        "done/IMG-20261218-WA0001.jpg"
+      ],
+      "image_hashes": [
+        "f23acb31af82f3fd68a8f85f7307932a8be20e2f69ee4947b12113ca7b150bd3"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "a156becf889d",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Mrityajyoti Festival",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Foundation for Developed India",
+      "description": "A dance festival featuring classical Indian dance performances by dancers in traditional costume.",
+      "details": null,
+      "date": "2026-12-25",
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "medium",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/5dea6d30db00.jpg",
+      "thumb": "thumbs/5dea6d30db00.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCAwQB/8QAJxAAAgEDAgUEAwAAAAAAAAAAAQIDAAQREiEFEzFBUSIyYYEUcbH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAgMB/8QAGxEAAwACAwAAAAAAAAAAAAAAAAERAiESMVH/2gAMAwEAAhEDEQA/AE/DLL8m2kZnt9boVjDOAR2z+6xwRIisZ3CgEqNs6j8HpV1nPHbMJTCWXOOnerYJE58Kskj28ILmPYjPnB2omqM30jFNyGkJSQKPGOlFRuRz7iSUaVDsTgCiiMymuLlsscUgYR75K9Q2Nuu1M+B2kFxNLFG7ELFqkfA9XgD4/tTjVeX7QfquYCrlQFJxnSMUl0M866KJp3d/UFBAx7Rn7opm6qXJKgk9yKKpzXhN1n//2Q==",
+      "source_files": [
+        "done/IMG-20261218-WA0002.jpg"
+      ],
+      "image_hashes": [
+        "5dea6d30db0037f1b7da71136af0200df4db118174f97234b509ecec27149fcf"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-high",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "df66141441bd",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Winter Rose Show 2026",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "New Delhi Municipal Council (NDMC) and The Rose Society of India (RSI)",
+      "description": "A winter celebration of roses, flowers and greenery, with an inauguration on 19 December and a prize presentation on 20 December.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "start_time": null,
+      "end_time": null,
+      "venue": "India-Africa Friendship Rose Garden, Chanakyapuri, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Timings differ by day: 19 December 12:00 noon to 5:00 PM and 20 December 10:00 AM to 4:00 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/bfb1c11e1f7f.jpg",
+      "thumb": "thumbs/bfb1c11e1f7f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAUBAwIEBv/EACoQAAEEAQIEBAcAAAAAAAAAAAEAAgMRBBIxBSFBURMVInEyYWKBocHR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwIE/8QAGhEBAQEAAwEAAAAAAAAAAAAAAQAREjFBAv/aAAwDAQACEQMRAD8AfeG2IFrGkWS7c7lQNZovN12sWqG5r8VsDciGQzaBZOkWb9+axPE2cyYpBX1N/qEDO5+L4W+BY2pCUZbuJ5MolxWTNic0UNQH75+6ETKfAnZMBxCJ5JLfuFBz4BXxm976/hJcrJkiGptF3QkXSqxsyfUGueXAnV6u/dVrm2XPbofMW7MZQHdCV5GVLFKWRu0gfLdCjktWX//Z",
+      "source_files": [
+        "done/IMG-20261218-WA0003.jpg"
+      ],
+      "image_hashes": [
+        "bfb1c11e1f7f8fc64e689e694090eb64200e00941ff460476c834a1de99ce2c2"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "fbbc0e6a5b3b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "भिखारी ठाकुर और भोजपुरी समाज",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Maithili-Bhojpuri Akademi, Delhi and Bharatiya Bhasha Kendra, Jawaharlal Nehru University",
+      "description": "A discussion on Bhikhari Thakur and Bhojpuri society with a panel of writers, critics and poets.",
+      "details": null,
+      "date": "2026-12-18",
+      "end_date": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "venue": "Room No. 212, SLL and CS-1 Building, Jawaharlal Nehru University, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/f6b60b2b9a66.jpg",
+      "thumb": "thumbs/f6b60b2b9a66.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQG/8QAIBAAAgICAgIDAAAAAAAAAAAAAQIAEQMSITFRYRMiof/EABUBAQEAAAAAAAAAAAAAAAAAAAAC/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEB/9oADAMBAAIRAxEAPwDqiGxk22RrYkVUWWJWg+Xqr/JbMSVYsvXVgRCAMQNbv0DJXkasAdFb5H3JNiwOB44hJUnUX3CKkvK1qynjx7ilKgim6mphYIikx6lDux+tHrn3EKuh2WzxCWHAqEQf/9k=",
+      "source_files": [
+        "done/IMG-20261218-WA0004.jpg"
+      ],
+      "image_hashes": [
+        "f6b60b2b9a660b23000707abed0a30100e6802e8e2b0cd5e7dcfe5e1570d5c4c"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "e168eb4be5a0",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Rahi Masoom Reza Centenary Celebrations: 6th Lecture of the Series",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Anjuman Taraqqi Urdu (Hind)",
+      "description": "A lecture on how to translate and how not to translate Rahi Masoom Reza, with Professor Harish Narang and a panel of speakers.",
+      "details": null,
+      "date": "2026-12-20",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Syedna Saifuddin Auditorium, Urdu Ghar, 212 Rouse Avenue, New Delhi-110002",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "RSVP to Ather Farouqui on 8178972480 or contact@atuh.org.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/1e42ad85b56e.jpg",
+      "thumb": "thumbs/1e42ad85b56e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGgABAAMAAwAAAAAAAAAAAAAAAAEDBAIFBv/EAB8QAAEEAwEAAwAAAAAAAAAAAAEAAgMREiExQSJRgf/EABcBAQEBAQAAAAAAAAAAAAAAAAIBAAP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/APTSvblFFRBc0nIDQpcI/XWfj5V2s00mLwQTwWrWyNOILQD+LnpYukLXEEAbH0ih5qtAa4EWJ1sMhc23AE8UskOY0DXLREYtaXSuNaHEREkf/9k=",
+      "source_files": [
+        "done/IMG-20261218-WA0005.jpg"
+      ],
+      "image_hashes": [
+        "1e42ad85b56e415c6076dc0105e22541c6212b055dbca514cce89e20ecf75e8f"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "4d4c16d58aea",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Rivaayat",
+      "category": "Music",
+      "collective": false,
+      "organiser": "Humnavaz",
+      "description": "A classical music evening with tabla, sarangi and sitar performances by Pandit Anindo Chatterjee, Ustad Murad Ali, Zuheb Ahmed Khan and Ustad Shahid Parvez Khan.",
+      "details": null,
+      "date": "2026-12-31",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Kamani Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "RSVP to Humnavaz on +91 9899393782 or +91 9625937071.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/3d80a3a1c20d.jpg",
+      "thumb": "thumbs/3d80a3a1c20d.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQCAwUG/8QAJxAAAgIBBAEBCQAAAAAAAAAAAQIDEQASEyExBGEFBhUyQYGRweH/xAAYAQACAwAAAAAAAAAAAAAAAAAAAwECBP/EABgRAAMBAQAAAAAAAAAAAAAAAAABEQJB/9oADAMBAAIRAxEAPwDnYY42U67BvuwMvnZZ9vdkJ20CLQUUB98iohbx0t0U3fLd3xkVji3uZFEYNEse8YtUq8zoqw5NdYYxK0Rfi1AAFWDhk0IbY9gwQ0I2lN/MSf5l3wlIXDxNJq6Oqjx+McR2PZ+tY75XGj1s5lrGxGEfdzwmNh5l9NQP6wzQDtzycMKwiP/Z",
+      "source_files": [
+        "done/IMG-20261218-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "3d80a3a1c20dd927faa868dc88d363d6e2402e5be368bc1a7046ea186839679c"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-18"
     }
   ]
 }
