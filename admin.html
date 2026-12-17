@@ -1309,7 +1309,6 @@ function waItem(ev, n) {
   const brief = waBrief(ev);
   if (brief) lines.push(brief);
   if (bits.length) lines.push(bits.join(' · '));
-  if (ev.registration_link) lines.push('Register: ' + ev.registration_link);
   return lines.join('\n');
 }
 
@@ -1325,18 +1324,16 @@ function buildWa() {
   const out = [];
 
   if (mode === 'both') {
-    out.push('*Events today and tomorrow*');
     out.push("Hi everyone! Here's a quick reminder of what's coming up.");
     out.push(`*TODAY, ${dayLabel(today)}*\n\n` + (tList.length ? list(tList, today) : '_Nothing listed_'));
     out.push(`*TOMORROW, ${dayLabel(tom)}*\n\n` + (mList.length ? list(mList, tom) : '_Nothing listed_'));
   } else {
     const day = mode === 'today' ? today : tom, arr = mode === 'today' ? tList : mList;
-    out.push(`*Events ${mode}, ${dayLabel(day)}*`);
     if (arr.length) {
-      out.push(`Hi everyone! Here's a quick reminder of what's on ${mode}.`);
+      out.push(`Hi everyone! Here's a quick reminder of what's on ${mode} (${dayLabel(day)}).`);
       out.push(list(arr, day));
     } else {
-      out.push(`Hi everyone! No one-off events are listed for ${mode}.`);
+      out.push(`Hi everyone! No one-off events are listed for ${mode} (${dayLabel(day)}).`);
     }
   }
   if (rec.length) {
