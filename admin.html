@@ -1288,26 +1288,31 @@ function t12(t) {
 // Strip WhatsApp formatting characters so a title can't break the bold text.
 const waClean = s => String(s || '').replace(/[*_~`]/g, '').replace(/\s+/g, ' ').trim();
 const waOnDay = (ev, d) => ev.status === 'published' && !isRecurring(ev) && !!ev.date && ev.date <= d && (ev.end_date || ev.date) >= d;
+// Current time in Delhi as "HH:MM", to compare with event times.
+function nowTimeIST() {
+  const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date());
+  return p.find(x => x.type === 'hour').value + ':' + p.find(x => x.type === 'minute').value;
+}
+// A today event is over once its end time (or its start time, when there is no end time) has passed.
+// Events with no time stay in.
+function waOver(ev, now) {
+  const ok = t => /^\d{1,2}:\d{2}/.test(t || '');
+  const st = ok(ev.start_time) ? ev.start_time.padStart(5, '0') : null, en = ok(ev.end_time) ? ev.end_time.padStart(5, '0') : null;
+  if (en && st && en < st) return false;   // runs past midnight (e.g. 22:00 to 01:00), so not over today
+  const t = en || st;
+  return !!t && t <= now;
+}
 const waSort = (a, b) => (a.start_time || '99').localeCompare(b.start_time || '99') || (a.title || '').localeCompare(b.title || '');
 
-// One short line about the event: its category, then the first sentence of the description, cut to about one line.
-function waBrief(ev) {
-  let d = waClean(ev.description).split(/(?<=[.!?])\s/)[0].replace(/[.\s]+$/, '');
-  if (d.length > 70) {
-    const cut = d.slice(0, 70), c = Math.max(cut.lastIndexOf(','), cut.lastIndexOf(';'));
-    // Prefer ending at a comma (no "…" needed); otherwise cut at a word and add "…".
-    d = c >= 30 ? cut.slice(0, c) : cut.replace(/\s+\S*$/, '').replace(/[,;:\s-]+$/, '') + '…';
-  }
-  const cat = CATEGORIES.includes(ev.category) ? ev.category : '';
-  return [cat, d].filter(Boolean).join(' · ');
-}
+// Category as a single word, e.g. "Talk", "Theatre", "Music".
+const WA_CAT = { Talks: 'Talk', Festivals: 'Festival' };
+const waCat = ev => CATEGORIES.includes(ev.category) ? (WA_CAT[ev.category] || ev.category) : '';
 function waItem(ev, n) {
   const bits = [];
+  if (waCat(ev)) bits.push(waCat(ev));
   if (ev.start_time) bits.push(t12(ev.start_time) + (ev.end_time ? ' to ' + t12(ev.end_time) : ''));
   if (ev.venue) bits.push(waClean(ev.venue));
   const lines = [`*${n}. ${waClean(ev.title) || 'Untitled event'}*`];
-  const brief = waBrief(ev);
-  if (brief) lines.push(brief);
   if (bits.length) lines.push(bits.join(' · '));
   return lines.join('\n');
 }
@@ -1315,7 +1320,8 @@ function waItem(ev, n) {
 function buildWa() {
   const mode = document.querySelector('input[name=wa-when]:checked').value;
   const today = todayIST(), tom = addDays(today, 1);
-  const tList = state.events.filter(e => waOnDay(e, today)).sort(waSort);
+  const now = nowTimeIST();
+  const tList = state.events.filter(e => waOnDay(e, today) && !waOver(e, now)).sort(waSort);
   const mList = state.events.filter(e => waOnDay(e, tom)).sort(waSort);
   const rec = $('#wa-rec').checked
     ? state.events.filter(e => e.status === 'published' && isRecurring(e)).sort((a, b) => (a.title || '').localeCompare(b.title || '')) : [];
