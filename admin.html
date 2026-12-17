@@ -1290,11 +1290,24 @@ const waClean = s => String(s || '').replace(/[*_~`]/g, '').replace(/\s+/g, ' ')
 const waOnDay = (ev, d) => ev.status === 'published' && !isRecurring(ev) && !!ev.date && ev.date <= d && (ev.end_date || ev.date) >= d;
 const waSort = (a, b) => (a.start_time || '99').localeCompare(b.start_time || '99') || (a.title || '').localeCompare(b.title || '');
 
+// One short line about the event: its category, then the first sentence of the description, cut to about one line.
+function waBrief(ev) {
+  let d = waClean(ev.description).split(/(?<=[.!?])\s/)[0].replace(/[.\s]+$/, '');
+  if (d.length > 70) {
+    const cut = d.slice(0, 70), c = Math.max(cut.lastIndexOf(','), cut.lastIndexOf(';'));
+    // Prefer ending at a comma (no "…" needed); otherwise cut at a word and add "…".
+    d = c >= 30 ? cut.slice(0, c) : cut.replace(/\s+\S*$/, '').replace(/[,;:\s-]+$/, '') + '…';
+  }
+  const cat = CATEGORIES.includes(ev.category) ? ev.category : '';
+  return [cat, d].filter(Boolean).join(' · ');
+}
 function waItem(ev, n) {
   const bits = [];
   if (ev.start_time) bits.push(t12(ev.start_time) + (ev.end_time ? ' to ' + t12(ev.end_time) : ''));
   if (ev.venue) bits.push(waClean(ev.venue));
   const lines = [`*${n}. ${waClean(ev.title) || 'Untitled event'}*`];
+  const brief = waBrief(ev);
+  if (brief) lines.push(brief);
   if (bits.length) lines.push(bits.join(' · '));
   if (ev.registration_link) lines.push('Register: ' + ev.registration_link);
   return lines.join('\n');
