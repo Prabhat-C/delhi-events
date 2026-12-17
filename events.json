@@ -13822,7 +13822,7 @@
     },
     {
       "id": "4685d9aeb347",
-      "status": "held",
+      "status": "published",
       "grouping_uncertain": false,
       "title": "छावनी (Chhavani)",
       "category": "Dance",
@@ -13834,7 +13834,7 @@
       "end_date": null,
       "start_time": "18:30",
       "end_time": null,
-      "venue": null,
+      "venue": "Triveni Kala Sangam",
       "registration_link": null,
       "confidence": "low",
       "notes": "",
