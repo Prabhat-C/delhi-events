@@ -125,19 +125,21 @@
   .linkrow input { flex: 1; }
   .chk { display: flex; gap: 8px; align-items: center; font-size: 14px; }
 
-  /* Merge dialog */
-  .mg { display: flex; gap: 12px; align-items: center; padding: 10px; border: 1px solid var(--line); border-radius: var(--radius); margin-top: 8px; cursor: pointer; }
-  .mg:has(input:checked) { border-color: var(--accent); background: var(--ok-bg); }
-  .mg input { width: 20px; height: 20px; flex: none; }
-  .mg img, .mg .noimg { width: 54px; height: 72px; object-fit: cover; border-radius: 6px; background: #ddd; flex: none; }
-  .mg .t { font-weight: 600; }
-  .mg .m { font-size: 13px; color: var(--muted); }
-
   #toast { position: fixed; left: 50%; bottom: 78px; transform: translateX(-50%); background: var(--ink); color: #fff;
     padding: 10px 16px; border-radius: 10px; font-size: 14px; max-width: calc(100vw - 32px); display: none; z-index: 50; }
   #toast.err { background: var(--danger); }
   .empty { padding: 30px; text-align: center; color: var(--muted); }
   code { font-size: 13px; background: #ecebe6; padding: 1px 4px; border-radius: 4px; }
+
+  /* WhatsApp list */
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-top: 12px; background: var(--card); }
+  .seg label { position: relative; cursor: pointer; }
+  .seg label + label { border-left: 1px solid var(--line); }
+  .seg input { position: absolute; opacity: 0; pointer-events: none; }
+  .seg span { display: block; padding: 8px 18px; font-size: 14px; }
+  .seg input:checked + span { background: var(--ink); color: #fff; }
+  .seg input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: -2px; }
+  #wa-text { min-height: 260px; font-size: 14px; }
 </style>
 </head>
 <body>
@@ -149,6 +151,7 @@
       <button data-tab="events">Events</button>
       <button data-tab="review">Needs review<span class="count" id="rvcount" hidden></span></button>
     </nav>
+    <button class="btn sm" id="btn-wa" hidden>WhatsApp list</button>
     <button class="btn sm" id="btn-settings" hidden>Settings</button>
   </div>
   <div id="statusbar"><div class="inner" id="statustext"></div></div>
@@ -226,7 +229,6 @@
     <div class="bulk" id="bulk-ev" hidden>
       <span class="grow" id="bulk-ev-n"></span>
       <button class="btn sm" id="bulk-ev-clear" type="button">Clear</button>
-      <button class="btn sm primary" id="bulk-ev-merge" type="button">Merge selected</button>
       <button class="btn sm danger" id="bulk-ev-del" type="button">Delete selected</button>
     </div>
   </section>
@@ -279,7 +281,6 @@
       <label class="f" for="e-recurrence">Recurrence (leave empty if it doesn't repeat)</label>
       <input type="text" id="e-recurrence" placeholder="e.g. Alternate Fridays from 6 Nov">
       <label class="f" for="e-notes">Notes</label><textarea id="e-notes" rows="2"></textarea>
-      <label class="chk" style="margin-top:12px"><input type="checkbox" id="e-collective"> Collective card: lists several separate events, like "Triveni This Week"</label>
       <label class="f" for="e-status">Status</label>
       <select id="e-status"></select>
       <div class="meta" id="e-meta"></div>
@@ -293,15 +294,32 @@
   </div>
 </dialog>
 
-<dialog id="merger">
+<dialog id="wa">
   <div class="dlg">
-    <div class="dlg-head"><h3 id="m-heading">Merge events</h3><button class="btn sm" id="m-close" type="button">Cancel</button></div>
-    <div class="dlg-body">
-      <p class="small muted">Choose the main event. It keeps its title, category and description, and its poster comes first in the slideshow. The posters of the others are added after it.</p>
-      <div id="m-list"></div>
-      <div class="note" id="m-result"></div>
+    <div class="dlg-head">
+      <h3>WhatsApp reminder</h3>
+      <button class="btn sm" id="wa-close" type="button">Close</button>
     </div>
-    <div class="dlg-foot"><span class="spacer"></span><button class="btn primary" id="m-go" type="button">Merge</button></div>
+    <div class="dlg-body">
+      <div class="seg" role="radiogroup" aria-label="Which days">
+        <label><input type="radio" name="wa-when" value="today" checked><span>Today</span></label>
+        <label><input type="radio" name="wa-when" value="tomorrow"><span>Tomorrow</span></label>
+        <label><input type="radio" name="wa-when" value="both"><span>Both</span></label>
+      </div>
+      <label class="chk" style="margin-top:12px"><input type="checkbox" id="wa-rec"> Also list recurring events</label>
+      <label class="f" for="wa-site">Website link at the end (leave empty for none)</label>
+      <input type="url" id="wa-site" placeholder="https://...">
+      <label class="f" for="wa-group">WhatsApp group link at the end (leave empty for none)</label>
+      <input type="url" id="wa-group" placeholder="https://chat.whatsapp.com/...">
+      <label class="f" for="wa-text">Message (you can edit it before copying)</label>
+      <textarea id="wa-text" rows="14"></textarea>
+      <p class="small muted">Only published events are listed. Changing an option above rewrites the message.</p>
+    </div>
+    <div class="dlg-foot">
+      <span class="spacer"></span>
+      <button class="btn" id="wa-open" type="button">Open WhatsApp</button>
+      <button class="btn primary" id="wa-copy" type="button">Copy</button>
+    </div>
   </div>
 </dialog>
 
@@ -672,7 +690,6 @@ function renderEvents() {
     tags.push(CATEGORIES.includes(ev.category) ? `<span class="tag">${esc(ev.category)}</span>` : '<span class="tag warn">No category</span>');
     if (ev.status !== 'published') tags.push(`<span class="tag off">${esc(ev.status || 'no status')}</span>`);
     if (reviewFor(ev.id).length) tags.push('<span class="tag warn">Needs review</span>');
-    if (ev.collective) tags.push('<span class="tag">Collective</span>');
     if (isRecurring(ev)) tags.push('<span class="tag">Recurring</span>');
     if (isPast(ev)) tags.push('<span class="tag">Past</span>');
     if (!ev.registration_link) tags.push('<span class="tag">No link</span>');
@@ -741,7 +758,7 @@ function fillSettings() {
 $('#btn-settings').addEventListener('click', () => { fillSettings(); showTab('settings'); });
 $('#s-signout').addEventListener('click', () => {
   cfg.token = ''; saveCfg(); fillSettings();
-  $('#tabs').hidden = true; $('#btn-settings').hidden = true; setStatus('');
+  $('#tabs').hidden = true; $('#btn-settings').hidden = true; $('#btn-wa').hidden = true; setStatus('');
   toast('Signed out. The token was removed from this browser.');
 });
 $('#s-save').addEventListener('click', () => withBusy(async () => {
@@ -877,7 +894,6 @@ function openEditor(id, draft) {
     const el = $('#e-' + f); if (!el) continue;
     el.value = draft && f in draft ? draft[f] : (ev[f] == null ? '' : ev[f]);
   }
-  $('#e-collective').checked = draft && 'collective' in draft ? draft.collective : !!ev.collective;
   renderEditorImages(ev);
   const rv = reviewFor(id);
   $('#e-review').innerHTML = rv.length
@@ -919,7 +935,7 @@ function renderEditorImages(ev) {
   </div>`;
 }
 
-const snapshotForm = () => ({ ...Object.fromEntries(FIELDS.map(f => [f, $('#e-' + f).value])), collective: $('#e-collective').checked });
+const snapshotForm = () => Object.fromEntries(FIELDS.map(f => [f, $('#e-' + f).value]));
 
 /*
  * Change the images of the open event in one commit, then reopen the editor
@@ -1046,7 +1062,6 @@ function readForm() {
   if (out.registration_link && !/^https?:\/\//i.test(out.registration_link)) throw new Error('The registration link must start with http:// or https://');
   if (out.category && !CATEGORIES.includes(out.category)) throw new Error('Pick one of the 8 categories, or None.');
   out.recurring = !!out.recurrence;
-  out.collective = $('#e-collective').checked;
   return out;
 }
 
@@ -1055,7 +1070,6 @@ $('#e-save').addEventListener('click', () => withBusy(async () => {
   const { id, orig } = editing;
   const diff = {};
   for (const [k, v] of Object.entries(form)) {
-    if (k === 'collective' && v === !!orig[k]) continue;   // older events have no such field: that means false
     const before = orig[k] === '' ? null : (orig[k] === undefined ? null : orig[k]);
     if (JSON.stringify(before) !== JSON.stringify(v)) diff[k] = v;
   }
@@ -1159,7 +1173,6 @@ $('#rvlist').addEventListener('click', e => {
 function renderBulk() {
   const ne = sel.ev.size, nr = sel.rv.size;
   $('#bulk-ev').hidden = !ne; $('#bulk-ev-n').textContent = ne + ' selected';
-  $('#bulk-ev-merge').hidden = ne < 2;
   $('#bulk-rv').hidden = !nr; $('#bulk-rv-n').textContent = nr + ' selected';
   const allEv = shownEv.length > 0 && shownEv.every(id => sel.ev.has(id));
   $('#ev-selall').hidden = !shownEv.length;
@@ -1227,156 +1240,6 @@ $('#bulk-ev-del').addEventListener('click', () => {
   });
 });
 
-/* ---------------- Merge selected events ---------------- */
-const mdlg = $('#merger');
-let merging = [];   // ids, in the order shown
-const isTextShot = ev => Array.isArray(ev.source_labels) && ev.source_labels[0] === 'text_caption';
-const hasRealPoster = ev => !!ev.poster && !isTextShot(ev);
-const lastDay = ev => ev.end_date || ev.date || '';
-const plain = v => String(v || '').toLowerCase().replace(/[^\p{L}\p{N}\p{M}]+/gu, ' ').trim();
-const byDate = (a, b) => (a.date || '9999').localeCompare(b.date || '9999') || (a.start_time || '').localeCompare(b.start_time || '');
-
-/* Join texts, leaving out any that is already contained in another one. */
-function joinTexts(list, sep) {
-  const out = [];
-  for (const t of list.filter(Boolean)) {
-    if (out.some(x => plain(x).includes(plain(t)))) continue;
-    const i = out.findIndex(x => plain(t).includes(plain(x)));
-    if (i >= 0) out[i] = t; else out.push(t);
-  }
-  return out.join(sep) || null;
-}
-
-/* Fold `others` into `main` (changed in place). The same idea as merge_pair in process.py, but the owner chose the pair,
-   so different dates and venues are combined instead of compared. */
-function mergeInto(main, others) {
-  const all = [main, ...others];
-  const days = all.map(e => e.date).filter(Boolean).sort(), ends = all.map(lastDay).filter(Boolean).sort();
-  main.venue = joinTexts(all.map(e => e.venue), ', ');
-  main.details = joinTexts(all.map(e => e.details), '\n\n');
-  main.notes = joinTexts(all.map(e => e.notes), ' ') || '';
-  for (const k of ['title', 'category', 'organiser', 'description', 'start_time', 'end_time', 'registration_link', 'recurrence']) {
-    if (!main[k]) { const o = others.find(e => e[k]); if (o) main[k] = o[k]; }
-  }
-  main.recurring = !!main.recurrence;
-  if (days.length) {
-    main.date = days[0];
-    main.end_date = ends[ends.length - 1] > days[0] ? ends[ends.length - 1] : null;
-  }
-  main.grouping_uncertain = false;
-  if (others.some(e => e.status === 'published')) main.status = 'published';
-  const added = all.map(e => e.added).filter(Boolean).sort(); if (added.length) main.added = added[0];
-
-  // Posters: the main event's first. A caption screenshot that only stood in for a poster is not shown as a slide.
-  const lead = hasRealPoster(main) ? main : others.find(hasRealPoster) || main;
-  const order = [lead, ...all.filter(e => e !== lead)];
-  const real = order.some(hasRealPoster);
-  const slides = [];
-  order.forEach((e, i) => posterList(e).forEach((x, n) => {
-    if (n === 0 && real && !hasRealPoster(e)) return;
-    if (n === 0 && !real && i > 0) return;
-    if (!slides.some(y => y.poster === x.poster)) slides.push(x);
-  }));
-  const thumb = lead.thumb || (lead === main ? null : main.thumb);
-
-  const src = [];
-  for (const e of order) (e.source_files || []).forEach((f, i) => {
-    if (src.some(x => x.f === f)) return;
-    const labels = Array.isArray(e.source_labels) && e.source_labels.length === e.source_files.length ? e.source_labels : [];
-    src.push({ f, l: labels[i] || null });
-  });
-  main.image_hashes = [...new Set(order.flatMap(e => e.image_hashes || []))];
-  main.source_files = src.map(x => x.f);
-  main.source_labels = src.map(x => x.l);
-  main.thumb = thumb || null;
-  setPosterList(main, slides);
-}
-
-const copyOf = o => JSON.parse(JSON.stringify(o));
-function renderMergeResult() {
-  const id = mdlg.querySelector('input[name=m-main]:checked').value;
-  const items = merging.map(i => copyOf(state.events.find(e => e.id === i)));
-  const main = items.find(e => e.id === id);
-  const mixed = items.some(e => !!e.collective !== !!main.collective);
-  mergeInto(main, items.filter(e => e !== main));
-  const n = posterList(main).length;
-  $('#m-result').innerHTML = `<b>Result:</b> ${esc(main.title || '(no title)')}<br>${esc(whenText(main))}<br>${esc(main.venue || 'No venue')}<br>${n} poster${n === 1 ? '' : 's'}`
-    + (mixed ? '<br><b>One of these is a collective card and another is a single event. They can normally stay separate.</b>' : '');
-}
-$('#bulk-ev-merge').addEventListener('click', () => {
-  const items = state.events.filter(e => sel.ev.has(e.id)).sort(byDate);
-  if (items.length < 2) return;
-  merging = items.map(e => e.id);
-  const first = items.find(hasRealPoster) || items[0];
-  $('#m-heading').textContent = `Merge ${items.length} events into one`;
-  $('#m-list').innerHTML = items.map(e => `<label class="mg"><input type="radio" name="m-main" value="${esc(e.id)}"${e === first ? ' checked' : ''}>
-    ${imgTag(e.thumb || e.poster, '', e.title)}<div><div class="t">${esc(e.title || '(no title)')}</div><div class="m">${esc(whenText(e))}</div><div class="m">${esc(e.venue || 'No venue')}</div></div></label>`).join('');
-  renderMergeResult();
-  mdlg.showModal();
-});
-$('#m-list').addEventListener('change', renderMergeResult);
-$('#m-close').addEventListener('click', () => mdlg.close());
-$('#m-go').addEventListener('click', () => {
-  const id = mdlg.querySelector('input[name=m-main]:checked').value, ids = [...merging];
-  mdlg.close();
-  withBusy(async () => {
-    await waitForIdle('merging');
-    setStatus('Merging…', 'busy');
-    await commitChange(`Merge ${ids.length} events (admin page)`, async ctx => {
-      const doc = await ctx.readJSON('events.json', emptyEventsDoc());
-      const all = getEvents(doc);
-      const items = ids.map(i => all.find(e => e.id === i));
-      if (items.some(e => !e)) throw new Error('One of these events is no longer in events.json. Nothing was merged.');
-      const main = items.find(e => e.id === id), others = items.filter(e => e !== main);
-      const gone = new Set(others.map(e => e.id));
-      const before = items.flatMap(eventFiles);
-      mergeInto(main, others);
-      const keep = all.filter(e => !gone.has(e.id));
-      const used = new Set(keep.flatMap(eventFiles));
-      const del = [...new Set(before)].filter(p => !used.has(p) && /^(posters|thumbs)\//.test(p));   // originals in done/ stay
-      setEvents(doc, keep);
-      const text = { 'events.json': dump(doc) };
-
-      // The hash log must point at the event that is left.
-      const log = await ctx.readJSON('hash_log.json', null);
-      if (log) {
-        let n = 0;
-        for (const rec of Object.values(log)) if (rec && gone.has(rec.event_id)) { rec.event_id = id; n++; }
-        if (n) text['hash_log.json'] = dump(log);
-      }
-      // Review list: one item for the merged event, without the reasons that merging settles.
-      const rv = await ctx.readJSON('needs_review.json', { review: [] });
-      const list = rv.review || [], mine = list.filter(r => r && ids.includes(r.id));
-      if (mine.length) {
-        const item = { ...(mine.find(r => r.id === id) || mine[0]) };
-        const link = mine.find(r => r.link_problem);
-        item.reasons = [...new Set(mine.flatMap(r => r.reasons || []))].filter(x => {
-          if (x.startsWith('grouping uncertain')) return false;
-          if (x.startsWith('possible duplicate of') && ids.some(i => x.includes('(' + i + ')'))) return false;
-          if (x === 'no poster' && hasRealPoster(main)) return false;
-          if (x === 'venue missing' && main.venue) return false;
-          if (x.startsWith('category missing') && main.category) return false;
-          if (x.startsWith('registration link failed') && main.registration_link) return false;
-          return true;
-        });
-        delete item.link_problem;
-        if (link && !main.registration_link) item.link_problem = link.link_problem;
-        Object.assign(item, { id, status: main.status, title: main.title, date: main.date, poster: main.poster, thumb: main.thumb, source_files: main.source_files });
-        const at = list.indexOf(mine[0]);
-        rv.review = list.filter(r => !mine.includes(r));
-        if (item.reasons.length) rv.review.splice(at, 0, item);
-        text['needs_review.json'] = dump(rv);
-      }
-      return { text, del };
-    });
-    sel.ev.clear();
-    setStatus('Merged. The public page updates in about a minute.', '');
-    setTimeout(() => setStatus(''), 8000);
-    await reload();
-    openEditor(id);     // so the combined dates, venue and posters can be checked straight away
-  });
-});
-
 $('#bulk-rv-fix').addEventListener('click', () => {
   const keys = new Set(sel.rv);
   const n = keys.size; if (!n) return;
@@ -1399,10 +1262,116 @@ $('#bulk-rv-fix').addEventListener('click', () => {
   });
 });
 
+/* ---------------- WhatsApp list ---------------- */
+const WA_KEY = 'events-admin-wa2';
+const WA_SITE = 'https://www.freeeventsdelhi.com';
+const WA_GROUP = 'https://chat.whatsapp.com/LikFIKWgCoILTAktiD6NGE';
+const waDlg = $('#wa');
+function waLoadOpts() { try { return JSON.parse(localStorage.getItem(WA_KEY)) || {}; } catch (e) { return {}; } }
+function waSaveOpts() {
+  const o = { when: document.querySelector('input[name=wa-when]:checked').value, rec: $('#wa-rec').checked, site: $('#wa-site').value.trim(), group: $('#wa-group').value.trim() };
+  try { localStorage.setItem(WA_KEY, JSON.stringify(o)); } catch (e) { /* ignore */ }
+}
+function addDays(iso, n) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10);
+}
+function dayLabel(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(y, m - 1, d).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short' });
+}
+function t12(t) {
+  const m = /^(\d{1,2}):(\d{2})/.exec(t || ''); if (!m) return t || '';
+  let h = +m[1]; const ap = h >= 12 ? 'pm' : 'am'; h = h % 12 || 12;
+  return h + (m[2] === '00' ? '' : ':' + m[2]) + ' ' + ap;
+}
+// Strip WhatsApp formatting characters so a title can't break the bold text.
+const waClean = s => String(s || '').replace(/[*_~`]/g, '').replace(/\s+/g, ' ').trim();
+const waOnDay = (ev, d) => ev.status === 'published' && !isRecurring(ev) && !!ev.date && ev.date <= d && (ev.end_date || ev.date) >= d;
+const waSort = (a, b) => (a.start_time || '99').localeCompare(b.start_time || '99') || (a.title || '').localeCompare(b.title || '');
+
+function waItem(ev, n, day) {
+  const bits = [];
+  if (ev.start_time) bits.push(t12(ev.start_time) + (ev.end_time ? ' to ' + t12(ev.end_time) : ''));
+  if (ev.venue) bits.push(waClean(ev.venue));
+  if (ev.end_date && ev.end_date > day) bits.push('on till ' + dayLabel(ev.end_date));
+  const lines = [`*${n}. ${waClean(ev.title) || 'Untitled event'}*`];
+  if (bits.length) lines.push(bits.join(' · '));
+  if (ev.registration_link) lines.push('Register: ' + ev.registration_link);
+  return lines.join('\n');
+}
+
+function buildWa() {
+  const mode = document.querySelector('input[name=wa-when]:checked').value;
+  const today = todayIST(), tom = addDays(today, 1);
+  const tList = state.events.filter(e => waOnDay(e, today)).sort(waSort);
+  const tIds = new Set(tList.map(e => e.id));
+  // In "Both", an event running across both days is listed once, under today, with "on till ...".
+  const mList = state.events.filter(e => waOnDay(e, tom) && !(mode === 'both' && tIds.has(e.id))).sort(waSort);
+  const rec = $('#wa-rec').checked
+    ? state.events.filter(e => e.status === 'published' && isRecurring(e)).sort((a, b) => (a.title || '').localeCompare(b.title || '')) : [];
+  const site = $('#wa-site').value.trim(), group = $('#wa-group').value.trim();
+  const list = (arr, day) => arr.map((e, i) => waItem(e, i + 1, day)).join('\n\n');
+  const out = [];
+
+  if (mode === 'both') {
+    out.push('*Events today and tomorrow*');
+    out.push("Hi everyone! Here's a quick reminder of what's coming up.");
+    out.push(`*TODAY, ${dayLabel(today)}*\n\n` + (tList.length ? list(tList, today) : '_Nothing listed_'));
+    out.push(`*TOMORROW, ${dayLabel(tom)}*\n\n` + (mList.length ? list(mList, tom) : '_Nothing listed_'));
+  } else {
+    const day = mode === 'today' ? today : tom, arr = mode === 'today' ? tList : mList;
+    out.push(`*Events ${mode}, ${dayLabel(day)}*`);
+    if (arr.length) {
+      out.push(`Hi everyone! Here's a quick reminder of what's on ${mode}.`);
+      out.push(list(arr, day));
+    } else {
+      out.push(`Hi everyone! No one-off events are listed for ${mode}.`);
+    }
+  }
+  if (rec.length) {
+    out.push('*Regular events* (check the poster for exact dates)\n' + rec.map(e =>
+      `• *${waClean(e.title) || 'Untitled event'}*: ${waClean(e.recurrence)}${e.venue ? ' · ' + waClean(e.venue) : ''}`).join('\n'));
+  }
+  const foot = [];
+  if (site) foot.push('For all upcoming events, check our website: ' + site);
+  if (group) foot.push('Join us on WhatsApp: ' + group);
+  if (foot.length) out.push(foot.join('\n'));
+  return out.join('\n\n');
+}
+const waRefresh = () => { $('#wa-text').value = buildWa(); waSaveOpts(); };
+
+$('#btn-wa').addEventListener('click', () => {
+  const o = waLoadOpts();
+  const r = document.querySelector(`input[name=wa-when][value="${o.when || 'today'}"]`);
+  if (r) r.checked = true;
+  $('#wa-rec').checked = !!o.rec;
+  $('#wa-site').value = o.site != null ? o.site : WA_SITE;
+  $('#wa-group').value = o.group != null ? o.group : WA_GROUP;
+  $('#wa-text').value = buildWa();
+  $('#wa-copy').textContent = 'Copy';
+  waDlg.showModal();
+});
+waDlg.querySelectorAll('input[name=wa-when], #wa-rec').forEach(i => i.addEventListener('change', waRefresh));
+['#wa-site', '#wa-group'].forEach(s => $(s).addEventListener('input', waRefresh));
+$('#wa-close').addEventListener('click', () => waDlg.close());
+$('#wa-copy').addEventListener('click', async () => {
+  const ta = $('#wa-text'), btn = $('#wa-copy');
+  let ok = false;
+  try { await navigator.clipboard.writeText(ta.value); ok = true; }
+  catch (e) { ta.focus(); ta.select(); try { ok = document.execCommand('copy'); } catch (e2) { ok = false; } }
+  btn.textContent = ok ? 'Copied' : 'Select the text and copy it';
+  setTimeout(() => { btn.textContent = 'Copy'; }, 2500);
+});
+// Opens WhatsApp (app on phones, WhatsApp Web on a computer) with the message filled in; you pick the group.
+$('#wa-open').addEventListener('click', () => {
+  window.open('https://wa.me/?text=' + encodeURIComponent($('#wa-text').value), '_blank', 'noopener');
+});
+
 /* ---------------- Start ---------------- */
 async function start() {
   if (!cfg.token || !cfg.owner || !cfg.repo) { fillSettings(); showTab('settings'); return; }
-  $('#tabs').hidden = false; $('#btn-settings').hidden = false;
+  $('#tabs').hidden = false; $('#btn-settings').hidden = false; $('#btn-wa').hidden = false;
   setStatus('Loading…', 'busy');
   await reload();
   setStatus('');
