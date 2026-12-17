@@ -1290,11 +1290,10 @@ const waClean = s => String(s || '').replace(/[*_~`]/g, '').replace(/\s+/g, ' ')
 const waOnDay = (ev, d) => ev.status === 'published' && !isRecurring(ev) && !!ev.date && ev.date <= d && (ev.end_date || ev.date) >= d;
 const waSort = (a, b) => (a.start_time || '99').localeCompare(b.start_time || '99') || (a.title || '').localeCompare(b.title || '');
 
-function waItem(ev, n, day) {
+function waItem(ev, n) {
   const bits = [];
   if (ev.start_time) bits.push(t12(ev.start_time) + (ev.end_time ? ' to ' + t12(ev.end_time) : ''));
   if (ev.venue) bits.push(waClean(ev.venue));
-  if (ev.end_date && ev.end_date > day) bits.push('on till ' + dayLabel(ev.end_date));
   const lines = [`*${n}. ${waClean(ev.title) || 'Untitled event'}*`];
   if (bits.length) lines.push(bits.join(' · '));
   if (ev.registration_link) lines.push('Register: ' + ev.registration_link);
@@ -1305,13 +1304,11 @@ function buildWa() {
   const mode = document.querySelector('input[name=wa-when]:checked').value;
   const today = todayIST(), tom = addDays(today, 1);
   const tList = state.events.filter(e => waOnDay(e, today)).sort(waSort);
-  const tIds = new Set(tList.map(e => e.id));
-  // In "Both", an event running across both days is listed once, under today, with "on till ...".
-  const mList = state.events.filter(e => waOnDay(e, tom) && !(mode === 'both' && tIds.has(e.id))).sort(waSort);
+  const mList = state.events.filter(e => waOnDay(e, tom)).sort(waSort);
   const rec = $('#wa-rec').checked
     ? state.events.filter(e => e.status === 'published' && isRecurring(e)).sort((a, b) => (a.title || '').localeCompare(b.title || '')) : [];
   const site = $('#wa-site').value.trim(), group = $('#wa-group').value.trim();
-  const list = (arr, day) => arr.map((e, i) => waItem(e, i + 1, day)).join('\n\n');
+  const list = (arr, day) => arr.map((e, i) => waItem(e, i + 1)).join('\n\n');
   const out = [];
 
   if (mode === 'both') {
