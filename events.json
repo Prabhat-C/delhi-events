@@ -14067,6 +14067,76 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-18"
+    },
+    {
+      "id": "1830082fc53f",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "SUI DHAGA: The Continuing Threadline",
+      "category": "Art",
+      "collective": false,
+      "organiser": null,
+      "description": "An exhibition celebrating the stories woven into everyday objects, art and heritage.",
+      "details": null,
+      "date": null,
+      "end_date": "2027-01-17",
+      "start_time": "11:00",
+      "end_time": "19:00",
+      "venue": "Arthshila, Delhi",
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "Exhibition on view till 17 Jan 2027; start date not printed. Free entry.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/92133c09c1f5.jpg",
+      "thumb": "thumbs/92133c09c1f5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFBv/EACUQAAEEAQQBBAMAAAAAAAAAAAEAAgMRIQQSMUEFExUiUTRh0f/EABcBAQEBAQAAAAAAAAAAAAAAAAMBAgT/xAAdEQACAgMAAwAAAAAAAAAAAAAAAQIRAxIhMTJS/9oADAMBAAIRAxEAPwCHANIYoy826huycFMn2q/yPl2drv6kNHo5XVJiwQQD2tG3YTtYQM1n7/SB49n7Mjxy+mS36GPUBkmhjMkZFE0ebN8oVR7Hudbbrra4AISLHSqyqTSol+Qgc1jSwO9MinFvITHjpomwRCVw3ZB+kap7ho5CDWKUuMZDu+LWH4HeK4uVmmAvLcjqshCzUcsgBAe4ZPBQmT4ce+vGf//Z",
+      "source_files": [
+        "done/WhatsApp Image 2026-12-18 at 11.16.38.jpeg"
+      ],
+      "image_hashes": [
+        "92133c09c1f507c40bde189e776e2fc5730bed310f80c82b350fb44a6b01612b"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "d265b098f043",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Pressed Flowers And Gooseberry Jam",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "India International Centre",
+      "description": "A book discussion on Rachna Joshi's poetry collection Pressed Flowers and Gooseberry Jam, with panellists and a performative reading by Sagari Chhabra.",
+      "details": null,
+      "date": "2026-12-18",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Conference Room-II, India International Centre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Tea/Coffee will be served at 5:30 PM at the Lounge Verandah.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e77d2f210b66.jpg",
+      "thumb": "thumbs/e77d2f210b66.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUCAwT/xAAjEAACAQIEBwAAAAAAAAAAAAABAgADEgQRIUEFIjEyYnGx/8QAFgEBAQEAAAAAAAAAAAAAAAAABAEC/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAECEf/aAAwDAQACEQMRAD8AYYaq7cYqoKhKKXuW46HaMHPOMyAfkgMLTRiwLXHe4wWmC2eb6eRhOlasrQOmsJWKQA7nPtjCVl//2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-18 at 1.44.55 PM.png"
+      ],
+      "image_hashes": [
+        "e77d2f210b669ca8ddf36a2e7c04a6d22f7ba3e29fb9f7e16a66b953c0237a64"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-18"
     }
   ]
 }
