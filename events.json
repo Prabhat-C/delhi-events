@@ -11523,16 +11523,19 @@
       "recurrence": null,
       "recurring": false,
       "poster": "posters/a111077e18a0.jpg",
-      "thumb": "thumbs/a111077e18a0.jpg",
+      "thumb": "thumbs/a355a36670c9.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUBAgT/xAAlEAACAQMDAgcAAAAAAAAAAAABAgMABBEFEiEiQRMjMVGRwdH/xAAVAQEBAAAAAAAAAAAAAAAAAAABA//EABgRAAMBAQAAAAAAAAAAAAAAAAADEQIi/9oADAMBAAIRAxEAPwBKdUuFZk8WYsHbkTAd/aqxajczTJGlxdFpCAAJx+cUybQ5zu82H1OOipj0O4iuIpVuEQxtuBRcH5qfJaMMiXd3HJMjXEuVcg5k3dh3HFFMo9FjAOWfJOT15+qKbkIw/9k=",
       "source_files": [
-        "done/IMG-20261210-WA0000.jpg"
+        "done/IMG-20261210-WA0000.jpg",
+        "done/thumb-921325ab7464.png"
       ],
       "image_hashes": [
-        "a111077e18a0685c9dec0ef7a62e673e6708f9d74f1dd18fa9510198d5a54a94"
+        "a111077e18a0685c9dec0ef7a62e673e6708f9d74f1dd18fa9510198d5a54a94",
+        "a355a36670c9b10949d044a65a687a6861c608227e986741a3482c639c11b5fc"
       ],
       "source_labels": [
-        "poster"
+        "poster",
+        "other"
       ],
       "rung": "haiku-low",
       "added": "2026-12-10"
