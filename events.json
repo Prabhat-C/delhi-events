@@ -13233,8 +13233,9 @@
       "grouping_uncertain": false,
       "title": "Varshik Utsav 2026",
       "category": "Dance",
+      "collective": false,
       "organiser": "Birju Maharaj Parampara",
-      "description": "A Kathak festival by students of Birju Maharaj Parampara, with a musical recital by Pt. Vishwa Mohan Bhatt, a special screening and the horror-themed Kathak production Timir.",
+      "description": "An evening of Kathak performances by students, a musical recital by Pt. Vishwa Mohan Bhatt, a special screening on the Lucknow Kalka-Bindadin gharana, and the horror-themed dance production Timir.",
       "details": null,
       "date": "2026-12-19",
       "end_date": null,
@@ -13246,20 +13247,23 @@
       "notes": "",
       "recurrence": null,
       "recurring": false,
-      "poster": "posters/98501a97d483.jpg",
-      "thumb": "thumbs/98501a97d483.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAeEAACAgMBAAMAAAAAAAAAAAABAgADBBEhEjFBYf/EABUBAQEAAAAAAAAAAAAAAAAAAAID/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEh/9oADAMBAAIRAxEAPwDi+PRW9VVoKeiNso7JuclaZxWpmasE+f2O5OShr0KyzHgLH4k/JtUOWVNd536g2qZC9lhSxvII2dwm7T7beyOQiF//2Q==",
+      "poster": "posters/5e3aa5544e31.jpg",
+      "thumb": "thumbs/5e3aa5544e31.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMGBP/EACMQAAICAQMDBQAAAAAAAAAAAAECAAMRBBIhBRMxMkFRcbL/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABYRAQEBAAAAAAAAAAAAAAAAAAEAEf/aAAwDAQACEQMRAD8AdfqGXuWKDgkmKXqFqqNtjg8e+ZispdkZV3nxgZAz8xbaO8DK1BQCT6hxnxAasAqKrqFhXk7vsQk6qapRz+oQQWBwv//Z",
       "source_files": [
+        "done/IMG-20261219-WA0010.jpg",
         "done/IMG-20261216-WA0011.jpg"
       ],
       "image_hashes": [
+        "5e3aa5544e31b8959bcce59513ab90b381f7bf5ed7e9aa0da8a70459504b64ad",
         "98501a97d4833821d83769d480a5b874536c00918dd517d67daad80958025058"
       ],
       "source_labels": [
+        "poster",
         "other"
       ],
       "rung": "haiku-low",
-      "added": "2026-12-16"
+      "added": "2026-12-19"
     },
     {
       "id": "0d16aea3fc0e",
@@ -13872,7 +13876,7 @@
       "category": "Dance",
       "collective": false,
       "organiser": "Foundation for Developed India",
-      "description": "A dance festival featuring classical Indian dance performances by dancers in traditional costume.",
+      "description": "A dance day with a seminar by scholars and artists, followed by performances in Manipuri, Bharatanatyam, Mohiniyattam, Kathak and Kuchipudi.",
       "details": null,
       "date": "2026-12-25",
       "end_date": null,
@@ -13880,24 +13884,40 @@
       "end_time": null,
       "venue": "Triveni Auditorium",
       "registration_link": null,
-      "confidence": "medium",
-      "notes": "",
+      "confidence": "high",
+      "notes": "Seminar from 4 PM onwards; performance from 5 PM onwards.",
       "recurrence": null,
       "recurring": false,
       "poster": "posters/5dea6d30db00.jpg",
       "thumb": "thumbs/5dea6d30db00.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCAwQB/8QAJxAAAgEDAgUEAwAAAAAAAAAAAQIDAAQREiEFEzFBUSIyYYEUcbH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAgMB/8QAGxEAAwACAwAAAAAAAAAAAAAAAAERAiESMVH/2gAMAwEAAhEDEQA/AE/DLL8m2kZnt9boVjDOAR2z+6xwRIisZ3CgEqNs6j8HpV1nPHbMJTCWXOOnerYJE58Kskj28ILmPYjPnB2omqM30jFNyGkJSQKPGOlFRuRz7iSUaVDsTgCiiMymuLlsscUgYR75K9Q2Nuu1M+B2kFxNLFG7ELFqkfA9XgD4/tTjVeX7QfquYCrlQFJxnSMUl0M866KJp3d/UFBAx7Rn7opm6qXJKgk9yKKpzXhN1n//2Q==",
       "source_files": [
-        "done/IMG-20261218-WA0002.jpg"
+        "done/IMG-20261218-WA0002.jpg",
+        "done/IMG-20261219-WA0001.jpg",
+        "done/IMG-20261219-WA0002(1).jpg"
       ],
       "image_hashes": [
-        "5dea6d30db0037f1b7da71136af0200df4db118174f97234b509ecec27149fcf"
+        "5dea6d30db0037f1b7da71136af0200df4db118174f97234b509ecec27149fcf",
+        "aa694cf39b819d8b4bdb3bad846499b952a2699c95c3b0a7df59812d7d56bc12",
+        "dd6ebb6603b7b4c40651b36057104ecd44cc08c8259c2c8972f456248f228ede"
       ],
       "source_labels": [
+        "poster",
+        "poster",
         "poster"
       ],
       "rung": "haiku-high",
-      "added": "2026-12-18"
+      "added": "2026-12-18",
+      "extra_posters": [
+        {
+          "poster": "posters/aa694cf39b81.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAEDBAUC/8QAIBAAAgICAgMBAQAAAAAAAAAAAQIAEQMSITEEIlFBYf/EABYBAQEBAAAAAAAAAAAAAAAAAAABA//EABYRAQEBAAAAAAAAAAAAAAAAAAABEv/aAAwDAQACEQMRAD8AzeCB1JMCI+TV3VBR9m6ucBqAFRlh+iYoRYA8AQiP8EIGgvgghGyYiVCnj6a7kWTGPHJOimsep9gbP2NGYoDu3A+yJ1GhPN99maaiqefE5ZdcTkV2CBZhLJxrfIuEag//2Q=="
+        },
+        {
+          "poster": "posters/dd6ebb6603b7.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAECAwQF/8QAIxAAAgICAAYDAQAAAAAAAAAAAQIAEQMhBBIiMUGREzJRcf/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAXEQEBAQEAAAAAAAAAAAAAAAAAARES/9oADAMBAAIRAxEAPwDnaI8epPAqMzB8ip02CwOz+RUOUaiRbyKOW99pxQrHgQk86BMzBVIHcAiEuUwuYUJbwbuuY/CwVip6iLqNUUpZUX/ImAC2AAdbGogxZ+P41szF8oY35HaE0sq39V9Qmulf/9k="
+        }
+      ]
     },
     {
       "id": "df66141441bd",
@@ -14146,6 +14166,473 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-18"
+    },
+    {
+      "id": "db1f26a7b08e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "राष्ट्रीय नाट्य समारोह",
+      "category": "Theatre",
+      "collective": false,
+      "organiser": "Uttar Madhya Kshetra Sanskritik Kendra, Prayagraj, with National School of Drama, New Delhi",
+      "description": "A multi-day Hindi theatre festival with four plays: Swaha, Lachhi, Dhruvswamini and Sant Tukaram.",
+      "details": null,
+      "date": "2026-12-29",
+      "end_date": "2027-01-01",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Abhimanch Sabhagar, National School of Drama, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d084a58dd8f1.jpg",
+      "thumb": "thumbs/d084a58dd8f1.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAARABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAEEBQP/xAAkEAACAgIBBAEFAAAAAAAAAAABAgADBBESBSExNHITQVFxsf/EABcBAQEBAQAAAAAAAAAAAAAAAAMBAgT/xAAeEQACAQMFAAAAAAAAAAAAAAAAARECEiEyQVGRof/aAAwDAQACEQMRAD8A0sOlfoUtbSGsI2H4DYB7jR/UtCxgDsOfPYzLWrJyGtXFz1YbDACwnS7/ABqDg9RVuT54VFG2IY9l0d/aE03mToO+Tju9nOviisN6NYiThZFVFTLkdQrsYtsF32QIhW17PwsRz2yeleyfgf6JbyvRyPiYiMR6jCbzERNCn//Z",
+      "source_files": [
+        "done/IMG-20261219-WA0000.jpg"
+      ],
+      "image_hashes": [
+        "d084a58dd8f1999998e63b38b4213241d569f9e7fbc1de59abc4390f9b83b347"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "b0195090dfd5",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Navarasa Kalinga Nartana",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Jayanthi Raman Dance Company",
+      "description": "A dance production conceptualised and choreographed by Dr. Jayanthi Raman, presented by the Jayanthi Raman Dance Company.",
+      "details": null,
+      "date": "2026-12-29",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Stein Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry on first come first serve basis. Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2cc3ee5f9842.jpg",
+      "thumb": "thumbs/2cc3ee5f9842.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAYEBQECA//EACIQAAICAgEEAwEAAAAAAAAAAAECAxEABBIGITFhBRNBof/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwD/xAAgEQABAwQCAwAAAAAAAAAAAAAAAQIDERIUQSExYZHw/9oADAMBAAIRAxEAPwCPHo6U6207oUYq44qKA/ffjJUXT+pNEsibE/Fu4uMC8u9j4qFAxGuJVr9kbkfWdYzMwCDXUBV7fYzD+1gc1mkLNmlpypRv05r2L2J/A8RDDGc64ajyde3hW7YZkYzYqzzaUyZoWPEspN1RzWVRFGzxRCRwOy3V+rOIcXg4DFvLY9F7HjX2p5ELSapiN0B9gNjDEDDBePjefvZ//9k=",
+      "source_files": [
+        "done/IMG-20261219-WA0004.jpg"
+      ],
+      "image_hashes": [
+        "2cc3ee5f984276b1e884c8864844b96ba1d82d20c8a35e8a20086fff028b6873"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "61247a890857",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Voices from the Ruins",
+      "category": "Film",
+      "collective": false,
+      "organiser": "Camera Commune",
+      "description": "A film screening of Voices from the Ruins by KP Sasi, with the theme of a new wave of fascism and the death of cinema. The poster quotes Saeed Akhtar Mirza: \"a certain kind of cinema exists because a certain kind of state exist.\"",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": "19:00",
+      "venue": "MOOL, South Extension II, Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "The poster's top heading reads \"Kandhamal in Search of Justice\".",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/91eb39987000.jpg",
+      "thumb": "thumbs/91eb39987000.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAIDBAH/xAAhEAACAgEEAwEBAAAAAAAAAAABAgARAwQSITEyQVEi0f/EABcBAQADAAAAAAAAAAAAAAAAAAEAAgP/xAAXEQEAAwAAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwDmo0+PDSBmtvAijz8MzOxKBchL+/LqW6rU48uEUP0OqNkmplOcK6UNwUV1x7/spFtFy6LSsil87FiOdq8RIq52rsGxa6sxHUV4sal+BRurBkzjAUC24P3uIiEyAT1ERAv/2Q==",
+      "source_files": [
+        "done/IMG-20261219-WA0005.jpg"
+      ],
+      "image_hashes": [
+        "91eb3998700094f5c4443a65090f5f24c2c1c1fd234e3dcee09acd831f163d2f"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "b635b6ade392",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Indian Classical Violin Recital",
+      "category": "Music",
+      "collective": false,
+      "organiser": "Mitra Memorial Foundation",
+      "description": "An Indian classical violin recital by Ustad Asghar Husain (Delhi gharana), accompanied on tabla by Ustad Akhtar Hasan (Farrukhabad gharana).",
+      "details": null,
+      "date": "2026-12-22",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "C.D. Deshmukh Auditorium, India International Centre, 40 Max Mueller Marg, Lodhi Garden, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/cb2ce3fd9648.jpg",
+      "thumb": "thumbs/cb2ce3fd9648.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAIDBAUG/8QAJRAAAgEDBAEEAwAAAAAAAAAAAQIDABEhBAUSE0EVIjFhUYGh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAQD/xAAXEQEBAQEAAAAAAAAAAAAAAAABABEh/9oADAMBAAIRAxEAPwDpIYwqlxGORxk2uKtHI7+0xqq+fdWqO7K+5roxBKjFzGHKqVx5/Pir7kxXbZ27SCoB5KvEjPg0qAsA6FaPRKFPYCc4+hRS7L2elwmV2diCeTfJF8XoqHTYTHJBor646gSEjkbgYzV2h7UKylnW9rFhb+1PRIGkcMSQQG/Z+apqIxEH43wtxc0gHK1ZlfqHCIMVXHxeisESuyqSclR4+qKsnS//2Q==",
+      "source_files": [
+        "done/IMG-20261219-WA0007.jpg"
+      ],
+      "image_hashes": [
+        "cb2ce3fd96487bdfbf6ba082bb00c6ae78d7b4ed8beba17fe49d808bb2111046"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "9ce741f7a91b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Jashn-e-Adab Sahityotsav",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": null,
+      "description": "A multi-day festival of music, art, culture and literature with classical singing, poetic symposiums, classical dance, panel discussions, Sufi and folk singing, plays, baitbazi, open mic, ghazal and qawwali. Day 3 includes a commemoration of the 229th birth anniversary of Mirza Ghalib.",
+      "details": null,
+      "date": "2026-12-25",
+      "end_date": "2026-12-28",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Silver Oak Hall, India Habitat Centre (25 Dec), The Stein Auditorium, IHC (26 and 27 Dec), Amaltas, IHC (26 and 27 Dec), Mahogany Hall, IHC (26 Dec), Gulmohar Auditorium, IHC (26 and 27 Dec), Casuarina Hall, IHC (27 Dec), C. D. Deshmukh Auditorium, India International Centre (28 Dec)",
+      "registration_link": "https://www.jashneadab.org",
+      "confidence": "high",
+      "notes": "Free entry. Registration does not guarantee a seat; seating is first-come, first-served. The hall closes once it reaches full capacity. The schedule is subject to change at the last moment. Artistic Gallery: Ilmi Bazaar: Nazariya Hindustan Ka.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/fd4369b81acc.jpg",
+      "thumb": "thumbs/fd4369b81acc.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIBAwQG/8QAKBAAAQQABAUEAwAAAAAAAAAAAQACAxEEEyFBBRIxUXEyUmHRkbHB/8QAGAEAAgMAAAAAAAAAAAAAAAAAAQIAAwT/xAAZEQEBAAMBAAAAAAAAAAAAAAAAEQECEjH/2gAMAwEAAhEDEQA/AOokyYoiSGl1WAT1NdFXhpIXgiUNDjrRI0/CJSG0XFu36TtfEQNW38oQ9U4lsYkHLRFbV3QoxbhmNoj0/wBKFOau18PI5wLDptV76KXF5e2g2/KwycSmy2N5WUR2P2kbxOZpsNjvwftMzxrxl5jL9u3koWDG4+V0oJaz09j3PyhNjA9R/9k=",
+      "source_files": [
+        "done/IMG-20261219-WA0008.jpg",
+        "done/IMG-20261219-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "fd4369b81acc1e8ad894a0dc6084c17d30e4b974ad8965b0fe9d128550480f8c",
+        "885e05feab0644073cebd899be85fb97780471416dc08d0b6ff966d6f88ee72b"
+      ],
+      "source_labels": [
+        "poster",
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-19",
+      "extra_posters": [
+        {
+          "poster": "posters/885e05feab06.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAwX/xAAmEAABAwMEAgEFAAAAAAAAAAABAAIRAwRREiEiMTJBwTNCYXHR/8QAFwEBAQEBAAAAAAAAAAAAAAAAAQMAAv/EABkRAQEAAwEAAAAAAAAAAAAAAAABAhESIf/aAAwDAQACEQMRAD8A75LRRpcgzi37RhOWiRzEHuQFmPoUNZaODckxH6VGqnIgSBtJaf4to7srKuGhzdgdsDJQluyA9sdafkoRyvjfDU2Odb0O40NiAT6VFNsDO+FzaV9WZa0ojwaPeErbyoxxc3SCTJ/KULFV9Iqt78fkoUN3e1H1GktbOkZQu5D1p//Z"
+        }
+      ]
+    },
+    {
+      "id": "94422a686700",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Tribute to Late Ustad Naseer Ahmed Khan",
+      "category": "Music",
+      "collective": false,
+      "organiser": "India Habitat Centre",
+      "description": "A tribute to Late Ustad Naseer Ahmed Khan with vocal recitals by Imran Khan and Ashwani Bidlan, accompanied by tabla, harmonium and sarangi.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "The Theatre, India Habitat Centre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Day 1 of the tribute.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6e7ed80c6c95.jpg",
+      "thumb": "thumbs/6e7ed80c6c95.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAlABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAIFBgME/8QAKxAAAgICAAQCCwEAAAAAAAAAAQIAAwQRBSExQRIiBhMVIzRRVWFzkrGh/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAMBBP/EABkRAQADAQEAAAAAAAAAAAAAAAABAhESMf/aAAwDAQACEQMRAD8AhZjV3tbYoYpVpS3lBbQ565dpf4d4pxKq6z4kQeFTz6SmGdj4NL47ZVL2o770Dre+h5TrRxPh9VC1tlqPCe6k7/yTnY8X66yJlcPeHbbdftuJ5cbJx8qsvRatig6JC94mbZuUY3MAbiuSCrN759AEc/MfnGQqmvfqivcEMJvLOGcOex2fAoZmJJJXqZD2Twz6dj/oJVzqL0Z+As/Kf4ImnxsPFprK0YtaITvSgaJiBMVK7MD03uTXHVTsfyIgdQoUaAAiIgf/2Q==",
+      "source_files": [
+        "done/IMG-20261219-WA0011.jpg"
+      ],
+      "image_hashes": [
+        "6e7ed80c6c95b781667444a1fdf10e6de7a04137be97a59146c881da89ea3b8d"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "8a267b0230dd",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Taan Samraat Festival",
+      "category": "Music",
+      "collective": false,
+      "organiser": null,
+      "description": "An evening of classical music featuring tabla, sarangi, sitar, harmonium and vocal artists.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Amaltas Theater, Lodhi Road, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry from Gate Number 3. RSVP shown on the poster.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/8f5955c35bb0.jpg",
+      "thumb": "thumbs/8f5955c35bb0.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQH/xAAoEAACAgEDAgQHAAAAAAAAAAABAgMRAAQSIQVBEyIxURQyYXGBofD/xAAXAQADAQAAAAAAAAAAAAAAAAABAgMA/8QAGBEBAQEBAQAAAAAAAAAAAAAAABEBEmH/2gAMAwEAAhEDEQA/ANvo0qNo2jiLgg2Axs1/XlsRp77dzQGYWpil0lyfFOu1S52gLsX6H2us5FPqXBkTUNJCxBAJFMt0fxd5PFJ6JDpknmL35pCw22RR+wwx2mjmdGaaFAWa12txWGJuwYT1OAayUGOMtI48NjZrZV9vTm/1kkcOpgJLpCila8+42L+Xg0Dyc0tJEkbNIlhiOTuONmhjkUBl43E8EjnN2POFx6yJo18OREAFFWFUcMjbSwhjSep9zhiU0f/Z",
+      "source_files": [
+        "done/IMG-20261219-WA0012.jpg"
+      ],
+      "image_hashes": [
+        "8f5955c35bb0e6f7e4b9e305ac0a34d080c8e434432ce03c2c54cc766d29f1e7"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "9d76daaa1933",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Hundred Open Letters Book Launch",
+      "category": "Literature",
+      "collective": false,
+      "organiser": null,
+      "description": "Release of the book Hundred Open Letters by A. J. Philip, followed by a panel discussion with journalists and authors.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Gulmohar Hall, India Habitat Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/7fe06732e61e.jpg",
+      "thumb": "thumbs/7fe06732e61e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFBwL/xAAlEAACAQQBAwQDAAAAAAAAAAABAgMABBEhEgVBURQxMnFSYZH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAwL/xAAdEQACAgEFAAAAAAAAAAAAAAAAARETIQIxQUJh/9oADAMBAAIRAxEAPwC3crb2HTZEtwQLZQ3BGKk/ZpOxvkmuFDNMigFi5nYqMDO8j2prqqyx2V5IwUhkxgDBbB13qfaN6u4WIRuEkjZWWTBHxPijEZKJauuxfiuIJgSkqtxOD2wfqilLbpwiRg8cbMzZJYHPsB5/VFCkGlwMTpLLyUMvHmuAyg671wLZhKrKI0AkJ1Gvx8ZrOubfka7EjDvVqiVsGi284gj4XtzEZeROyF1nWqKzo7OSB/KKavTNh//Z",
+      "source_files": [
+        "done/IMG-20261219-WA0013.jpg"
+      ],
+      "image_hashes": [
+        "7fe06732e61e908458a0712dbdbaa24e459172737b7cb1d6637e2ba0156e21c0"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "70b776db8922",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bharatanatyam Recital by Shubhashree Roy",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Natya Vriksha",
+      "description": "A Bharatanatyam recital by Shubhashree Roy, a disciple of Guru Geeta Chandran, with nattuvangam, mridangam, vocal and violin accompaniment.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry. First come, first served seating.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a935853ed79e.jpg",
+      "thumb": "thumbs/a935853ed79e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQT/xAAjEAABBAICAAcAAAAAAAAAAAABAAIRMRIhAwQjMkFRcYGh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAGBEBAQEBAQAAAAAAAAAAAAAAAAERAhL/2gAMAwEAAhEDEQA/AIDREtma1aYiNlgEGCPVY8DEaSiByF3KHQ7chNrEBj2QrHj4cj47Rur/AFCvUOVOg04z80Vd/Z675c9r8qx2ZC5Up8x+kdRS4akIQtB//9k=",
+      "source_files": [
+        "done/IMG-20261219-WA0014.jpg"
+      ],
+      "image_hashes": [
+        "a935853ed79ea8c335399762b5af2c9584a0125e4e282ed3313bd1996258e134"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "e0a3a65b8f51",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "Aalami Mushaira",
+      "category": "Literature",
+      "collective": false,
+      "organiser": null,
+      "description": "A world mushaira held as part of the three-day International Ghalib Celebrations, with chair Amir Mehdi (Birmingham), chief guest Parvez Muzaffar (London) and compere Moien Shadab. Invited poets include Waseem Barelvi, Azhar Inayati, Nawaz Deobandi, Farhat Ehsas and Aijaz Popular Meeruthi.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": null,
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "Part of the three-day International Ghalib Celebrations, 18-20 December 2026. Venue is not shown on the visible part of the poster.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/db18f853d22f.jpg",
+      "thumb": "thumbs/db18f853d22f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMCBAUB/8QAJxAAAgEDAgUEAwAAAAAAAAAAAQIRAAMSITEEEyIyQRQkcXKRoeH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAARAVH/2gAMAwEAAhEDEQA/ANl76gDGw7ggQy+ahzcSfbufg6Gmu1xeNsgqeSVEk7TrSFa+1i9PQ2YxYkds71FM3pr37QxDKEMdrbiip5gIge4pYKA2vmihWKBZWZH9LcRllpM77fupFAlpgLDPAxAJJkTOtZzHO6MjPQ2/2p1lVDXEgYlmkfioq46/DK1x2PCuCxkwf5RVk9MAaCBRQX//2Q==",
+      "source_files": [
+        "done/IMG-20261219-WA0015.jpg"
+      ],
+      "image_hashes": [
+        "db18f853d22f1541b8c5ca1ab6170ebf699ccc9fda381284204fd5f0cb7cfe55"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "0c6680aa12f6",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "JEEVA",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Avartanam School of Dance and Delhi Tamil Sangam",
+      "description": "A production combining Bharatanatyam and theatre.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Delhi Tamil Sangam, RK Puram, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/cac4a8f8b3eb.jpg",
+      "thumb": "thumbs/cac4a8f8b3eb.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAMEAQUG/8QAJBAAAgIBAQgDAAAAAAAAAAAAAQIAEQMEBRMhIjFBUYEUMpH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/APIqObj+x2JWYnj7qP0+PTlMe+yBA3U9a9Sz4mzTh5Ne9A0W3faZtWRyHBLHvCVJpUZAS1+CPEI0xMlFSGIHibdIyrdXZm4lBFkR9ANwEtInXOygKOghG5MaBvqIQr//2Q==",
+      "source_files": [
+        "done/IMG-20261219-WA0016~2.jpg"
+      ],
+      "image_hashes": [
+        "cac4a8f8b3eb5df297f9b4e7e271c23f96f93bb70937914ebfa4b3932fc0a610"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "b511435a1457",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Mehfil of Geet and Ghazal",
+      "category": "Music",
+      "collective": false,
+      "organiser": null,
+      "description": "An evening of geet and ghazal performed by renowned singer Jitendra Jamwal ji.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Lecture Room-2, India International Centre (IIC) Annexe, 11, Max Mueller Marg, Lodhi Gardens, Lodhi Estate, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "RSVP to Dr. Rajender Dhar or Abhishek Pratap Singh.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/71b0f457309c.jpg",
+      "thumb": "thumbs/71b0f457309c.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUGAQT/xAAlEAACAQQCAQMFAAAAAAAAAAABAgMABBESBSFBIjFhE1FxoeH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAP/xAAcEQADAAEFAAAAAAAAAAAAAAAAAREDEhMhQVH/2gAMAwEAAhEDEQA/AGPFcXBx1sJbkZuXUFthsE+BTDWC4DI4SYAYK6A9VlvJLPbJI49fYdVAwCDjzWwus2TDNuR76hf3WBsyZ5DgLmO5xYxtLAQCCzDI+KKrQwUYZskeT5oo0etizh7yO4FzGpOQ5cA9Eg/2u5WWJWdiQqjJJ6xUXPdTcfdM1o309sgrjIxn27/FDc1e3rCKaUaN0wVdcj7ZFS4Qnjro7uL65ed3hmhMTH0ZXPXtRUibmQADIOB5FFDbfpVLo//Z",
+      "source_files": [
+        "done/IMG-20261219-WA0017.jpg"
+      ],
+      "image_hashes": [
+        "71b0f457309ce55a73d5fbbc0d03e43aeb5311687fef0450850c91753f6cfbb1"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "20b68fc6b1bd",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Voices from the Ruins: Kandhamal in Search of Justice",
+      "category": "Film",
+      "collective": false,
+      "organiser": "Camera Commune",
+      "description": "A documentary on the survivors of the 2008 Kandhamal violence against Christians in Orissa, told through their own voices, and their continuing struggle for justice.",
+      "details": "Camera Commune presents “New wave of fascism and the death of cinema”. The series begins with “Voices from the ruins: Kandhamal in search of justice”.\n\nAbout the film: The state of Orissa was born in 1936 as a result of the social reform movement initiated by Madhusoodhan Das, who was called `The Father of Orissa’. Madhusudhan Das was a prominent social reformist who converted himself into Christianity. Kandhamal District in Orissa is mainly inhabited by Adivasis and Dalits and among them a large population are Christians. The hate campaign against the Christians in Kandhamal started in late 1960s and sustained for several decades culminating in major violence on the minorities in 1980s,90s and 2000s. The year 2008 saw the biggest violence on the Christians in modern India, resulting in the destruction of over 350 churches, displacement of over 56,000 people, destruction of over 6,500 houses, deaths of over 93 people and abuse of over 40 women. The victims were Adivasi Christians and Dalit Christians. The survivors of Kandhamal violence are still struggling against the improper compensation, improper rehabilitation and improper justice delivery systems. The documentary film `Voice from the Ruins – Kandhamal in search of Justice’ brings out the concerns of the survivors, through their own voices as well concerned sections, analysing the historical roots of violence, the impact of violence on various sections of the communities and the struggle for justice by the survivors of Kandhamal violence.\n\nDate: 19th December 2026 (Saturday)\nTime: 5-7pm\nVenue: Mool, B-17, Basement, South Extension 2, Block B, New Delhi\n\nFree entry\n\nRegistration link: https://forms.gle/H6KAoMUZXuMSiAem8",
+      "date": "2026-12-19",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": "19:00",
+      "venue": "Mool, B-17, Basement, South Extension 2, Block B, New Delhi",
+      "registration_link": "https://forms.gle/H6KAoMUZXuMSiAem8",
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/395e0fd2ba70.jpg",
+      "thumb": "thumbs/395e0fd2ba70.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAgABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQG/8QAIhAAAgEDAwUBAAAAAAAAAAAAAAECAyEyBBEzEiJBUoGR/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDmaEd6eMXfyXcGr9MPwjTcX0bLFlRhlk7AEsmAGnTcX0aJoNKld7XGOcfZAY5ZMCZLud0AH//Z",
+      "source_files": [
+        "done/IMG_20261219_020022.jpg",
+        "done/IMG_20261219_020035.jpg"
+      ],
+      "image_hashes": [
+        "395e0fd2ba7096e6e8b7f0dedbaa645c84568de28b398e29a371fac7d46fea4c",
+        "73648476983332ace80242cebee0334db62af1349b037d7372c4a66c5a775c6c"
+      ],
+      "source_labels": [
+        "text_caption",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
     }
   ]
 }

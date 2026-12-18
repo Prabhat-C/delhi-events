@@ -15,6 +15,53 @@
       "source_files": [
         "done/WhatsApp Image 2026-12-18 at 11.16.38.jpeg"
       ]
+    },
+    {
+      "id": "94422a686700",
+      "status": "published",
+      "title": "Tribute to Late Ustad Naseer Ahmed Khan",
+      "date": "2026-12-19",
+      "confidence": "high",
+      "reasons": [
+        "no poster"
+      ],
+      "poster": "posters/6e7ed80c6c95.jpg",
+      "thumb": "thumbs/6e7ed80c6c95.jpg",
+      "source_files": [
+        "done/IMG-20261219-WA0011.jpg"
+      ]
+    },
+    {
+      "id": "e0a3a65b8f51",
+      "status": "held",
+      "title": "Aalami Mushaira",
+      "date": "2026-12-19",
+      "confidence": "low",
+      "reasons": [
+        "confidence is low",
+        "venue missing"
+      ],
+      "poster": "posters/db18f853d22f.jpg",
+      "thumb": "thumbs/db18f853d22f.jpg",
+      "source_files": [
+        "done/IMG-20261219-WA0015.jpg"
+      ]
+    },
+    {
+      "id": "20b68fc6b1bd",
+      "status": "published",
+      "title": "Voices from the Ruins: Kandhamal in Search of Justice",
+      "date": "2026-12-19",
+      "confidence": "high",
+      "reasons": [
+        "no poster"
+      ],
+      "poster": "posters/395e0fd2ba70.jpg",
+      "thumb": "thumbs/395e0fd2ba70.jpg",
+      "source_files": [
+        "done/IMG_20261219_020022.jpg",
+        "done/IMG_20261219_020035.jpg"
+      ]
     }
   ]
 }
