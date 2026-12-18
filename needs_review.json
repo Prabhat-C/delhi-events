@@ -15,22 +15,6 @@
       "source_files": [
         "done/WhatsApp Image 2026-12-18 at 11.16.38.jpeg"
       ]
-    },
-    {
-      "id": "e0a3a65b8f51",
-      "status": "held",
-      "title": "Aalami Mushaira",
-      "date": "2026-12-19",
-      "confidence": "low",
-      "reasons": [
-        "confidence is low",
-        "venue missing"
-      ],
-      "poster": "posters/db18f853d22f.jpg",
-      "thumb": "thumbs/db18f853d22f.jpg",
-      "source_files": [
-        "done/IMG-20261219-WA0015.jpg"
-      ]
     }
   ]
 }
