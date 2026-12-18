@@ -1185,11 +1185,23 @@ footer { padding: 8px 0 32px; }
           return !(last && last < today);                    // hide past events (IST)
         });
 
-        // Non-recurring events first, then all recurring events in a group at the end.
-        // Within each group: date (for recurring, the date it started), start time, title.
+        // Order: non-recurring events first, then all recurring events in a group at the end.
+        // An event that is already running counts as a today event. Within today, events that are new today come
+        // first, and events visitors have already seen at the top on earlier days go below them, the ones seen for
+        // the longest time last. "New" = it starts today, or it was added to the site today.
+        function listDay(ev) {                              // the day the card is listed under
+          var d = ev.date || "9999-12-31";
+          return ev.recurring !== true && d < today ? today : d;
+        }
+        function firstSeen(ev) {                            // first day it could be among the today events
+          var added = /^\d{4}-\d{2}-\d{2}$/.test(ev.added || "") && ev.added <= today ? ev.added : "";
+          return ev.date > added ? ev.date : added;
+        }
         events.sort(function (a, b) {
+          var da = listDay(a), db = listDay(b);
           return (a.recurring === true) - (b.recurring === true) ||
-                 (a.date || "9999-12-31").localeCompare(b.date || "9999-12-31") ||
+                 da.localeCompare(db) ||
+                 (da === today && a.recurring !== true ? firstSeen(b).localeCompare(firstSeen(a)) : 0) ||
                  (a.start_time || "").localeCompare(b.start_time || "") ||
                  (a.title || "").localeCompare(b.title || "");
         });
