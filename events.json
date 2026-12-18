@@ -13494,41 +13494,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "7985127aad03",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "Jashn-e-Adab Sahityotsava",
-      "category": "Festivals",
-      "collective": false,
-      "organiser": "Cultural Kaarva",
-      "description": "A four-day festival of music, art, culture and literature with classical singing, classical dance, poetic symposium, panel discussions, Sufi and folk singing, plays, dastangoi, open mic, book releases and ghazal and qawwali performances. Ranjan Nigam (poet) is among the featured artists, and the edition commemorates the 229th birth anniversary of Mirza Ghalib.",
-      "details": null,
-      "date": "2026-12-25",
-      "end_date": "2026-12-28",
-      "start_time": null,
-      "end_time": null,
-      "venue": "India Habitat Centre - IHC, Lodhi Road, New Delhi & IIC - New Delhi",
-      "registration_link": "https://www.jashneadab.org",
-      "confidence": "high",
-      "notes": "",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/cda3ef3711df.jpg",
-      "thumb": "thumbs/cda3ef3711df.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAMEAgUG/8QAKxAAAgEDAgMGBwAAAAAAAAAAAQIDABEhBBITIjEFFFFzscEyNEJFcXLw/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDBP/EABoRAAIDAQEAAAAAAAAAAAAAAAABAhEhEjH/2gAMAwEAAhEDEQA/AOmkeLSqjzWIc7VCpfNr+1EEsMibi8fNkC1iKxni7zBGqqkpQg2YkWxa9JRX0a7zFDDEvxNc4F/xRpUPo6XhhyBY2wcUUiR0kbixyK6ScykeH8KKk4Js0RWFUcxkCgGRAoA6CzYqHtfXLDDLplDSTCMOT4Zx6UnTfLQ+WK1/3zWeUnpVmjL4XQSldPGrbSQDkdDck+9FRRfV+xooDdyP/9k=",
-      "source_files": [
-        "done/IMG-20261216-WA0022.jpg"
-      ],
-      "image_hashes": [
-        "cda3ef3711df83fa2ba9bd9704e0f706d8d95d2a659ec41ba9f5fe7f28c1a927"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-16"
-    },
-    {
       "id": "1727301f6ebc",
       "status": "published",
       "grouping_uncertain": false,
