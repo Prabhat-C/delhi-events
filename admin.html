@@ -1529,7 +1529,7 @@ function waCollectiveLines(ev, day, now) {
 function waItem(ev, n, day, now) {
   if (ev.collective) {
     const sub = waCollectiveLines(ev, day, now);
-    if (sub) return `*${n}. ${waClean(ev.venue) || waClean(ev.title) || 'Untitled event'}*\n` + sub.join('\n');
+    if (sub) return `*${n}. ${waClean(String(ev.venue || '').replace(/\s*\([^)]*\)/g, '')) || waClean(ev.title) || 'Untitled event'}*\n` + sub.join('\n');
   }
   const bits = [];
   if (waCat(ev)) bits.push(waCat(ev));
@@ -1576,7 +1576,7 @@ function buildWa() {
       `• *${waClean(e.title) || 'Untitled event'}*: ${waClean(e.recurrence)}${e.venue ? ' · ' + waClean(e.venue) : ''}`).join('\n'));
   }
   const foot = [];
-  if (site) foot.push('For all upcoming events, check our website: ' + site);
+  if (site) foot.push('Note: some events need passes or registration, so check details in the group or on our website: ' + site);
   if (group) foot.push('Join us on WhatsApp: ' + group);
   if (foot.length) out.push(foot.join('\n'));
   return out.join('\n\n');
