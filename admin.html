@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Events admin</title>
+<link rel="manifest" href="admin.webmanifest">
+<meta name="theme-color" content="#2f5d50">
+<link rel="icon" href="admin-icon-192.png">
 <style>
   :root {
     --bg: #f6f5f2; --card: #ffffff; --ink: #1d1d1b; --muted: #6b6a65; --line: #e3e1db;
@@ -111,9 +114,12 @@
   .rv .extra { font-size: 12px; color: var(--muted); word-break: break-all; }
 
   /* Editor */
-  dialog { border: 0; border-radius: 14px; padding: 0; width: min(760px, 100vw - 16px); max-height: calc(100vh - 16px); }
+  dialog { border: 0; border-radius: 14px; padding: 0; width: min(760px, 100vw - 16px); max-height: calc(100vh - 16px); max-height: calc(100dvh - 16px); }
   dialog::backdrop { background: rgba(0,0,0,.45); }
-  .dlg { display: flex; flex-direction: column; max-height: calc(100vh - 16px); }
+  .dlg { display: flex; flex-direction: column; max-height: calc(100vh - 16px); max-height: calc(100dvh - 16px); }
+  .dlg-head, .dlg-foot { flex: none; }
+  /* Phones: the review tick box gets its own line, so Delete and Save always share the bottom row. */
+  @media (max-width: 560px) { #e-resolve-wrap { order: -1; flex-basis: 100%; } .dlg-foot { padding: 10px 16px; } }
   .dlg-head { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--line); }
   .dlg-head h3 { margin: 0; font-size: 16px; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .dlg-body { overflow: auto; padding: 4px 16px 16px; }
@@ -198,6 +204,9 @@
       <span class="muted">or tap to choose images</span>
     </label>
     <input type="file" id="file-in" accept="image/*" multiple hidden>
+    <p class="muted small" id="share-tip">On an Android phone, you can skip this picker: install this page as an app
+      (Chrome menu ⋮, then "Add to Home screen" or "Install app"). Then select screenshots in Gallery or WhatsApp,
+      tap Share and choose <b>Events admin</b>. Images you add are kept on this phone until they are uploaded.</p>
     <div class="grid" id="pending"></div>
     <div class="actions" id="pending-actions" hidden>
       <button class="btn primary" id="btn-upload">Upload</button>
@@ -797,7 +806,50 @@ $('#s-save').addEventListener('click', () => withBusy(async () => {
 }));
 
 /* ---------------- Upload ---------------- */
-let pending = [];
+let pending = [];   // { file, url, key (IndexedDB key once saved), saved (promise) }
+
+/* Chosen images are also kept in the browser's storage (IndexedDB), so they survive Chrome reloading the tab
+   while the photo picker is open. Screenshots shared from other apps arrive here too (see admin-sw.js).
+   If the storage is unavailable (e.g. some private windows), the page still works, just without this safety net. */
+const PDB = {
+  open() {
+    if (!this._p) this._p = new Promise((resolve, reject) => {
+      const r = indexedDB.open('events-admin', 1);
+      r.onupgradeneeded = () => r.result.createObjectStore('pending', { keyPath: 'key', autoIncrement: true });
+      r.onsuccess = () => resolve(r.result);
+      r.onerror = () => reject(r.error);
+    });
+    return this._p;
+  },
+  async tx(mode, fn) {
+    const db = await this.open();
+    return new Promise((resolve, reject) => {
+      const t = db.transaction('pending', mode);
+      const req = fn(t.objectStore('pending'));
+      t.oncomplete = () => resolve(req ? req.result : undefined);
+      t.onerror = () => reject(t.error); t.onabort = () => reject(t.error);
+    });
+  },
+  add: f => PDB.tx('readwrite', st => st.add({ blob: f, name: f.name, type: f.type, size: f.size, lastModified: f.lastModified })),
+  all: () => PDB.tx('readonly', st => st.getAll()),
+  del: keys => PDB.tx('readwrite', st => { keys.forEach(k => st.delete(k)); return null; })
+};
+function forgetPending(items) {
+  items.forEach(p => {
+    URL.revokeObjectURL(p.url);
+    Promise.resolve(p.saved).then(() => { if (p.key != null) PDB.del([p.key]).catch(() => {}); });
+  });
+}
+async function loadSavedPending() {
+  let recs = [];
+  try { recs = await PDB.all(); } catch (e) { return; }
+  for (const r of recs) {
+    const file = new File([r.blob], r.name || 'image.jpg', { type: r.type || r.blob.type || '', lastModified: r.lastModified || Date.now() });
+    if (pending.some(p => p.key === r.key || (p.file.name === file.name && p.file.size === file.size))) continue;
+    pending.push({ file, url: URL.createObjectURL(file), key: r.key, saved: null });
+  }
+  renderPending();
+}
 const drop = $('#drop'), fileIn = $('#file-in');
 // Tapping the box opens the picker through the <label>; Enter/Space does the same from the keyboard.
 drop.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fileIn.click(); } });
@@ -832,7 +884,9 @@ function addFiles(list) {
     // files that clearly say they are something else.
     if (f.type && !f.type.startsWith('image/')) { skipped++; continue; }
     if (pending.some(p => p.file.name === f.name && p.file.size === f.size)) continue;
-    pending.push({ file: f, url: URL.createObjectURL(f) });
+    const item = { file: f, url: URL.createObjectURL(f), key: null, saved: null };
+    try { item.saved = PDB.add(f).then(k => { item.key = k; }, () => {}); } catch (e) { /* no storage: keep in memory only */ }
+    pending.push(item);
   }
   if (skipped) toast(`${skipped} file(s) skipped because they are not images.`, true);
   renderPending();
@@ -848,9 +902,9 @@ function renderPendingActions() {
 }
 $('#pending').addEventListener('click', e => {
   const b = e.target.closest('[data-unpend]'); if (!b) return;
-  const [p] = pending.splice(+b.dataset.unpend, 1); URL.revokeObjectURL(p.url); renderPending();
+  forgetPending(pending.splice(+b.dataset.unpend, 1)); renderPending();
 });
-$('#btn-clear').addEventListener('click', () => { pending.forEach(p => URL.revokeObjectURL(p.url)); pending = []; renderPending(); });
+$('#btn-clear').addEventListener('click', () => { forgetPending(pending); pending = []; renderPending(); });
 
 function inboxName(file, used) {
   let name = file.name.replace(/[\\/]/g, '_');
@@ -870,7 +924,7 @@ $('#btn-upload').addEventListener('click', () => withBusy(async () => {
   const n = batch.length;
   const commit = await commitChange(`Add ${n} screenshot${n > 1 ? 's' : ''} from admin page`, async () => ({ blobs }),
     (i, total) => setStatus(`Uploading image ${i} of ${total}…`, 'busy'));
-  batch.forEach(p => URL.revokeObjectURL(p.url));
+  forgetPending(batch);
   pending = pending.filter(p => !batch.includes(p)); renderPending();
   toast(`Uploaded ${n} image${n > 1 ? 's' : ''}.`);
   await reload();
@@ -1462,7 +1516,11 @@ function t12(t) {
   return h + (m[2] === '00' ? '' : ':' + m[2]) + ' ' + ap;
 }
 // Strip WhatsApp formatting characters so a title can't break the bold text.
-const waClean = s => String(s || '').replace(/[*_~`]/g, '').replace(/\s+/g, ' ').trim();
+// Indian PIN codes (6 digits, sometimes "110 003" or "PIN: 110003") are dropped, along with the dash or comma left behind.
+const WA_PIN = /(?:\bpin\s*(?:code)?\s*[:\-–]?\s*)?\b[1-9]\d{2}\s?\d{3}\b/gi;
+const waClean = s => String(s || '').replace(/[*_~`]/g, '').replace(WA_PIN, '')
+  .replace(/\s*[-–]\s*(?=[,)]|$)/g, '').replace(/\(\s*\)/g, '').replace(/\s+,/g, ',').replace(/,\s*(?=,|$)/g, '')
+  .replace(/\s+/g, ' ').trim();
 const waOnDay = (ev, d) => ev.status === 'published' && !isRecurring(ev) && !!ev.date && ev.date <= d && (ev.end_date || ev.date) >= d;
 // Current time in Delhi as "HH:MM", to compare with event times.
 function nowTimeIST() {
@@ -1478,7 +1536,16 @@ function waOver(ev, now) {
   const t = en || st;
   return !!t && t <= now;
 }
-const waSort = (a, b) => (a.start_time || '99').localeCompare(b.start_time || '99') || (a.title || '').localeCompare(b.title || '');
+// Same order as the website (index.html): events that are new on `day` first (they start that day, or were added that
+// day), then events already running, the longest-running last. Within each group: start time, then title.
+function waSort(day) {
+  const firstSeen = ev => {
+    const added = /^\d{4}-\d{2}-\d{2}$/.test(ev.added || '') && ev.added <= day ? ev.added : '';
+    return ev.date > added ? ev.date : added;
+  };
+  return (a, b) => firstSeen(b).localeCompare(firstSeen(a)) ||
+    (a.start_time || '').localeCompare(b.start_time || '') || (a.title || '').localeCompare(b.title || '');
+}
 
 // Category as a single word, e.g. "Talk", "Theatre", "Music".
 const WA_CAT = { Talks: 'Talk', Festivals: 'Festival' };
@@ -1526,24 +1593,96 @@ function waCollectiveLines(ev, day, now) {
   return parsed ? out : null;
 }
 
-function waItem(ev, n, day, now) {
+/* ---- Shorter venue names for the message ----
+   Well-known places keep only the room (if there is one) and a short name: "Quadrangle Garden, India International Centre".
+   Everything else loses its PIN code and "New Delhi" / "Delhi". Other NCR cities (Gurugram, Noida ...) stay, because they tell people it is not in Delhi. */
+const WA_PLACES = [
+  { re: /india\s+international\s+cent(?:re|er)|\bIIC\b/i, name: 'India International Centre' },
+  { re: /national\s+school\s+of\s+dram\w*|\bNSD\b/i, name: 'NSD' },
+  { re: /instituto\s+cervantes/i, name: 'Instituto Cervantes' }
+];
+const WA_TRIVENI_HALL = /triveni\s+(?:auditorium|amphitheat(?:re|er)|gallery|art\s+gallery|tea\s+house|terrace)|shridharani\s+gallery/gi;
+const WA_REGION = /^(?:new\s+delhi|delhi|delhi\s*-?\s*ncr|ncr|india|haryana|uttar\s+pradesh)$/i;
+const WA_ADDRESSY = /^\d|\b(?:marg|road|rd|street|lane|nagar|colony|estate|sector|block|enclave)\b/i;
+function waSplit(s) {   // split on commas that are not inside brackets
+  const out = []; let depth = 0, cur = '';
+  for (const ch of s) {
+    if (ch === '(') depth++; else if (ch === ')') depth = Math.max(0, depth - 1);
+    if (ch === ',' && !depth) { out.push(cur); cur = ''; } else cur += ch;
+  }
+  out.push(cur);
+  return out.map(x => x.trim()).filter(Boolean);
+}
+function waVenue(v) {
+  const s = waClean(v);
+  if (!s) return '';
+  // A festival that lists a day next to each venue, e.g. "The Theatre (23 Dec), Stein Auditorium (24 Dec)": only tidy it.
+  if (!/\(\s*\d{1,2}\s+[A-Za-z]{3}/.test(s)) {
+    if (/triveni/i.test(s)) {
+      const halls = [...new Set((s.match(WA_TRIVENI_HALL) || []).map(x => x.replace(/\s+/g, ' ').toLowerCase().replace(/\b\w/g, c => c.toUpperCase())))];
+      return halls.length === 1 ? halls[0] : 'Triveni Kala Sangam';
+    }
+    const parts = waSplit(s);
+    for (const pl of WA_PLACES) {
+      const i = parts.findIndex(p => pl.re.test(p));
+      if (i < 0) continue;
+      const rooms = parts.slice(0, i).filter(p => !WA_ADDRESSY.test(p) && !WA_REGION.test(p));
+      const same = parts[i].replace(/\([^)]*\)/g, '').replace(pl.re, '').replace(/^[\s\-–:,]+|[\s\-–:,]+$/g, '');
+      if (same && !/^(?:the|at|in)$/i.test(same) && !WA_ADDRESSY.test(same)) rooms.push(same);
+      const inside = (parts[i].match(/\(([^)]*)\)/) || [])[1];
+      if (inside && !pl.re.test(inside)) rooms.push(inside.trim());
+      return [...rooms, pl.name].join(', ');
+    }
+  }
+  const kept = waSplit(s).map(p => p.replace(/\s+new\s+delhi$/i, '')).filter(p => p && !WA_REGION.test(p));
+  return kept.join(', ') || s;
+}
+
+function waItem(ev, n, day, now, showCat = true) {
   if (ev.collective) {
     const sub = waCollectiveLines(ev, day, now);
-    if (sub) return `*${n}. ${waClean(String(ev.venue || '').replace(/\s*\([^)]*\)/g, '')) || waClean(ev.title) || 'Untitled event'}*\n` + sub.join('\n');
+    if (sub) return `*${n}. ${waVenue(String(ev.venue || '').replace(/\s*\([^)]*\)/g, '')) || waClean(ev.title) || 'Untitled event'}*\n` + sub.join('\n');
   }
   const bits = [];
-  if (waCat(ev)) bits.push(waCat(ev));
+  if (showCat && waCat(ev)) bits.push(waCat(ev));
   if (ev.start_time) bits.push(t12(ev.start_time) + (ev.end_time ? ' to ' + t12(ev.end_time) : ''));
-  if (ev.venue) bits.push(waClean(ev.venue));
+  if (waVenue(ev.venue)) bits.push(waVenue(ev.venue));
   const lines = [`*${n}. ${waClean(ev.title) || 'Untitled event'}*`];
   if (bits.length) lines.push(bits.join(' · '));
   return lines.join('\n');
 }
+/* One day's list, grouped: the three categories with the most events that day each get a heading
+   ("*Music events*") and no category word on their events. Everything else goes under "*Other events*",
+   with the category word kept, same categories together, the biggest first. Collective cards (venue
+   programmes such as Triveni This Week) mix several kinds, so they always go under Other events, last.
+   Ties go to the category whose first event comes first in the usual order. Numbers run on across groups. */
+const WA_HEAD = { Talks: 'Talks', Festivals: 'Festivals' };
+const waHead = c => (WA_HEAD[c] || c + ' events').toUpperCase();
+function waGrouped(arr, day, now) {
+  const byCat = new Map();
+  for (const e of arr) {
+    const c = !e.collective && CATEGORIES.includes(e.category) ? e.category : '';
+    if (c) { if (!byCat.has(c)) byCat.set(c, []); byCat.get(c).push(e); }
+  }
+  const ranked = [...byCat.entries()].sort((a, b) => b[1].length - a[1].length);   // stable: ties keep first-seen order
+  const top = ranked.slice(0, 3), rest = ranked.slice(3);
+  const loose = arr.filter(e => !e.collective && !CATEGORIES.includes(e.category));
+  const coll = arr.filter(e => e.collective);
+  let n = 0;
+  const out = top.map(([c, evs]) => `*${waHead(c)}*\n\n` + evs.map(e => waItem(e, ++n, day, now, false)).join('\n\n'));
+  const other = [...rest.flatMap(([, evs]) => evs), ...loose, ...coll];
+  if (other.length) {
+    const body = other.map(e => waItem(e, ++n, day, now, true)).join('\n\n');
+    out.push(top.length ? '*OTHER EVENTS*\n\n' + body : body);
+  }
+  return out.join('\n\n');
+}
+
 // Events on a day, minus finished ones today, minus collective cards with nothing left that day.
 function waDay(day, now) {
   return state.events.filter(e => waOnDay(e, day) && !(now && waOver(e, now)))
     .filter(e => !e.collective || (waCollectiveLines(e, day, now) || [1]).length)
-    .sort(waSort);
+    .sort(waSort(day));
 }
 
 function buildWa() {
@@ -1555,13 +1694,13 @@ function buildWa() {
   const rec = $('#wa-rec').checked
     ? state.events.filter(e => e.status === 'published' && isRecurring(e)).sort((a, b) => (a.title || '').localeCompare(b.title || '')) : [];
   const site = $('#wa-site').value.trim(), group = $('#wa-group').value.trim();
-  const list = (arr, day) => arr.map((e, i) => waItem(e, i + 1, day, day === today ? now : null)).join('\n\n');
+  const list = (arr, day) => waGrouped(arr, day, day === today ? now : null);
   const out = [];
 
   if (mode === 'both') {
     out.push("Hi everyone! Here's a quick reminder of what's coming up.");
-    out.push(`*TODAY, ${dayLabel(today)}*\n\n` + (tList.length ? list(tList, today) : '_Nothing listed_'));
-    out.push(`*TOMORROW, ${dayLabel(tom)}*\n\n` + (mList.length ? list(mList, tom) : '_Nothing listed_'));
+    out.push(`*——— TODAY, ${dayLabel(today)} ———*\n\n` + (tList.length ? list(tList, today) : '_Nothing listed_'));
+    out.push(`*——— TOMORROW, ${dayLabel(tom)} ———*\n\n` + (mList.length ? list(mList, tom) : '_Nothing listed_'));
   } else {
     const day = mode === 'today' ? today : tom, arr = mode === 'today' ? tList : mList;
     if (arr.length) {
@@ -1573,7 +1712,7 @@ function buildWa() {
   }
   if (rec.length) {
     out.push('*Regular events* (check the poster for exact dates)\n' + rec.map(e =>
-      `• *${waClean(e.title) || 'Untitled event'}*: ${waClean(e.recurrence)}${e.venue ? ' · ' + waClean(e.venue) : ''}`).join('\n'));
+      `• *${waClean(e.title) || 'Untitled event'}*: ${waClean(e.recurrence)}${waVenue(e.venue) ? ' · ' + waVenue(e.venue) : ''}`).join('\n'));
   }
   const foot = [];
   if (site) foot.push('Note: some events need passes or registration, so check details in the group or on our website: ' + site);
@@ -1610,6 +1749,17 @@ $('#wa-open').addEventListener('click', () => {
   window.open('https://wa.me/?text=' + encodeURIComponent($('#wa-text').value), '_blank', 'noopener');
 });
 
+/* ---------------- Phone back button ----------------
+   Opening a window (edit, merge, WhatsApp) adds a history step, so the phone's back button closes the window
+   and returns to the list you came from, instead of leaving the admin page. */
+document.querySelectorAll('dialog').forEach(d => {
+  if (typeof d.showModal !== 'function') return;
+  const show = d.showModal.bind(d);
+  d.showModal = () => { show(); try { history.pushState({ dlg: d.id }, ''); } catch (e) { /* ignore */ } };
+  d.addEventListener('close', () => { if (history.state && history.state.dlg === d.id) history.back(); });
+});
+window.addEventListener('popstate', () => document.querySelectorAll('dialog[open]').forEach(d => d.close()));
+
 /* ---------------- Start ---------------- */
 async function start() {
   if (!cfg.token || !cfg.owner || !cfg.repo) { fillSettings(); showTab('settings'); return; }
@@ -1628,9 +1778,21 @@ try {
   const t = +sessionStorage.getItem(PICK_KEY);
   sessionStorage.removeItem(PICK_KEY);
   if (t && Date.now() - t < 15 * 60 * 1000) {
-    toast('Chrome reloaded this page while you were choosing images, so they were lost. Please choose them again.', true);
+    toast('Chrome reloaded this page while the picker was open, so the images picked that time were lost. Images you added before are still here. Sharing from Gallery avoids this (see the tip on the Upload tab).', true);
   }
 } catch (e) { /* ignore */ }
+// Images that arrived by sharing (admin-sw.js stored them), or that were added before a reload.
+loadSavedPending().then(() => {
+  const shared = new URLSearchParams(location.search).get('shared');
+  if (shared == null) return;
+  history.replaceState(history.state, '', location.pathname);
+  if (shared === 'error') toast('The shared images could not be received. Please try again.', true);
+  else toast(`${shared} image${shared === '1' ? '' : 's'} received. Check them, then tap Upload.`);
+});
+// The service worker only serves the admin page (scope "admin"), never the public site.
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  navigator.serviceWorker.register('admin-sw.js', { scope: 'admin' }).catch(e => console.warn('Service worker not registered', e));
+}
 withBusy(start);
 </script>
 </body>
