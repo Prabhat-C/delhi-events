@@ -14561,6 +14561,76 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-19"
+    },
+    {
+      "id": "8c96421120fd",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Tarhi Mushaira (तरही मुशायरा)",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Ghalib Academy",
+      "description": "A Tarhi mushaira organised by Ghalib Academy, honouring Amir Khusro, with a list of poets including Dr G R Kanwal as chair and Shafi Ayyub as nizamat.",
+      "details": null,
+      "date": "2026-12-21",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Ghalib Academy, Basti Hazrat Nizamuddin, New Delhi-110013",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c92645f01158.jpg",
+      "thumb": "thumbs/c92645f01158.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAdABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAIDAQQF/8QAIxAAAgEEAQQDAQAAAAAAAAAAAQIRAAMSIUEEEyJhFDFRkf/EABYBAQEBAAAAAAAAAAAAAAAAAAEAAv/EABYRAQEBAAAAAAAAAAAAAAAAAAABEf/aAAwDAQACEQMRAD8A7vyQOrvWVBLIgY7n79U9u8zXApmOfGKGv7ZfEHLEET9SB/ah32tgkYSV2pmJifz2K1obHTX+6rm41tSHIADce6KpaUFZa2gM7gTRTAa5jg2YJWNxUemxkxOWyTxurMo2eaRFJkO2QO/yoq0VgCBRUH//2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-19 at 11.43.58 PM.png"
+      ],
+      "image_hashes": [
+        "c92645f01158244a0722df084f2c78cae641111ecf435cc38c4eed8379bfb27b"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "3b7f65837bac",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Jingle all the way",
+      "category": "Music",
+      "collective": false,
+      "organiser": "Austrian Cultural Forum New Delhi",
+      "description": "A Christmas concert by the Mozart Choir of the Austrian Cultural Forum New Delhi.",
+      "details": null,
+      "date": "2026-12-24",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Triveni Amphitheatre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free event.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/3601b0548364.jpg",
+      "thumb": "thumbs/3601b0548364.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAUDBAYBAv/EACgQAAECBAMIAwAAAAAAAAAAAAEAAgMEERITITEFIjJBYXFygTM1wf/EABYBAQEBAAAAAAAAAAAAAAAAAAMCAf/EABwRAAIDAAMBAAAAAAAAAAAAAAABAhEhA0FRof/aAAwDAQACEQMRAD8Achr7SDiDoHDNenlwaX2xHYYqAXgXe1Pa2vAl+2ZkS8tYGtN2ouAIFeQ5oylV6LZyfgY5dbMNLxc5pFaHpmhUok8GuoIZpSu8hHr6HuCxT+Gpmplksw5gxDwtP70WX2jPRZqLbGEM4bssPSnfVXpz7eP4NSZ/yu8iqT1oKcUuNS9s5RzciKekKZ2o7IW2C40z/9k=",
+      "source_files": [
+        "done/Screenshot 2026-12-19 at 11.51.11 PM.png"
+      ],
+      "image_hashes": [
+        "3601b054836453bcfd9441c8c23ec2a3f2ea57d3b5b4bdaf62c192facf97678d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-19"
     }
   ]
 }
