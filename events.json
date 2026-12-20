@@ -11110,43 +11110,6 @@
       "added": "2026-12-09"
     },
     {
-      "id": "7c0bc7d5954c",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "Hindustani Rang-o-Utsav",
-      "category": "Festivals",
-      "organiser": "Urdu Academy, Delhi",
-      "description": "A five-day cultural festival with ghazal, qawwali, Sufi music, Urdu drama and poetry competitions, along with exhibitions, calligraphy, books and souvenir stalls. Each day's programme is listed on the poster.",
-      "details": null,
-      "date": "2026-12-16",
-      "end_date": "2026-12-20",
-      "start_time": "12:00",
-      "end_time": "21:30",
-      "venue": "Sunder Nursery, Basti Hazrat, Nizamuddin, New Delhi-110013",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "Free entry for all. Performances run daily from 12:00 noon to 9:30 pm, with a different lineup each day.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/4de565f0e0e8.jpg",
-      "thumb": "thumbs/4de565f0e0e8.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECAwX/xAAkEAACAgECBgMBAAAAAAAAAAABAgADERIhBBQxQaHhEyIykf/EABYBAQEBAAAAAAAAAAAAAAAAAAMBAv/EABoRAAMAAwEAAAAAAAAAAAAAAAABAhEhMXH/2gAMAwEAAhEDEQA/AOyUrXhhWlVioQPyyjBHbrLqwy2oWb9hZ7lOXICCpK1IbSCxztIWi0lATVpJORg9IM6XBH6aOvDuQxRWyM5YBvMTJuCS3S2Am3RW9RBa2bRql4avPx2jS2dJXf8AklLQzKCli7k5KnA8REWW8EcopzWn6pS5C7ZKkZiIgVTyVSj/2Q==",
-      "source_files": [
-        "done/IMG-20261209-WA0005.jpg",
-        "done/IMG-20261216-WA0000.jpg"
-      ],
-      "image_hashes": [
-        "4de565f0e0e83e5b943c68774f1ad0c88b8b48ae778aaf2dfb04af2fe805c740",
-        "d0130b5c2f1a9e9529f0a00fb43f576547e429478759c39cd6ec5bb9555673cc"
-      ],
-      "source_labels": [
-        "poster",
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-09"
-    },
-    {
       "id": "622891eb3da8",
       "status": "published",
       "grouping_uncertain": false,
