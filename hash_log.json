@@ -4415,5 +4415,89 @@
     "event_id": "3b7f65837bac",
     "title": "Jingle all the way",
     "processed": "2026-12-19"
+  },
+  "24079293cf6cf503493697853c98c9327d321004ecc82f3f112ea3cdb708e30b": {
+    "file": "IMG-20261215-WA0006.jpg",
+    "outcome": "published",
+    "event_id": "9e88a8ccfef2",
+    "title": "Under the Open Sky",
+    "processed": "2026-12-20"
+  },
+  "087ffabc705438c1465e94eaed00c365a734ec869b8c7ca73feb262d5fee3b50": {
+    "file": "IMG-20261220-WA0001.jpg",
+    "outcome": "published",
+    "event_id": "7dd62d41fcfe",
+    "title": "Christmas Event",
+    "processed": "2026-12-20"
+  },
+  "a750ea47abb62a978285991b8ac21d5eaf78e8d8be583cc683f4d1fc3ca0b04d": {
+    "file": "IMG-20261220-WA0002.jpg",
+    "outcome": "published",
+    "event_id": "0ec1bff7b73d",
+    "title": "Ek Bharat Anek Bol Literary Festival",
+    "processed": "2026-12-20"
+  },
+  "4868c2ce3414360be6bc6302fe98c914fe07b872f75703efc39a417c08a3f233": {
+    "file": "IMG-20261220-WA0004.jpg",
+    "outcome": "published",
+    "event_id": "4302fb6fc7c5",
+    "title": "Amritsar Aa Gaya",
+    "processed": "2026-12-20"
+  },
+  "8be7edf8b03307a3259826ddb78f9117a68094ca57252d9ed643149f18cd07d8": {
+    "file": "IMG-20261220-WA0005.jpg",
+    "outcome": "held",
+    "event_id": "69c0b542e165",
+    "title": "Hindustani Rang-o-Utsav",
+    "processed": "2026-12-20"
+  },
+  "7f7bcbb14a34b337b2766d6843b77cf7067da24d40e5d040161c8d00dd470d08": {
+    "file": "IMG-20261220-WA0006.jpg",
+    "outcome": "published",
+    "event_id": "99ea4bfb7282",
+    "title": "Deeksha 2026: Odissi Dance Evening",
+    "processed": "2026-12-20"
+  },
+  "27ce1f4d1cba96dde2f28eb6129c9bfefc2fa3a7293e2f890504ca201d7b4a74": {
+    "file": "IMG-20261220-WA0007.jpg",
+    "outcome": "published",
+    "event_id": "e168eb4be5a0",
+    "title": "6th Lecture of the Rahi Masoom Reza Centenary Celebrations",
+    "processed": "2026-12-20"
+  },
+  "9ca5bb42d22755437e6260975a6c4a0e60ec17739d77394c04f29cefba9d4e97": {
+    "file": "IMG-20261220-WA0008.jpg",
+    "outcome": "published",
+    "event_id": "19e312924a33",
+    "title": "Tribute to Late Ustad Naseer Ahmed Khan: Day 2",
+    "processed": "2026-12-20"
+  },
+  "b9ed209fafe0ac6c2b10fa973b515e4d1984621a1d7087b5aaf962f1bbb66395": {
+    "file": "IMG-20261220-WA0009.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "8c16034363dd",
+    "title": "Ek Baithak aisi bhi: Sur-o-Sukhan",
+    "processed": "2026-12-20"
+  },
+  "b792ead40bdfed929f6630e9938178511782bc9ede193ca79d26dc156d9f2893": {
+    "file": "IMG-20261220-WA0010.jpg",
+    "outcome": "published",
+    "event_id": "0868d310cef2",
+    "title": "Charvaha Geet: Shilpa Mudbi & Kalburgi Kala Mandali",
+    "processed": "2026-12-20"
+  },
+  "5a149d86c27c92b1f06d7cf4d7a2b174901de4d1edd840455bb2ab64bb6da091": {
+    "file": "IMG-20261220-WA0014.jpg",
+    "outcome": "published",
+    "event_id": "d821de09e626",
+    "title": "अलख राष्ट्रीय कवि सम्मेलन",
+    "processed": "2026-12-20"
+  },
+  "16180bfc5e2a4ed53129c15dfb404d0c98b5d876b63fbaf6616056adb952e191": {
+    "file": "IMG-20261220-WA0015.jpg",
+    "outcome": "expired",
+    "event_id": null,
+    "title": "Shamiyana: A Canopy of Memory, Melody and Motion",
+    "processed": "2026-12-20"
   }
 }

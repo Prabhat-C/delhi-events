@@ -10483,12 +10483,15 @@
       "thumb": "thumbs/037f64c0d4ed.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAECAwQF/8QAJhAAAgEEAQMDBQAAAAAAAAAAAQIDABESIQQiMUEFE3EUQlFygf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAGBEBAAMBAAAAAAAAAAAAAAAAAAEREiH/2gAMAwEAAhEDEQA/AOKpXkTHJlCqBbM3NRL5LtUW3a5IrV6fxo2iWaRYnjy9vFj1Fj21+KcnFjjeRGcTPa6HPSnereRU6qaVm+sX1GKrtX1sk23RVU6KsptZR86/lFVmE3Kzjt1ZBjv7QCRV7uCLK5ue9lN6hyRjFxyvSSNkeaU/S8WOroCbeaQivDkmUMskePYZuAbfBop8nvH+goo6eP/Z",
       "source_files": [
-        "done/Screenshot 2026-12-07 at 4.18.47 AM.png"
+        "done/Screenshot 2026-12-07 at 4.18.47 AM.png",
+        "done/IMG-20261220-WA0009.jpg"
       ],
       "image_hashes": [
-        "037f64c0d4ed66a864b837e4d4a9817070cc818fae1176c7a2e271306f0a4fcd"
+        "037f64c0d4ed66a864b837e4d4a9817070cc818fae1176c7a2e271306f0a4fcd",
+        "b9ed209fafe0ac6c2b10fa973b515e4d1984621a1d7087b5aaf962f1bbb66395"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -13926,7 +13929,7 @@
       "category": "Literature",
       "collective": false,
       "organiser": "Anjuman Taraqqi Urdu (Hind)",
-      "description": "A lecture on how to translate and how not to translate Rahi Masoom Reza, with Professor Harish Narang and a panel of speakers.",
+      "description": "A lecture on how to translate and how not to translate Rahi Masoom Reza, with Professor Harish Narang, chaired by Professor Raghuvansh Mani.",
       "details": null,
       "date": "2026-12-20",
       "end_date": null,
@@ -13942,12 +13945,15 @@
       "thumb": "thumbs/1e42ad85b56e.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGgABAAMAAwAAAAAAAAAAAAAAAAEDBAIFBv/EAB8QAAEEAwEAAwAAAAAAAAAAAAEAAgMREiExQSJRgf/EABcBAQEBAQAAAAAAAAAAAAAAAAIBAAP/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/APTSvblFFRBc0nIDQpcI/XWfj5V2s00mLwQTwWrWyNOILQD+LnpYukLXEEAbH0ih5qtAa4EWJ1sMhc23AE8UskOY0DXLREYtaXSuNaHEREkf/9k=",
       "source_files": [
-        "done/IMG-20261218-WA0005.jpg"
+        "done/IMG-20261218-WA0005.jpg",
+        "done/IMG-20261220-WA0007.jpg"
       ],
       "image_hashes": [
-        "1e42ad85b56e415c6076dc0105e22541c6212b055dbca514cce89e20ecf75e8f"
+        "1e42ad85b56e415c6076dc0105e22541c6212b055dbca514cce89e20ecf75e8f",
+        "27ce1f4d1cba96dde2f28eb6129c9bfefc2fa3a7293e2f890504ca201d7b4a74"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -14594,6 +14600,321 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-19"
+    },
+    {
+      "id": "9e88a8ccfef2",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Under the Open Sky",
+      "category": "Film",
+      "collective": false,
+      "organiser": null,
+      "description": "A 2025 film directed by Sonum Sumaria, in Kutchi, Sindhi and Gujarati with English subtitles, running 90 minutes.",
+      "details": null,
+      "date": "2026-12-20",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "India International Centre, Annexe Lecture Room I, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/24079293cf6c.jpg",
+      "thumb": "thumbs/24079293cf6c.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAEDBAUGAv/EACYQAAICAgEDAgcAAAAAAAAAAAECABEDBDEFEhMychQhIjRRYdH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwT/xAAYEQEBAQEBAAAAAAAAAAAAAAABABECEv/aAAwDAQACEQMRAD8Az2HGjX5GZPxS3ckNr67C/iKNceOpb9N1cj6mF0yAdy8dtxchdbDZRftmj1rhDMNSzZBHIqEk9R+5HtEJSNbaPV8evpYMS5EVk9QKk3+ow+3jLMxdRbEjn+SnnR9MBwCpJ6UxnNxxlyhhR+mvlCNwijf/2Q==",
+      "source_files": [
+        "done/IMG-20261215-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "24079293cf6cf503493697853c98c9327d321004ecc82f3f112ea3cdb708e30b"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "7dd62d41fcfe",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Christmas Event",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "New Gramophone House",
+      "description": "A Christmas celebration at New Gramophone House with a vinyl launch, music session, vinyl painting session, discounts on select titles, and snacks and refreshments.",
+      "details": null,
+      "date": "2026-12-25",
+      "end_date": "2026-12-26",
+      "start_time": "12:00",
+      "end_time": "19:00",
+      "venue": "New Gramophone House, Shop No. 9, Opposite DCB Bank, Main Road, Chandni Chowk, Delhi 110006",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free gift is subject to the asterisked terms on the poster.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/087ffabc7054.jpg",
+      "thumb": "thumbs/087ffabc7054.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAsEAACAQMCAwUJAAAAAAAAAAABAgMABBESIQUxQRMiUXGhFDJCUmFjgZHR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwEE/8QAGxEAAgIDAQAAAAAAAAAAAAAAAAECERITITH/2gAMAwEAAhEDEQA/AKNhZ2NvErRKWYjcjvDPj6VQgHvanlfPzrjHkMUjJIjx6xDzcopRvUgeH5rXszBtSMcDI0h9s/rnWaMnXg7ih/uncbg9aKjjiDWrPEsbEBvj2I260VNhaKEtj21u8RLRIWB1RHSccz60racHignR45JtQwWXXs2eedt6V4laxPfNIwbUVXOHYdPOuD2kJwCH3+439pkuBN9KM3CVlkLvI6sTvyNFMWMaxWUKJnSF2ySev1oo8EJbP//Z",
+      "source_files": [
+        "done/IMG-20261220-WA0001.jpg"
+      ],
+      "image_hashes": [
+        "087ffabc705438c1465e94eaed00c365a734ec869b8c7ca73feb262d5fee3b50"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "0ec1bff7b73d",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Ek Bharat Anek Bol Literary Festival",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Kalinga Literary Festival",
+      "description": "A literary festival on the confluence of linguistic and cultural diversity, with a programme of conversations, panel discussions, solo sessions, book releases and mushairas across two days.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Travancore Palace, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a750ea47abb6.jpg",
+      "thumb": "thumbs/a750ea47abb6.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABQDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABgAD/8QAIxAAAgICAQIHAAAAAAAAAAAAAQIAAxEhEiLSBCMxU2Fxkf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABAhIRIf/aAAwDAQACEQMRAD8AYkgqeJGZh4dWR2L2M3LXUMZPxDz11qxUJrJ1zfumoZa61Cpr1HmPr66o5QlzXiYj5qDgsP2UNpVU4JavefcfulLmjWT/2Q==",
+      "source_files": [
+        "done/IMG-20261220-WA0002.jpg"
+      ],
+      "image_hashes": [
+        "a750ea47abb62a978285991b8ac21d5eaf78e8d8be583cc683f4d1fc3ca0b04d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "4302fb6fc7c5",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Amritsar Aa Gaya",
+      "category": "Theatre",
+      "collective": false,
+      "organiser": "Asmita Theatre Group",
+      "description": "A theatre show of Bhisham Sahni's play Amritsar Aa Gaya, directed by Arvind Gaur with music by Dr Sangeeta Gaur.",
+      "details": null,
+      "date": "2026-12-20",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Triveni Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry, first-come, first-served seating.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/4868c2ce3414.jpg",
+      "thumb": "thumbs/4868c2ce3414.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQDAQL/xAAhEAACAgIBBAMAAAAAAAAAAAABAgARAxIhBEFRgRMx8f/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AJzroAE5r7qEKjhlB9SBnzhMbBmphwR3npE6lzSOWNBuD2MkRa+pPC1x4iS/B1RJ1ckA1dxEI0ZHONFGo1N+z+x0yPiyB7BIoAdqETsDZHKgjINjZN7eTcTGIK//2Q==",
+      "source_files": [
+        "done/IMG-20261220-WA0004.jpg"
+      ],
+      "image_hashes": [
+        "4868c2ce3414360be6bc6302fe98c914fe07b872f75703efc39a417c08a3f233"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "69c0b542e165",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "Hindustani Rang-o-Utsav",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "Urdu Academy, Delhi",
+      "description": "A day-long cultural festival with an Urdu drama by a Jamia group, Sufi and qawwali performances, a ghazal and storytelling session, and a concert by a Mumbai singer.",
+      "details": null,
+      "date": "2026-12-20",
+      "end_date": null,
+      "start_time": "12:00",
+      "end_time": "21:30",
+      "venue": null,
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "Venue is not stated on the poster. Programme: Urdu Drama (Jamia Group) 12:00; Nava-e-Dil (Arman Ali) 13:30; Sham-e-Sufiyana (Sultani Brothers) 14:30; Kuch Ghazlen Kuch Kahaniyan (Saif Ali & Gayatri Mehta) 16:00; Sham-e-Qawwali (Gulam Habib Painter) 17:00; Sufi Band (Vusat Iqbal) 18:30; Rang-e-Nishaat (Sneha Shankar) 20:00.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/8be7edf8b033.jpg",
+      "thumb": "thumbs/8be7edf8b033.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAhABQDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAAAAIBAwQG/8QAJhAAAgICAQMCBwAAAAAAAAAAAQIAEQMhEiIxQTNxBBMyUWGBof/EABgBAQEAAwAAAAAAAAAAAAAAAAIDAAEE/8QAGBEBAQEBAQAAAAAAAAAAAAAAAAERAjH/2gAMAwEAAhEDEQA/APVI3C2fJYaqBoVIwMflsrZeosaPIEi+wkZuZcEN0+AVWv7IAK6Wu+tJ3k54WNmVcjP67rrsqiolEnXI7rcTlvV1ScxkEHJwcjiPxBCrn4gha7WJAJ1yHUa8ylzqqlgysosE1VES06mDicwcZOnPjQfZhuJz5z8PlcPmUciPFnX6iSvU1mOpe7SG9NvcxEJs4/oHtERA2//Z",
+      "source_files": [
+        "done/IMG-20261220-WA0005.jpg"
+      ],
+      "image_hashes": [
+        "8be7edf8b03307a3259826ddb78f9117a68094ca57252d9ed643149f18cd07d8"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "99ea4bfb7282",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Deeksha 2026: Odissi Dance Evening",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Mayadhar Raut School of Odissi Dance",
+      "description": "An evening of Odissi dance as a tribute to Padma Shri Guru Mayadhar Raut and Guru Madhumita Raut, marking the 52nd annual day of the school.",
+      "details": null,
+      "date": "2026-12-20",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "India International Centre, Lodhi Estate, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/7f7bcbb14a34.jpg",
+      "thumb": "thumbs/7f7bcbb14a34.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAMEAQIF/8QAJRAAAgICAgECBwAAAAAAAAAAAQIDEQAEEiExBRMUMkJRcYGh/8QAFwEBAQEBAAAAAAAAAAAAAAAAAgABA//EABgRAQEBAQEAAAAAAAAAAAAAAAABERJh/9oADAMBAAIRAxEAPwDla8kkb84yykdWuMl2Z5UKySuynuiesadB4Y0DEGWSjw4eL8C8NDUbaZ/cKxqhINKCbw66SeJYyeOGOl1HgfjYII5DuujhmaPNYHqspeKQlTJEKDEdGhQsYrU2/h3YuocHvvzf3yNSF8i/3mxcH6f7iW2q323mdnurPgYZNF8p/OGHF1a//9k=",
+      "source_files": [
+        "done/IMG-20261220-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "7f7bcbb14a34b337b2766d6843b77cf7067da24d40e5d040161c8d00dd470d08"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "19e312924a33",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Tribute to Late Ustad Naseer Ahmed Khan: Day 2",
+      "category": "Music",
+      "collective": false,
+      "organiser": "India Habitat Centre",
+      "description": "A tribute to Late Ustad Naseer Ahmed Khan with a vocal recital by Tanveer Ahmed Khan, followed by a vocal duet by Fareed and Mehboob Hussain, with tabla, harmonium and sarangi accompaniment.",
+      "details": null,
+      "date": "2026-12-20",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "India Habitat Centre, The Theatre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/9ca5bb42d227.jpg",
+      "thumb": "thumbs/9ca5bb42d227.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAmABQDASIAAhEBAxEB/8QAGwABAAICAwAAAAAAAAAAAAAAAAEEAgUDBgf/xAAvEAACAQMCAgYLAQAAAAAAAAABAgMABBESIRNBBQYUYXGBIjE1UVNic5OisdHw/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAMB/8QAGREBAAIDAAAAAAAAAAAAAAAAAAEhEiJx/9oADAMBAAIRAxEAPwDWzTl1EsqyHiHGosd8d/lVyDrBPGIkXC2+NEchQHJHKol6XtjHLbywI2TpOxwvLYcqg9MW6rp4EaqU0Y4W3j41LiuUzFr7X96xyWUk/IKVw2MM/SEJltgrIG0knA3/AMaVmxTrzle2S6gG9NsZYKPWffWdw0ZTISPuKuMjyr0E21oSc2duTn4YqOy2gGTZW32x/Ksk1PU72TJ9dv0KVvrdI0jxDDGik5wgAFKDARBmOAAQfCp4B33/ACNKUFlRpUAcqUpQf//Z",
+      "source_files": [
+        "done/IMG-20261220-WA0008.jpg"
+      ],
+      "image_hashes": [
+        "9ca5bb42d22755437e6260975a6c4a0e60ec17739d77394c04f29cefba9d4e97"
+      ],
+      "source_labels": [
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "0868d310cef2",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Charvaha Geet: Shilpa Mudbi & Kalburgi Kala Mandali",
+      "category": "Music",
+      "collective": false,
+      "organiser": null,
+      "description": "Shilpa and Kalburgi artists take the audience through the world of Karnataka's Kuruba sheep herders in song.",
+      "details": null,
+      "date": "2026-12-20",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Starts at 7:00 PM onwards.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/b792ead40bdf.jpg",
+      "thumb": "thumbs/b792ead40bdf.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAdABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBgX/xAAoEAACAgEDAgQHAAAAAAAAAAABAgADEQQSMSFhBRMUkSIyUVJTcaH/xAAYAQADAQEAAAAAAAAAAAAAAAABAgQAA//EABgRAQEBAQEAAAAAAAAAAAAAAAARARJB/9oADAMBAAIRAxEAPwDQ22hOnUnsIgv6jKtj9R3YbgAw3EZxuxF3D71wOTv4kEdVQQwyODCAIAxke8IJrM36+13NgTBVSM847GTbWUmpS9jeYxdSgH14/uJ0bdFp6qgAj4+XG88GSbwvR1lHWtgwIwQ595X3voc4z2s1TtcDu2fCvRm7QnZTRaZ60dlsJYfkMI1LH//Z",
+      "source_files": [
+        "done/IMG-20261220-WA0010.jpg"
+      ],
+      "image_hashes": [
+        "b792ead40bdfed929f6630e9938178511782bc9ede193ca79d26dc156d9f2893"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "d821de09e626",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "अलख राष्ट्रीय कवि सम्मेलन",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Alakh Rashtriya Sahitya Sanskriti evam Shiksha Trust (Regd.)",
+      "description": "A national poetry gathering held to welcome the New Year 2027, featuring invited poets and guests from several cities.",
+      "details": null,
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "12:00",
+      "end_time": null,
+      "venue": "Maharana Pratap Mandir, Maharana Pratap Bhawan, III F-1/5, Nehru Nagar, Ghaziabad",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Poster is in Hindi. Supported by Akhil Bharatiya Kshatriya Sabha and Maharana Pratap Smriti Nirman Samiti.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/5a149d86c27c.jpg",
+      "thumb": "thumbs/5a149d86c27c.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQDAQX/xAAlEAACAgICAQIHAAAAAAAAAAABAgMRACEEElEiYQUTQUKBofD/xAAWAQEBAQAAAAAAAAAAAAAAAAADAgT/xAAcEQACAgIDAAAAAAAAAAAAAAAAAQIREiEDQWH/2gAMAwEAAhEDEQA/AKo/iAkeRI4gTEwBA8bFH31+8pg5BlYdo6SjbXrITEOHGvJVqY7vp/ec0V5FKMOT2UqQo6ijsbr85glW2jbj1ZXIYmP24zz+RJJFIV7sPZk6nGE1Kxlx2tM78mFY7aGQvfpHU1Xm7zEqnQXxCrELdgkX9cYx3Kg1szJ9Rvig70bbYxjGRmy69P/Z",
+      "source_files": [
+        "done/IMG-20261220-WA0014.jpg"
+      ],
+      "image_hashes": [
+        "5a149d86c27c92b1f06d7cf4d7a2b174901de4d1edd840455bb2ab64bb6da091"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-20"
     }
   ]
 }

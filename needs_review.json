@@ -1,3 +1,50 @@
 {
-  "review": []
+  "review": [
+    {
+      "id": "69c0b542e165",
+      "status": "held",
+      "title": "Hindustani Rang-o-Utsav",
+      "date": "2026-12-20",
+      "confidence": "low",
+      "reasons": [
+        "confidence is low",
+        "venue missing"
+      ],
+      "poster": "posters/8be7edf8b033.jpg",
+      "thumb": "thumbs/8be7edf8b033.jpg",
+      "source_files": [
+        "done/IMG-20261220-WA0005.jpg"
+      ]
+    },
+    {
+      "id": "19e312924a33",
+      "status": "published",
+      "title": "Tribute to Late Ustad Naseer Ahmed Khan: Day 2",
+      "date": "2026-12-20",
+      "confidence": "high",
+      "reasons": [
+        "no poster"
+      ],
+      "poster": "posters/9ca5bb42d227.jpg",
+      "thumb": "thumbs/9ca5bb42d227.jpg",
+      "source_files": [
+        "done/IMG-20261220-WA0008.jpg"
+      ]
+    },
+    {
+      "id": "0868d310cef2",
+      "status": "published",
+      "title": "Charvaha Geet: Shilpa Mudbi & Kalburgi Kala Mandali",
+      "date": "2026-12-20",
+      "confidence": "high",
+      "reasons": [
+        "possible duplicate of 'अमृतसर आ गया' (280e4cb71ad8): same date and start time, and one venue is worded as a longer version of the other"
+      ],
+      "poster": "posters/b792ead40bdf.jpg",
+      "thumb": "thumbs/b792ead40bdf.jpg",
+      "source_files": [
+        "done/IMG-20261220-WA0010.jpg"
+      ]
+    }
+  ]
 }
