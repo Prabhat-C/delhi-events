@@ -13089,40 +13089,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "d458719b2ed5",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "8th Ibtida Festival of Music & Dance: Day 1, Into the Future",
-      "category": "Music",
-      "organiser": "Guru Pradeep Shankar Academy of Promoting & Performing Arts and Saurang Parampara Music Society of Moradabad Gharana",
-      "description": "Day 1 of the festival features sarangi, sitar, tabla and vocal performances, with Vaidehi Sahal as compere.",
-      "details": null,
-      "date": "2026-12-23",
-      "end_date": null,
-      "start_time": "19:00",
-      "end_time": null,
-      "venue": "The Theatre",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/2816a29c360c.jpg",
-      "thumb": "thumbs/2816a29c360c.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUBAwQC/8QAKBAAAgAGAQIFBQAAAAAAAAAAAQIAAwQREiExIjIFNVFhcRNBcoHB/8QAGAEAAgMAAAAAAAAAAAAAAAAAAQMAAgT/xAAZEQEBAAMBAAAAAAAAAAAAAAABAAIRMSH/2gAMAwEAAhEDEQA/AETTy2KqpuDYnI7i36T5dLKR7uY3y6BJ1JhLpis89Qa/drWvtCwkqTdRcc6gDu1iXchmxbZ7vUwRMkmzXABy2IIXl2kym+DotPKUVJFQQWZSScvgD04jBR0Yn1qyXN1TcwZWPNrQ6XzaT+Tf2FC+c1H6hxzcpyTy25zJSInUwVbAWAx9uIIpbvb5giiQv//Z",
-      "source_files": [
-        "done/IMG-20261216-WA0009.jpg"
-      ],
-      "image_hashes": [
-        "2816a29c360c18c6a13065d7a34051a36ce1f3d939120cbb38b73552352da71b"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-16"
-    },
-    {
       "id": "23eebb559fe5",
       "status": "published",
       "grouping_uncertain": false,
