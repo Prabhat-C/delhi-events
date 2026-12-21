@@ -15452,6 +15452,41 @@
           "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQDAQX/xAAmEAABBAEDAgcBAAAAAAAAAAABAAIDESEEEhNRYSIxMkGBkdHw/8QAGAEAAgMAAAAAAAAAAAAAAAAAAAMBAgT/xAAaEQACAgMAAAAAAAAAAAAAAAAAEQExAhNB/9oADAMBAAIRAxEAPwCNxuFoDaoZOMrOu4+16unOgEcAl4DbPHuD7B7rKR+ma4cDNOehdu/rVTHrfYIZ3Mc8GFuxtAEXefcouSEGRxFAEmkQLlMojjiMG6SShWKcLHwpyS2PcAXAZ9Xn+IiByhUZRv5ATVZ62iIpFZWf/9k="
         }
       ]
+    },
+    {
+      "id": "df74935a3902",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "unsound project picnic",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "unsound",
+      "description": "A picnic gathering hosted by unsound, shown through a whimsical illustration of rabbits sharing tea and sandwiches on a picnic blanket.",
+      "details": null,
+      "date": "2026-12-25",
+      "end_date": null,
+      "start_time": "11:00",
+      "end_time": "13:00",
+      "venue": "Vasant Udyan Park, Vasant Vihar, New Delhi 110057",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Nearest metro station is Vasant Vihar. RSVP via link in the bio.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/3df4b000a1c5.jpg",
+      "thumb": "thumbs/3df4b000a1c5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAwH/xAAjEAACAgEDBAMBAAAAAAAAAAABAgADESEiMQQSE1EUMkFh/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAIDAf/EABoRAQACAwEAAAAAAAAAAAAAAAEAAhESIQP/2gAMAwEAAhEDEQA/AIVUEgkjP7/I70DJHkUH9BBEerzsuE7VB24Xn2TNAlq2uve5UcHH2Mm8kSq9CSGgLyEXOuphKWRCdwCsNCOIRdoas3R06S0o9OLF0yusZuoQp9rEPsLJbGb5GO44x7nGJCk5PHubagMc9bHJu1Nlx8pWvfuHcdcQi07q1zCGsoeeTOZ//9k=",
+      "source_files": [
+        "done/IMG_20261222_033943.jpg"
+      ],
+      "image_hashes": [
+        "3df4b000a1c594de3381044051fa7c3da0ba0c15177857c4cbdf5281738e3356"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-22"
     }
   ]
 }
