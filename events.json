@@ -14925,6 +14925,365 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-20"
+    },
+    {
+      "id": "4805ea60c178",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Aks: Traces of form",
+      "category": "Art",
+      "collective": false,
+      "organiser": "Sameksha",
+      "description": "An art exhibition on abstraction, memory, repetition, restraint and the spaces between forms. It features works by Avantika Bawa, Chetnaa, Jenene Nagy, Madhvi Subrahmanian, Niyeti Chadha Kannal and Pooja Iranna, conceived by Chetnaa and curated by Yamini Telkar.",
+      "details": null,
+      "date": "2026-12-18",
+      "end_date": "2027-01-15",
+      "start_time": "18:30",
+      "end_time": "20:30",
+      "venue": "60, Deendayal Upadhyay Marg, New Delhi 110002",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Opening on 18 Dec 2026, 6:30 to 8:30 pm. The exhibition is on view from 19 Dec 2026 to 15 Jan 2027, 11:30 am to 6:30 pm. Entry is not stated.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/95b43f901802.jpg",
+      "thumb": "thumbs/95b43f901802.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQL/xAArEAABAwMBBAsBAAAAAAAAAAABAAIDBBEhBRITMUEUMjM0NVFScpOhscH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAP/EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAwDAQACEQMRAD8A0WRRuDSYGuBAPVHkFXJRQXBFNCc+gKJj5jTU5h5sbfF+QTTUVewcg5xgcMWQTH01Kx1nQQ/GELP1is3dSwA8YwfsoUKbRPPQ4CCezb+KyObZNiLqDTfD4faq28E4mDr7t5qAtfDAP0/1C51Pvj0Iqj//2Q==",
+      "source_files": [
+        "done/IMG-20261221-WA0000(1).jpg"
+      ],
+      "image_hashes": [
+        "95b43f90180267a5b6d9b6a5219fb526d6f016b720463f54260ea7c01e6bf5cd"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-medium",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "d4322f325afe",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Prapatti",
+      "category": "Art",
+      "collective": false,
+      "organiser": null,
+      "description": "A duo art exhibition by Aashima Mehrotra and M. Sarada, curated by Sh. Shrikant Pandey.",
+      "details": null,
+      "date": "2026-12-25",
+      "end_date": "2027-01-07",
+      "start_time": "12:00",
+      "end_time": null,
+      "venue": "Civil Services Officers Institute, Vinay Marg, Chanakyapuri, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Inauguration on 25 Dec 2026 at 12:00 noon. Public viewing from 25 Dec 2026 to 7 Jan 2027, 10:00 am to 6:00 pm. RSVP: Aashima, 9871060473, aashima.mehrotra@gmail.com.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/406bbbe75c8c.jpg",
+      "thumb": "thumbs/406bbbe75c8c.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAQL/xAAlEAACAQMEAAcBAAAAAAAAAAABAgMABBESITFxEzJBQlKBwdH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgME/8QAGREBAQEBAQEAAAAAAAAAAAAAAQAxEQJB/9oADAMBAAIRAxEAPwBV3MbWYrFBBo2IJjGeKetzKEjwEXK5JCjY1ZEiSQI+hWYoDuOdq7RTkAxKq9j+VnT042jpzJSnxIo3bzMuTRWXcojkVce307NFVMptlmwNlBq50Dnqmggc4x0KnsmLWsZJycftUCg7H5T3Y1yKR8f00V1OxD/VFMS3/9k=",
+      "source_files": [
+        "done/IMG-20261221-WA0001(2).jpg"
+      ],
+      "image_hashes": [
+        "406bbbe75c8c4c4877018c17d71f944afe9cd65cad35809673c7f183985bcc66"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "0c83e7255cf7",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "ध्रुवस्वामिनी",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Foundation for Krishna Kala & Education Society",
+      "description": "A historical dance-drama (nritya natika) based on Dhruvaswamini, set against the cultural backdrop of the Gupta period.",
+      "details": null,
+      "date": "2026-12-25",
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue": "सी. डी. देशमुख सभागार, इंडिया इंटरनेशनल सेंटर, नई दिल्ली",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a672143437cf.jpg",
+      "thumb": "thumbs/a672143437cf.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAMEBQL/xAAlEAACAgECBAcAAAAAAAAAAAABAgADBBExBRIhURMUQUNhcaH/xAAWAQEBAQAAAAAAAAAAAAAAAAADBAL/xAAZEQADAQEBAAAAAAAAAAAAAAAAAQIRMSH/2gAMAwEAAhEDEQA/AOuIG5s1/CssUD0ViJAL8vpy3XgDclun6JPda3m7OXRiSQR2EiDtahrdGGoI6iC69KZhNG3hctuKjuAzHckCJXwLSuMF7HSI840ia1lMyXvsTIsKUkkkjUr8w2Xevts32u0RDaQ+lnBuIoIKMujbERETS4HXT//Z",
+      "source_files": [
+        "done/IMG-20261221-WA0003(1).jpg"
+      ],
+      "image_hashes": [
+        "a672143437cfe07723297bf9666355c3c7c439b60af230cf241221019196477e"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "7ace9ac4cc6a",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Magic With Every Stroke 3.0",
+      "category": "Art",
+      "collective": false,
+      "organiser": "Bhartiya Artist Society; Parul Bhagat (organiser contact)",
+      "description": "A national group art exhibition of paintings by artists of the Bhartiya Artist Society, inaugurated by Vijender Sharma and Suresh Kumar.",
+      "details": null,
+      "date": "2026-12-16",
+      "end_date": "2026-12-22",
+      "start_time": "10:00",
+      "end_time": "19:00",
+      "venue": "CSOI, Chanakyapuri, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Inauguration on 16 Dec 2026 at 5 pm. Open everyday 10:00 am to 7:00 pm.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/f0226d807c6a.jpg",
+      "thumb": "thumbs/f0226d807c6a.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAwUC/8QAJxAAAgIBAwMCBwAAAAAAAAAAAQIDEQAEEiEFEzFhcRQiMjNBgbH/xAAXAQADAQAAAAAAAAAAAAAAAAACAwQA/8QAHBEAAgMBAQEBAAAAAAAAAAAAAQIAERIDMSEi/9oADAMBAAIRAxEAPwDa05+53JSttaj2zsGO/rr15zL1M+vic/DRyEENe1gKNiif1ebOom7WlaSEBnr5K/JxI8jm9ierZzOdrkihzhlE80skm7tmyBfI84YBajWo1UJAORH9JubugqGpuBfjJ1rzJp7ijj3ggKC3HrlXT3Zl1BuiGHjGWthTEn3zc7yLgdB+jE5ppQy7QEtQSvmjXOGL9TleLVlENKFH8wyN36aNGUoi5Hyf/9k=",
+      "source_files": [
+        "done/IMG-20261221-WA0004(1).jpg"
+      ],
+      "image_hashes": [
+        "f0226d807c6afcd5349c337116cb8df2bb39b63610917f363ef3a55343ee9d25"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "349341b3585e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Kathak at Kathika",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Sur Malhar",
+      "description": "An afternoon of Kathak performances by the students of Sur Malhar, choreographed by Anindita Acharjee, followed by a Delhi special lunch.",
+      "details": null,
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "11:30",
+      "end_time": "14:00",
+      "venue": "1237, Kathika, Gali Khatikan, Mohalla IMLI, Kucha Pati Ram, Sitaram Bazar, Delhi 110006",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Kathak show 11:30 am to 12:30 pm; please be seated by 11:15 am. Delhi Special Lunch 12:30 pm to 2:00 pm.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/966e407532af.jpg",
+      "thumb": "thumbs/966e407532af.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAIDBAX/xAAjEAABAwQCAQUAAAAAAAAAAAABAAIDBBESITFBFCNCgZGx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABoRAQACAwEAAAAAAAAAAAAAAAABEQIiMVH/2gAMAwEAAhEDEQA/APRb6dXPctLXSHkbXSKmLMgZZAAg37K1NHE8l+GTsi7ZQUsYfkIY7nXOv1Yxcca6s/Ncfc35KLeOkhjbYRgX2e9oi5FY+La4tcVAFnZWH2iJplTnElERJT//2Q==",
+      "source_files": [
+        "done/IMG-20261221-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "966e407532af25f5321ed50b22d508c9bd3d9c3c9d798b4790e3c52665e02113"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "a03e5aff0b19",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Beyond the Language (Vol. III)",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "India International Centre",
+      "description": "A book discussion on the third volume of the multilingual poetry anthology Beyond the Language, with discussants including Dr. Amarendra Khatua, Prof. Malashri Lal and Dr. Mohini Hingorani.",
+      "details": null,
+      "date": "2026-12-22",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Conference Room-II, India International Centre (IIC), New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e67da31c52ce.jpg",
+      "thumb": "thumbs/e67da31c52ce.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIFBAMG/8QAJxAAAgEDAwMDBQAAAAAAAAAAAQIDAAQRBSExEiJREzJBUnGSscH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAAL/xAAXEQEBAQEAAAAAAAAAAAAAAAABABFB/9oADAMBAAIRAxEAPwD0aRxrbxYgiJKLucD4oVU+YIj9+mpF9dXEfUsc8iKsSFQo2HbmqtvM5ghLEMWRSSRztQkDZNTijE6YjRewbBR5NFNqeTOhPPQP2aKipLrTVuFSRZpVZ41DKrgDjwa1wn0kjURlyihclwKnpdTGNAWGyge0eKY3Mv1D8RQ69ky7aoQbhCDns/poqdeXUzSr1NwuOB5NFaCzt//Z",
+      "source_files": [
+        "done/IMG-20261221-WA0007(1).jpg"
+      ],
+      "image_hashes": [
+        "e67da31c52ce48b0ce0e7d1b5b15cb61f2fef8352b52fa6531cb70871bb549be"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "cea4317809b0",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "LINE^ITUDE",
+      "category": "Art",
+      "collective": false,
+      "organiser": "India International Centre",
+      "description": "A solo exhibition by Ritu Aggarwal, curated by Lubna Sen.",
+      "details": null,
+      "date": "2026-12-23",
+      "end_date": "2026-12-30",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Annexe Art Gallery, 40, Max Mueller Marg, Lodhi Road, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Preview on 23 Dec 2026 at 6 pm. On view 24 to 30 Dec 2026, 11 am to 7 pm, open daily.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/12a4bd3bc1aa.jpg",
+      "thumb": "thumbs/12a4bd3bc1aa.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFBAH/xAAnEAABAwIFAgcAAAAAAAAAAAABAAIRAyEEEjEycRORFCIzQVGBof/EABYBAQEBAAAAAAAAAAAAAAAAAAACAf/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwCaKDMvpGfmy00sLTLZhw5ICTJaR5gZKa15ggPaBprqpiq4cMW2Jb+FCb1ALDJ9IWpQ313e5PZDaziYkzws79h4SxuHC0UPFOFs/cIU6puQg//Z",
+      "source_files": [
+        "done/IMG-20261221-WA0008(1).jpg"
+      ],
+      "image_hashes": [
+        "12a4bd3bc1aa4e55d0afe47e869f221fe1dce3482b4965db7982da3c811b41a4"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "dd4ed8f9ed3a",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Adrishya Yatharth: The Invisible Reality",
+      "category": "Art",
+      "collective": false,
+      "organiser": "India International Centre",
+      "description": "An exhibition of painting and drawing by Hukum Lal Verma.",
+      "details": null,
+      "date": "2026-12-22",
+      "end_date": "2027-01-05",
+      "start_time": null,
+      "end_time": null,
+      "venue": "IIC Art Gallery, Kamaladevi Complex, Lodhi Estate, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Opening on 22 Dec 2026 at 6:00 pm. Open until 5 Jan 2027, 11:00 am to 7:00 pm.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6d5c677f38f3.jpg",
+      "thumb": "thumbs/6d5c677f38f3.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYBAwUE/8QAJBAAAQQBAwMFAAAAAAAAAAAAAQACAxEEEiExQVFxBRQiJIH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAQL/xAAbEQACAgMBAAAAAAAAAAAAAAAAEQECAyExQf/aAAwDAQACEQMRAD8AsimayZz5BTuQaK38Z0zseNzHW0tBG47eEvwaMiYyZJLLPxaBQNd0xYzPrxFtkaBStp8RirnbOscC0KGnbgjyhGIJ2ppi1l4JBrZMeJpONCSCbY3f8WWPUXPIb7fHAJ6RrfxXasaJ1AW0GhwE+SXAdOljQGihwhSBXUnyhChD/9k=",
+      "source_files": [
+        "done/IMG-20261221-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "6d5c677f38f3d939f7fc61780515885ba8fd09ffc6b9cd9a05e1a4b3872da253"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "0225cce68b07",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Parampara Pravah",
+      "category": "Dance",
+      "collective": false,
+      "organiser": null,
+      "description": "A celebration of the legacy of Kathak Maestro Guru Munna Shukla, presented by his disciples Nisha Mahajan, Jyotsana Banerjee Shukla and Hemanta Kr. Kalita, with Guru Manjusree Chatterjee as chief guest.",
+      "details": null,
+      "date": "2026-12-23",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, Tansen Marg, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/06230477b1c7.jpg",
+      "thumb": "thumbs/06230477b1c7.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACAQAAICAgIDAQEAAAAAAAAAAAECAxEAEgQhIkFxYoH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAT/xAAZEQADAAMAAAAAAAAAAAAAAAAAARESIUH/2gAMAwEAAhEDEQA/AMIF0J0QUfzd4yRnFFACCPK4wKPvHcuGLjbCN2ZtgpsfcIuKJpYQj0h6c9nv4cLauzXykyqK7QD+YZbJxV3OjePq8Ms0I//Z",
+      "source_files": [
+        "done/IMG-20261221-WA0010.jpg"
+      ],
+      "image_hashes": [
+        "06230477b1c7b82cccd4c5cc0761a3ab63a14f7d6576731a121e9989239c6ffd"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "38c3ef7d203e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Nritya Taranga",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Pravaha",
+      "description": "A Kathak and music-dance presentation by Pravaha, with chief guests Vidushi Saswati Sen and Pt. Krishna Mohan Maharaj, and a lineup of Kathak, Bharatanatyam, Odissi and Hindustani music artists.",
+      "details": null,
+      "date": "2026-12-27",
+      "end_date": null,
+      "start_time": "17:30",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam, 205, Tansen Marg, Mandi House, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/163346cc3059.jpg",
+      "thumb": "thumbs/163346cc3059.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAIDBAEFBv/EACMQAAICAgICAQUAAAAAAAAAAAECAAMEERIhMUFhEyJRgYL/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAH/xAAWEQEBAQAAAAAAAAAAAAAAAAAAESH/2gAMAwEAAhEDEQA/AOmxhxV+Q4tvQ37klblX+8qAfy3mM55L4/WtxEA30NfyIWmc2FzwHQ+YSaEyKtecyqjHNj+jrR9Rr8urDelW27XMAB7HzFGPVYvFl2JnLw8exa3sqVzUAE5d6lpYsX3/AEn4631CUnsZ3LN5MIhf/9k=",
+      "source_files": [
+        "done/IMG-20261221-WA0013(1).jpg",
+        "done/IMG-20261221-WA0014(1).jpg"
+      ],
+      "image_hashes": [
+        "163346cc3059961df513911c9b5bd150edcb47d1d1dce45b2c5987d3e800be13",
+        "341d4a203c97f84165c804656d82631884f80219d690e4d3574b8bfeedf599bd"
+      ],
+      "source_labels": [
+        "poster",
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-21",
+      "extra_posters": [
+        {
+          "poster": "posters/341d4a203c97.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAMBAgUEBv/EACUQAAIBAwMEAgMAAAAAAAAAAAECEQADEiEiMQQjMqFCcZGx8f/EABYBAQEBAAAAAAAAAAAAAAAAAAEAAv/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwD0aKyKNyLJlgTrj/am3khlroBAGU6DTyqeoKFllUkjdkYOI49x+aWw2gutsn5BjoAfP1WGnUxuFjhBX7opqqEUKoAUCAKKoKz5Fy2WBtqYC9wTqSIq1t16gdtrTBso05nj9Gr2EUBoEUxrYNmQzKeZUwaiL182mC4zpRWat58nkzuPIopoj//Z"
+        }
+      ]
     }
   ]
 }
