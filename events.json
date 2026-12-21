@@ -15203,6 +15203,41 @@
           "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAMBAgUEBv/EACUQAAIBAwMEAgMAAAAAAAAAAAECEQADEiEiMQQjMqFCcZGx8f/EABYBAQEBAAAAAAAAAAAAAAAAAAEAAv/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwD0aKyKNyLJlgTrj/am3khlroBAGU6DTyqeoKFllUkjdkYOI49x+aWw2gutsn5BjoAfP1WGnUxuFjhBX7opqqEUKoAUCAKKoKz5Fy2WBtqYC9wTqSIq1t16gdtrTBso05nj9Gr2EUBoEUxrYNmQzKeZUwaiL182mC4zpRWat58nkzuPIopoj//Z"
         }
       ]
+    },
+    {
+      "id": "0cd6af1bc629",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "8th Ibtida Festival of Music & Dance",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "Guru Pradeep Shankar Academy of Promoting & Performing Arts with Saurang Parampara Music Society of Moradabad Gharana",
+      "description": "Day 2, Heritage to Odyssey, features Stories in the Songs: Retro Karwaan with sarangi and storytelling, curated and performed by Murad Ali Khan, with stories narrated by Yatindra Mishra. Co-artistes Amaan Ali Khan (tabla), Sachin Kumar Gupta (keyboard) and Dhruv Chauhan (guitar) join, and Vidushi Sadhna Shrivastav compères.",
+      "details": null,
+      "date": "2026-12-24",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Stein Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Poster is for Day 2 of the festival; no other day is included in this entry.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a9995159fc35.jpg",
+      "thumb": "thumbs/a9995159fc35.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBAX/xAAoEAACAQIFAwMFAAAAAAAAAAABAgADEQQSITFBIjJhEzNxNFGSwdH/xAAYAQACAwAAAAAAAAAAAAAAAAACAwABBP/EABgRAAMBAQAAAAAAAAAAAAAAAAABESEC/9oADAMBAAIRAxEAPwDiVMQT0ANmDG5znXWP6dUt0tf5qGTBQElrbnjzFzFgxBXpF9efEkNik0rQdyrXZu77wjqjUmdWsdb3Gx0EItpUqoiystE1W7C5Uf2PWcYY4MlRY0w/O+YzXW+j/KcjnDw7iEvq4aa2MqYiqzgX2G3iEzYX22+f0IQa0LP/2Q==",
+      "source_files": [
+        "done/IMG-20261216-WA0010.jpg"
+      ],
+      "image_hashes": [
+        "a9995159fc35c259619bd063dc8334c62f23fddab733f2740fdab726152a1df0"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-21"
     }
   ]
 }
