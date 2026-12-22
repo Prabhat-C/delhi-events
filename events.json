@@ -15522,6 +15522,204 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-22"
+    },
+    {
+      "id": "93f492821e1f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Jashn-e-Amrit 2027",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "DFTT (Documentary Film & Theatrical Trust), Hindi Bhavan and Braj Kala Kendra",
+      "description": "A three-day festival honouring Amritlal Nagar, with a film screening, a photo exhibition, a book launch, a national seminar, a play, music, a screenplay workshop, an AI film workshop and a conversation with poet Ashok Chakradhar.",
+      "details": null,
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Hindi Bhavan, 11 Vishnu Digambar Marg (Rouse Avenue), near Bal Bhavan, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free passes (nihshulk pass) via the QR code or phone 8448193999. Different sessions run in different halls and on different days, as listed on the posters.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e3c008bc696c.jpg",
+      "thumb": "thumbs/e3c008bc696c.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQDBf/EACQQAAIBAwQCAgMAAAAAAAAAAAECAwAEERITITEFUSKxQWFx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQMEAv/EAB0RAAICAgMBAAAAAAAAAAAAAAABAhEDMRITISL/2gAMAwEAAhEDEQA/AOtJfwpClt887a6mQ4I4HAPuqJbjaEEkWp1lBGpiWAHfXuprjxAmMbCQxtpUOFOeQO6vWKMQRwIhZVHGSQfqlx5X7ooy9dfOzj+SdpZIXdQrGPkD+mlU+SsppJY9tMgRgdjvJpWJJ2U4pxUFbLio3mJABz37rQKh/H1WNpNJM1xvJGdt9K4rYsxkCBUAP6zTE7IXFp0GAXAAxxShUpgE6qUQH//Z",
+      "source_files": [
+        "done/IMG-20261222-WA0024.jpg",
+        "done/IMG-20261223-WA0006.jpg",
+        "done/IMG-20261223-WA0007.jpg",
+        "done/IMG-20261223-WA0008.jpg",
+        "done/IMG-20261223-WA0009.jpg",
+        "done/IMG-20261223-WA0010.jpg",
+        "done/IMG-20261223-WA0011.jpg",
+        "done/IMG-20261223-WA0012.jpg",
+        "done/IMG-20261223-WA0013.jpg"
+      ],
+      "image_hashes": [
+        "e3c008bc696c54966da55456b85a5229d30c0191436092070603e57d5cb537e9",
+        "5e0fd480d8f86e0840749510cab04e57c0207cb674823efdc95324b2ed81d9a8",
+        "3f63b0d4b442dc562464cb5530892ffe448684c13a84d866d1531600cc028fd9",
+        "84d4acd2bf28ecb4f640a0ae1ca4d9a98761059c3d6ae28ab0de8174cc762f09",
+        "dec5b2bf9f896d7517bf853b4a9b506155a809c4f1a4844e19c243223888e392",
+        "2b208f3468a87303ec38a2b540587a1e455ae7be38465b77b8c2b1471d397ea6",
+        "55b48e55e2b7f94f4f0b930da3a0bd5bf5de4fff4a2870581a0c018c8bd3a539",
+        "503ae97186de0e6e5494308d256e4da8ccfef389f379f625c1daa3a3b661543f",
+        "4ec900f95f832a9dca46768cccc4beb3c84034645daae0eee050fe3ba8adab04"
+      ],
+      "source_labels": [
+        "poster",
+        "poster",
+        "poster",
+        "poster",
+        "poster",
+        "poster",
+        "poster",
+        "poster",
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23",
+      "extra_posters": [
+        {
+          "poster": "posters/5e0fd480d8f8.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAfABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMCBAUB/8QAKBAAAgEDAgQGAwAAAAAAAAAAAQIDAAQRBSESE2HBMTJBUXGRFCLw/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEBf/EABsRAAMAAgMAAAAAAAAAAAAAAAABAgMRBCEx/9oADAMBAAIRAxEAPwDfUvDp0ksLM7iFSqHBC7egrL0i+nkvVTmPKG3bI9PfpVu41FrKWC2jtHkLxA8xGx4ZGDt0pFvqwWIzJZOrMd1VgDn6pbT6KJyylS16c14D88bDyDvRVm/tTeTLMW4MoNsZ696KXUU2V4uRjmEmyWpQysyvGZFIj/VV8Miqc9vdgoLdZAhBLZbB+P73rYupIy5PmyhGMkZ3FQ5kYzw4LEBdyR2p2jO0ho4lVVKEkKAfqiniZMDLb/BoogT/2Q=="
+        },
+        {
+          "poster": "posters/3f63b0d4b442.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAdABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAwH/xAAoEAACAQMDAwIHAAAAAAAAAAABAgMABBEFEiETQVGBoSIyNGFxc8H/xAAYAQADAQEAAAAAAAAAAAAAAAABAwQCBf/EABsRAAMAAwEBAAAAAAAAAAAAAAABAgMRITFR/9oADAMBAAIRAxEAPwC9al004vA7NKLcbUzkA+cVL0m8uZL5V6kkm7l93j7+Kej1K1gtgg3bY2EYYHBPbPpTKSod7W6vId2DtHuaTxtdKlelS16Tte+uH6x/aKdlshft1p0mjcDbgADj1ooVDb2UY88TClkG40XUDeSzdaMv82Mk4XkDtVHTLO7tIJY5sO0hDD4jgLg98e1Vp2ZWYBsZQc+Oa5nHC5U+Rjx+Kaznr6bWnUMC71Cntg54orWJSsYBYsfJorQGf//Z"
+        },
+        {
+          "poster": "posters/84d4acd2bf28.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFBP/EACkQAAEDBAAEBQUAAAAAAAAAAAECAxEABBIhBRMxYRQiI0FxM1GBkfD/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwT/xAAbEQACAgMBAAAAAAAAAAAAAAAAAQIRAxIhMf/aAAwDAQACEQMRAD8AvWwUjh5cZUVOBgFLcggGOsVK4VeXDl8lOa3Mtqke3f7VYQ81bthkBcoGOQ6mKW1co5r4Q04Fp2dRlup1ddNMciSlz0y8cSPGp0Ppj27mitblqOIEPOpdbUBjAAg/00UZQbdl8eeEYpMS/br5i8lD0yVmVTkCdfFLYZuU3bijgUuNoxTlvv8AjVUnyUuOY45FAgxRlGkncR0nX7p6q7MezqhttlyR5fgz1opjAUloZEE9hFFMmf/Z"
+        },
+        {
+          "poster": "posters/dec5b2bf9f89.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAmEAACAQMDAwQDAAAAAAAAAAABAgMABBEFEiETIjEyQXGBYaHB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQMEAv/EABwRAQADAQADAQAAAAAAAAAAAAEAAhEDBBMhMf/aAAwDAQACEQMRAD8At2QKaYJIjudbcFY+CAeeceanaVezy3yoXaTfy2V9v5T8F0ttGYduEhUL1Ae40wXWKPqxodzHkekn7FKHUNlRYqW+fsma8qi/HaPQPb5oqjLp66kVuJHZGK4wvI/dFZtSy7KOfkc60BYnd2TyS7xIgUKHYEnwa76fbPDGIpJUyx3qqgkbfumWcqO3AYxLg4rXUA4U4OMeM8Y+aJyK22R+xTJ3tEZIcM+/JJBJ9qK1ASsQDEE/gYop0TP/2Q=="
+        },
+        {
+          "poster": "posters/2b208f3468a8.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUBBAYD/8QAJxAAAgEEAQIFBQAAAAAAAAAAAQIDAAQRIRIFEyIxQVFhFZGxwfH/xAAXAQADAQAAAAAAAAAAAAAAAAACAwQB/8QAGxEAAgMAAwAAAAAAAAAAAAAAAAECAxESITH/2gAMAwEAAhEDEQA/AHEFsidOaWIF5BACEzkA488Us6TI0t6qeKQNtsj09z7V3+upbpHbwxKzqACxk4nAB88CmUNxEArBXDsRzCjAGfn1oOL6KFbFKSz0V9dt4lvgFQAcB+6KZXNlD1GTv85U1xxxx+aKVKMtKqr64wSZl7ro987y923bw70yAYzo/wBrUdOV1gto7jtmQRjkNGrU5KvJgLyKjeKC2NKd4xsZ196dhAiLZJhGeRYgsSvkNUVahDCMByCfgYFFbgJ//9k="
+        },
+        {
+          "poster": "posters/55b48e55e2b7.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBQT/xAArEAACAQMDAgMJAQAAAAAAAAABAgMAESEEEkEFEzEyUQYUFSIjM2GRscH/xAAXAQADAQAAAAAAAAAAAAAAAAACAwQB/8QAHREAAwACAgMAAAAAAAAAAAAAAAECAzEEESFBcf/aAAwDAQACEQMRAD8A3oy8XTnkhYvIsCkJghTbgVmdH1uol1qp3HlDZa/9/HpVpuse6F4YdK0iwfI8gkCsduMC2a6oNXH2Vmjjb6mSFNufW2TQKXXleihZZnuWtmf7QAfEfAeQf7RXfP09epFNTMXhdlA2CxopdRTZVj5GOYSbFbQldTK82oGwSlyvop8AavDBDBs08H2/PYtc5q87FZJbBdxAzbigta4U5tbIuLfuna0QfR9Pv7K90hm4IxjiimQMqKHIJtwLCitAP//Z"
+        },
+        {
+          "poster": "posters/503ae97186de.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUEA//EACQQAAICAQQCAQUAAAAAAAAAAAECAxEABAUSITFBEyJCUbHB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEAf/EABwRAAMAAgMBAAAAAAAAAAAAAAABAgMREiExQf/aAAwDAQACEQMRAD8AsrpkTbpJIAXlEKkLd8TXoZM2ctLrVSmkU9tf7P4ze+4NAVhjRSqUtgnkw8eR0CB33mmKdTEJoULKzfUQa8HEpqmuypVxmlx9I+/wRJuFKgA4DGVZ9uXcHE+oLwyVx4qQR1jMcU3tD4z45lJkjW7frPncRxgRoSxHMfcTm7atPLFpxDqI1Vi5fiDfVecqTsVklAqyB3XrBerCmj47F/3G/NEKfogVljpqqyVoV16xnQAqqhyCa9CsYQB//9k="
+        },
+        {
+          "poster": "posters/4ec900f95f83.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAdABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAoEAABAwQBAwIHAAAAAAAAAAABAgMRAAQSIQUiMVEGwRMyNUFxgYL/xAAWAQEBAQAAAAAAAAAAAAAAAAADAgT/xAAdEQADAAICAwAAAAAAAAAAAAAAAQIREgMxBCJB/9oADAMBAAIRAxEAPwC7alaONK2FqU6LcYomQDvYFTuHu7py+Cc3Vg7Xl7+DVBFylh8WWHQ23Oc7gCd0td8g+yz8W0ti9pRX30REdvO6JYr70a9tVXr2K+ovqP8AA96KZs2E85bpvLwFpwymG1dJA7HdFS4beRuPyImVLFyzfo5oPqaUGy5GRIgo+/6irKUgtuJ6csSUmRO67vDpbIicSBrtqsBJMJBiYExNIpSMWzaMWrBtbdtqMSBsDzRXd75h+KKsM//Z"
+        }
+      ]
+    },
+    {
+      "id": "185be75b0b0b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "ASHTVARNI: Eight Colours of Life",
+      "category": "Art",
+      "collective": false,
+      "organiser": null,
+      "description": "A group exhibition by eight artists, dedicated to their mentor J. Swaminathan, celebrating colour, texture and form.",
+      "details": null,
+      "date": "2026-12-22",
+      "end_date": "2026-12-31",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Shridharini Gallery, Triveni Kala Sangam, 205 Tansen Marg, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Inaugurated by Ashok Vajpeyi on 22 December 2026 at 5:00 pm. Open daily 11 am to 8 pm until 31 December 2026.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/9188d78266ee.jpg",
+      "thumb": "thumbs/9188d78266ee.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAkEAACAgIBBAEFAAAAAAAAAAABAgMRABIEBSExQVETMmFxkf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/AHmcbVYAGa3S6sXmHj1cEKPPms1qt90X+YhSnEEnIh+os2w2Is9sMX4okWMhmcG/ivQwy4lVJttWq6o5C6VyJoZ44mctFIdaPej85dcbKf1knpnTWjdeRM4Yj7FHr85GpeHeK1xkhmILHyMM5Qxvx00JXz6wwzX/2Q==",
+      "source_files": [
+        "done/IMG-20261223-WA0014.jpg"
+      ],
+      "image_hashes": [
+        "9188d78266ee69bbe59fac01d7b0afad3945610745f9e7c69b66aeee2dcd0ce7"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "3b2069ce6e92",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Drishti: A Legacy of Senior Artist",
+      "category": "Art",
+      "collective": false,
+      "organiser": "Primo Art Gallery",
+      "description": "A group exhibition of works by senior artists.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": "2026-12-23",
+      "start_time": "11:00",
+      "end_time": "19:00",
+      "venue": "LTC, Bikaner House, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a7fe62016573.jpg",
+      "thumb": "thumbs/a7fe62016573.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAgX/xAAiEAACAgEDBQEBAAAAAAAAAAABAgADEQQhMRIiUWHhE3H/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAH/xAAaEQACAwEBAAAAAAAAAAAAAAAAAQIREiED/9oADAMBAAIRAxEAPwDrta/dXWhOFC9QO6mN0WksrY6i+z9LCCOCMRWjpWxXVu4E7jPr7KhTXWcqpJG47vs31WuIcaSKwcjYbQmKbUsTKb4OD6PiEOWCzn0E1uAiAkjLeSPU1qL7ax0LWzWMOwYG8ooHH9jwoHGePMTtSKPBenVqqEU46gN8eYRnEIgn/9k=",
+      "source_files": [
+        "done/IMG-20261223-WA0015.jpg"
+      ],
+      "image_hashes": [
+        "a7fe62016573a341b22934ab7874fc4dd7cf241a32dc21ff977d6614aba8be9d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "6d2ba7b4e59e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "More Fossils on My Sandwich",
+      "category": "Art",
+      "collective": false,
+      "organiser": null,
+      "description": "An exhibition of paintings and marble-inlay works by Vaishali Narkar and Sanjeev Khandekar.",
+      "details": null,
+      "date": "2026-12-19",
+      "end_date": "2026-12-24",
+      "start_time": "11:00",
+      "end_time": "19:00",
+      "venue": "Main Art Gallery, Bikaner House, Pandara Road, near India Gate, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Poster invites visitors to the preview. RSVP to Sanjeev on +91 93234 69824 or vaishaliandsanjeev@gmail.com.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/73b4307d27a3.jpg",
+      "thumb": "thumbs/73b4307d27a3.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIDBAUB/8QAIBAAAgMAAgEFAAAAAAAAAAAAAQIAAxEhMQUEEjJRYf/EABcBAQEBAQAAAAAAAAAAAAAAAAADAgT/xAAXEQEBAQEAAAAAAAAAAAAAAAABAAIR/9oADAMBAAIRAxEAPwDGWtg+bx2JteJ9Oyix2GDjDFq8VY1ik1lAO9OzWFQSsIq9d/srvQHCzkV63UqDLsI9fC4d4hOepOxUZuRQ6N0JG4HMiT5RK57h9wlYwiX/2Q==",
+      "source_files": [
+        "done/IMG-20261223-WA0016.jpg"
+      ],
+      "image_hashes": [
+        "73b4307d27a3936f0047932f472adb5ba5e77c59d3b485d975bb372bbb561112"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23"
     }
   ]
 }
