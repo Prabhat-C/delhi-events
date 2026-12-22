@@ -12374,40 +12374,6 @@
       "added": "2026-12-14"
     },
     {
-      "id": "f6a24e9a9ea2",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "जश्न-ए-अमृत 2027",
-      "category": "Festivals",
-      "organiser": "DFTT (Documentary Film & Theatrical Trust), Hindi Bhawan and Braj Kala Kendra",
-      "description": "A three-day cultural festival inspired by the creative vision of Padma Bhushan Amritlal Nagar, spanning literature, films, theatre, music and discussions. The tagline reads \"where stories become culture.\"",
-      "details": null,
-      "date": "2027-01-01",
-      "end_date": "2027-01-03",
-      "start_time": null,
-      "end_time": null,
-      "venue": "Hindi Bhawan, 11, Vishnu Digambar Marg (Raouse Avenue), near Bal Bhawan, New Delhi - 110002",
-      "registration_link": "https://jashneamrit.com",
-      "confidence": "high",
-      "notes": "",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/e3263bcd82c0.jpg",
-      "thumb": "thumbs/e3263bcd82c0.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMEBf/EACMQAAICAQMDBQAAAAAAAAAAAAECAxEABAUhEyJBMWGBobH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGREAAgMBAAAAAAAAAAAAAAAAAAECEUFh/9oADAMBAAIRAxEAPwDciLR7SZY0ZnjYkKGP3Xrj9KZdZthsNDIwIUgkfOI2/nblvwx/crgHYffg5EcZtPV0nj0qgHqopYm+4XWGOkAUgC6rybwwYk3R/9k=",
-      "source_files": [
-        "done/Screenshot 2026-12-14 at 3.07.45 PM.png"
-      ],
-      "image_hashes": [
-        "e3263bcd82c08a476b7eec60fbf925d5fd25dbdaf32fdf6b1db36fbf8dca6191"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-medium",
-      "added": "2026-12-14"
-    },
-    {
       "id": "210983366303",
       "status": "published",
       "grouping_uncertain": false,
