@@ -15686,6 +15686,146 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-23"
+    },
+    {
+      "id": "aa685833aa46",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Dr. Kapila Vatsyayan Memorial Lecture: The Eternal Wisdom of Tirukkural",
+      "category": "Talks",
+      "collective": false,
+      "organiser": "Indira Gandhi National Centre for the Arts (IGNCA), Kala Nidhi Division",
+      "description": "A memorial lecture on the eternal wisdom of the Tirukkural, delivered by Dr. Sudha Seshayyan, with Dr. Sachchidanand Joshi chairing and Prof. (Dr.) K. Anil Kumar giving the welcome and introduction.",
+      "details": null,
+      "date": "2026-12-23",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Samvet Auditorium, IGNCA, Janpath, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/051a4d474d45.jpg",
+      "thumb": "thumbs/051a4d474d45.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAECAwQFBv/EACYQAAEEAQMEAQUAAAAAAAAAAAEAAgMREgQhMQUiQVETQmFxcqH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAAH/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8A9FM7Vxy4xCLAntycbP8AFOUsb3XId6OI4BreledzG6jTtdWTicbO/HhRKaldsD+UCXjeSCSTd+kSI23jz90UnJk6jP8AL9GzqHbwsb+ozucScb/VETgtrT6uVzDePPpERYn/2Q==",
+      "source_files": [
+        "done/IMG-20261223-WA0021.jpg"
+      ],
+      "image_hashes": [
+        "051a4d474d4576735d53e688aec87bf9878485f886fe9df6c3caba09c6422923"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "63734c29e5f2",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Van Gogh & Dutch Masters: Visions of Clouds and Trees",
+      "category": "Art",
+      "collective": false,
+      "organiser": "National Gallery of Modern Art (NGMA) in collaboration with Drents Museum, The Netherlands",
+      "description": "An exhibition of works by Van Gogh and Dutch masters, presented under the theme Visions of Clouds and Trees.",
+      "details": null,
+      "date": "2026-12-23",
+      "end_date": "2027-04-04",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Jaipur House, Shershah Road, near India Gate, Delhi High Court, New Delhi-110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/5ee84d0890f1.jpg",
+      "thumb": "thumbs/5ee84d0890f1.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAECBAUGA//EACkQAAEDAQcBCQAAAAAAAAAAAAEAAgMRBAUSEyExcbEiMkFCUWGh0fD/xAAZAQACAwEAAAAAAAAAAAAAAAACBAABAwX/xAAbEQACAgMBAAAAAAAAAAAAAAAAAQQREhNRMf/aAAwDAQACEQMRAD8A0QxF3mp7kJcBpTMdvvpVQzBMy0SSRUBcSAaD7Uotc4g4WnQft1qL0dACBuTyhK3UakBChRR3tHnZb2Wgxgdkt58VHuy8XWUMimmGW0EaAn0p1+FWzd8prdzykdz9o6qjJLGzS2a9IpIsUxEb67DqhZ9CNSHwBw10/9k=",
+      "source_files": [
+        "done/IMG-20261223-WA0022.jpg"
+      ],
+      "image_hashes": [
+        "5ee84d0890f18dea4b4f21948e02d23aa794aa5a78537a2880e2d0688ba2edc2"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "1914725df58d",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bhikhari Thakur Jayanti Samaroh 2026",
+      "category": "Theatre",
+      "collective": false,
+      "organiser": "Maithili-Bhojpuri Akademi Delhi and Babu Shivaji Rai Foundation (Trust), Delhi",
+      "description": "A commemoration of Bhikhari Thakur with a 30-minute seminar on his personality and works, followed by the Bhojpuri play Ganga Snan.",
+      "details": null,
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "17:30",
+      "end_time": "19:30",
+      "venue": "Rajendra Bhawan, Bhawan No. 210, Deendayal Upadhyaya Marg, ITO Metro Gate-1, New Delhi-01",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d62e5d3310ea.jpg",
+      "thumb": "thumbs/d62e5d3310ea.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAQFAwEC/8QAJBAAAQQBAgYDAAAAAAAAAAAAAQACAxExBCESE0FhcYEykqH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAgT/xAAdEQACAQQDAAAAAAAAAAAAAAAAAQIRExQhA0FR/9oADAMBAAIRAxEAPwBgAjpffqvJBcXEXvnstCyIGnEAn1an6nVGHVSRNiYWsOTlAuNpbFTq9DgYW5JPvCElFrnlp4oWXfRCBwlUXY/IQ57SQKFXYzSylijlldIRu43hRea+t3uPlxXRM+/kfsVvx5dszXEiw3TMF7fiFL5sh35jx4cUKcaXpd0//9k=",
+      "source_files": [
+        "done/IMG-20261223-WA0023.jpg"
+      ],
+      "image_hashes": [
+        "d62e5d3310ea1fd04450c56caa58a33f5d6a0bacf38f912558ef841a4fc54674"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "55b7adc77eb8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "सावित्रीबाई फुले: लेखन, चिंतन व व्यक्तित्व",
+      "category": "Talks",
+      "collective": false,
+      "organiser": "Satyashodhak Foundation",
+      "description": "A seminar and discussion on Savitribai Phule's writings, thought and personality, covering education, caste annihilation, women's liberation, religion and culture, and language.",
+      "details": null,
+      "date": "2027-01-03",
+      "end_date": null,
+      "start_time": "12:00",
+      "end_time": null,
+      "venue": "BTR Bhawan, 13-A, Vishnu Digambar Marg, Rajiv Avenue, Mata Sundari Railway Colony, Mandi House, New Delhi (near ITO Metro, Gate No. 2)",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/2f4be424836e.jpg",
+      "thumb": "thumbs/2f4be424836e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAdABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDAQb/xAAgEAACAgICAgMAAAAAAAAAAAABAgARAxIhMWGBIkFR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQIA/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AOkVQcZ5CmuLMzGp2+bgivviUYIqrst35maomUKV2vqpEVUnUXCVyKA1DgQkljMSgqrHVxdnLAnUAeoqsaFV7FxiW/QfGojWM7bNZhIM5uEGf//Z",
+      "source_files": [
+        "done/IMG-20261223-WA0024.jpg"
+      ],
+      "image_hashes": [
+        "2f4be424836e3600a3c4e1f718cd7292a0e81eb83680530c37fdf7aedaff5ab1"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23"
     }
   ]
 }
