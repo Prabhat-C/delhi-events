@@ -15826,6 +15826,149 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-23"
+    },
+    {
+      "id": "ea4268828966",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Him Utsav 2026",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": null,
+      "description": "A celebration of the craft, culture and cuisine of Himachal Pradesh, with folk music, dance and a traditional Himachali fashion show.",
+      "details": "Get ready for two unforgettable evenings of folk music, dance, and traditional fashion at Him Utsav 2026:\n\nPahadon Ki Goonj (Cultural Performances):\nDec 24 | 4:00 PM – 8:00 PM\nDec 25 | 3:00 PM – 7:00 PM\n\nHim Paridhan (Himachal Fashion Show):\nDec 25 | 7:00 PM\n\nDilli Haat, INA, New Delhi\n\nCome experience the rich heritage, craft, and culture of Himachal Pradesh!",
+      "date": "2026-12-24",
+      "end_date": "2026-12-25",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Dilli Haat, INA, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Cultural performances run 4:00 PM to 8:00 PM on 24 Dec and 3:00 PM to 7:00 PM on 25 Dec; the Himachal Fashion Show is at 7:00 PM on 25 Dec.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/b0b5afd1532b.jpg",
+      "thumb": "thumbs/b0b5afd1532b.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQBBQIDBv/EACYQAAIBAwMDBAMAAAAAAAAAAAECAwAEEQUSITFBURMUInFhscH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgME/8QAGhEBAAMBAQEAAAAAAAAAAAAAAQACERIhA//aAAwDAQACEQMRAD8AiwezwwnjXeThWY8HyKb2acycmBl8qwyaXht3mt1YBUPbe3X8isZrCSR5FiijhAwwZnxvYfXakr9AcZa9Fd2IzCJ5n9EEoDgblwaKm4gMThZV2vjJ6c0UHlfJrpvJssYtQiEEUSzRo8a7XD9/GK3PqlvMSscgQL0Eo2j7HBrk5SfcTDJxlv3VhY/KH5c4PGaRqHslyPsd1OVbq69SNt4CgbumTRVdByhJ8/wUUcyVDDJ//9k=",
+      "source_files": [
+        "done/IMG-20261223-WA0030.jpg",
+        "done/IMG-20261223-WA0031.jpg"
+      ],
+      "image_hashes": [
+        "b0b5afd1532b0504986c99a90946b6193506f671bfb05547b5d011c2cfdf278e",
+        "e58ac7634e52de48efda7b21305243f257507a94ffc8f0968489f8228b77c046"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "c961e1948c6c",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Mushaira-Kavisammelan",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Bol Kabeera",
+      "description": "A mushaira and kavi sammelan featuring poets including Farhat Ehsaas, Vijendra Singh Parwaz, Nadeem Farrukh, Radhika Shayara and others.",
+      "details": null,
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "17:30",
+      "end_time": null,
+      "venue": "Indian Islamic Cultural Centre, Lodh Road, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/b82671193931.jpg",
+      "thumb": "thumbs/b82671193931.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAUEAgP/xAAoEAACAQQBAwEJAAAAAAAAAAABAgMABBESMSFBYQUTIiMkUXGB0fH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwH/xAAZEQEBAQADAAAAAAAAAAAAAAABABESMVH/2gAMAwEAAhEDEQA/AKljZ2VoWgjg1k1X4jrncntk9/FbRDEzaSpF73QDUdfHNSbia6mkVWEiJsdVC51PAOfGM/msavdpLpG1wMMCW0PIGM54/lSwqgz1X0O2W6HscxKVzqvUcn60qhO8kwieQEPp1B+5pR1I8TyrEjIGq4PiuVb5x4wq6hAeO5z+qUp2XhcAFlz1OvOPJpSlB7mX/9k=",
+      "source_files": [
+        "done/IMG-20261223-WA0032.jpg"
+      ],
+      "image_hashes": [
+        "b826711939317a8b35de6679935be2d7e71f16f54aecf914dc4f4301300e9abc"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "5acccc5059bb",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Rang, Raag & Rhythm",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "Pratibhalaya",
+      "description": "A celebration of theatre, kathak, music and more, with Mr. Manoj Kumar Chadha as guest of honour.",
+      "details": null,
+      "date": "2027-12-27",
+      "end_date": null,
+      "start_time": "16:30",
+      "end_time": null,
+      "venue": "Akshara Theatre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/741778e0e51f.jpg",
+      "thumb": "thumbs/741778e0e51f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAPABQDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFAf/EACMQAAIBAwQBBQAAAAAAAAAAAAECAwAEEQUSITETFEFhseH/xAAVAQEBAAAAAAAAAAAAAAAAAAADAv/EABoRAQACAwEAAAAAAAAAAAAAAAEAEQIDIVH/2gAMAwEAAhEDEQA/AKllbww2cM5JSTxqSx65HWKb2RqoZGAz7qmai2er2s8KWt0CQ0YG7k8fPHdU1ms7e0EZkbxIOzkn6oUbv2WAcmNptjJgtAGIGMsrE0UlNrKsw9NKyxgY5H5RRuxxa7FNVl8n/9k=",
+      "source_files": [
+        "done/IMG-20261223-WA0034.jpg"
+      ],
+      "image_hashes": [
+        "741778e0e51f2ca18dc862c47b6fdfc29c0d8dfb399e74745f4ed327ba7dd185"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "8b2deeb698f3",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Kala Sankul",
+      "category": "Talks",
+      "collective": false,
+      "organiser": "Sanskar Bharti",
+      "description": "A manchiya kala sangoshthi on song and music in Indian theatre, with vocal performances and a talk by Dr. Shailesh Srivastava.",
+      "details": null,
+      "date": "2026-12-27",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Kala Sankul, 33 Pt. Deen Dayal Upadhyay Marg, New Delhi (near ITO Metro, Gate 1)",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/38131e0f189f.jpg",
+      "thumb": "thumbs/38131e0f189f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAwABAgX/xAAgEAACAgEFAAMAAAAAAAAAAAAAAQIRIQMSMUFhIpGy/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEE/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEB/9oADAMBAAIRAxEAPwD3JNJVaToPTlUnc0089nWo9qt/mw4STk+W7x8TK05T4eSJYWSCD1Fz35wFCL3d/Yrk5LLM9spSQtRy7IzcyIP/2Q==",
+      "source_files": [
+        "done/IMG-20261223-WA0035.jpg"
+      ],
+      "image_hashes": [
+        "38131e0f189fbdbecaec7a70cd34846abc7700ef5f8d0a7e847af6cd3cc90a6c"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-23"
     }
   ]
 }
