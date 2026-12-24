@@ -16229,6 +16229,44 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-24"
+    },
+    {
+      "id": "4d1e2f18aec9",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Deck the Walls: Art in Basti",
+      "category": "Art",
+      "collective": false,
+      "organiser": "Ministry of Commons",
+      "description": "A community street-art event where anyone can paint a wall in the basti, taking art out of galleries and onto the streets. No artist experience is needed.",
+      "details": "we’ve got a wall. you’ve got the weekend.\nthis christmas, we’re taking art out of galleries and onto the streets. come paint with us, bring a friend, experiment, make a mess. you don’t have to be an artist to be part of this. the idea is simple, art should be for everyone. see you at art in basti, 26th & 27th december, 12 pm onwards at inderpuri halt, new delhi. open to everyone.",
+      "date": "2026-12-26",
+      "end_date": "2026-12-27",
+      "start_time": "12:00",
+      "end_time": null,
+      "venue": "Inderpuri Halt, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/45d2b6da80d3.jpg",
+      "thumb": "thumbs/45d2b6da80d3.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwX/xAAiEAACAgIBAwUAAAAAAAAAAAAAAQIREiEDEzEyUWFxkaH/xAAYAQADAQEAAAAAAAAAAAAAAAABAgQABf/EABkRAQEBAQEBAAAAAAAAAAAAAAEAAhEDMf/aAAwDAQACEQMRAD8A8FwebWU0tmlmlebdb2vajS4pb3DY6Mr7xJu3ePNPhTig8fOTB1jGUVV18ICrUZwAHK2r8fwuS9H9AAmNJMgAbkDbf//Z",
+      "source_files": [
+        "done/IMG_20261225_033536~2.jpg",
+        "done/IMG_20261225_033536.jpg"
+      ],
+      "image_hashes": [
+        "45d2b6da80d321755053892f7a487a732152c68dffae9b279398f2134c12a9b5",
+        "cffe8afb10984f1db7b6814d23e9aad951ee625382449b9343d74f7e330bf7df"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-25"
     }
   ]
 }
