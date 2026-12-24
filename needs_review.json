@@ -1,19 +1,3 @@
 {
-  "review": [
-    {
-      "id": "266f8abdc469",
-      "status": "published",
-      "title": "Naad Gunjan Festival",
-      "date": "2026-12-28",
-      "confidence": "high",
-      "reasons": [
-        "possible duplicate of '4th Naad Gunjan Delhi Chapter 2026' (08dee819143d): same date and start time, and one venue is worded as a longer version of the other"
-      ],
-      "poster": "posters/345321b351b5.jpg",
-      "thumb": "thumbs/345321b351b5.jpg",
-      "source_files": [
-        "done/IMG-20261224-WA0015.jpg"
-      ]
-    }
-  ]
+  "review": []
 }
