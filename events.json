@@ -16051,6 +16051,184 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-24"
+    },
+    {
+      "id": "3d13ad035fa6",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Gharana Festival 2027",
+      "category": "Music",
+      "collective": false,
+      "organiser": "Swaranjali Delhi",
+      "description": "A music festival dedicated to Padma Shri Pandit Manilal Nag, featuring vocal, instrumental and percussion artists from the Swaranjali community.",
+      "details": null,
+      "date": "2027-01-02",
+      "end_date": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "venue": "C. D. Deshmukh Auditorium, India International Centre, New Delhi-110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Performers include Smt. Smita Virmani, Dr. Neepa Choudhury, Shri Soumitra Thakur, Dr. Rita Dev, Pt. Ajay Prasanna and others; anchor Smt. Pratima Sharma.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/804f987ccf79.jpg",
+      "thumb": "thumbs/804f987ccf79.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAUDBAb/xAAlEAACAQQCAQMFAAAAAAAAAAABAgMABBEhEjETUWGhBUGBseH/xAAXAQADAQAAAAAAAAAAAAAAAAAABAUB/8QAHBEAAwACAwEAAAAAAAAAAAAAAAERIVEDBBMU/9oADAMBAAIRAxEAPwChMnHkol5SBslS+O6xd1EYYvhDrkGJ/Q9qp3v0+KbMgfjIBnRzvHpXn7ezuo7g28fNEClgVGM5+xBOB38VP+ZbGVyOFG2t/KjPDdtKpY7Bzj2pVOxtEt4PGjMVBOCzDPxSsfXbeGHps5bkXxuwYYRcRDskBcb6/tbJE3iVpo/CxG04g4/NKVQmRa1HValjGdKqhsL1setKUogH/9k=",
+      "source_files": [
+        "done/1798134159476.jpg"
+      ],
+      "image_hashes": [
+        "804f987ccf79d925a75943ff963809caade39224666db10fceddd3f78a65ff92"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "8b27362f1716",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "SAHMAT 38th Safdar Hashmi Memorial",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "SAHMAT",
+      "description": "A commemorative cultural festival in memory of Safdar Hashmi, with street theatre, music, dance, an exhibition, a calendar and food from Old Delhi.",
+      "details": null,
+      "date": "2027-01-01",
+      "end_date": null,
+      "start_time": "13:00",
+      "end_time": null,
+      "venue": "HKS Surjeet Bhawan, 10-12 Inderjit Gupta Marg, behind Mata Sundari College (Near Bal Bhawan, ITO), New Delhi-110002",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Metro: ITO gate no. 2; rickshaw from metro is best.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/46eee843c7e2.jpg",
+      "thumb": "thumbs/46eee843c7e2.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBBQYD/8QAKRAAAgEEAgAEBgMAAAAAAAAAAQIDAAQREgUhIjFRYRRCcYGRobHB0f/EABcBAAMBAAAAAAAAAAAAAAAAAAACBAP/xAAdEQACAQUBAQAAAAAAAAAAAAAAAQIDERIhUUFx/9oADAMBAAIRAxEAPwBgNe3MCx3EltIkzagxPggDsjOO/tSfIxWkLCL4dn081jbxAEdHOK7QNdCOJ45YyqgMwEQGSRjvB9Kl7a5uZpJNk2ZRgajoAfWoFnGSc7WKXFrXv0z8mjPm3tpgnuc/1RV0eMuskq+oJzgKOv3RVW+C4rqItJhDa4kZm2Y+ppmLk4bfDl2UeR8BpeeZzKcEKAAAFAA/ApfkZXHEthvnH801WkqkUpGCdiyfnrYN0+ffU/5RWMY7nZuyaKcD/9k=",
+      "source_files": [
+        "done/1798134159483.jpg"
+      ],
+      "image_hashes": [
+        "46eee843c7e2884093f2ed369535cc07707c99be63abe1c15a66609c812a2938"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "c90ed633ae9f",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Delhi Story Utsav 2026",
+      "category": "Theatre",
+      "collective": false,
+      "organiser": "Cheshta Care Foundation",
+      "description": "The 13th edition of a storytelling festival, held in collaboration with Search Years.",
+      "details": null,
+      "date": "2026-12-27",
+      "end_date": null,
+      "start_time": "12:00",
+      "end_time": "14:00",
+      "venue": "Kalasthali Amphitheatre, Rezang La Marg, Palam Vihar, Gurugram",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Supported by IWC Delhi Achievers, Dist 301.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/879ef3792860.jpg",
+      "thumb": "thumbs/879ef3792860.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUBAgMG/8QAKRABAAEDAwIDCQAAAAAAAAAAAQIAETEEEiEDBUFRcRMiM2KCkaHR4f/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREh/9oADAMBAAIRAxEAPwDp2MReIn0lFoMSxE83aVM2zsDaMb7nGcVWN43SzYWwZ/NcpONLHsg97Y3+UorSJeI2S5i+KKi8LHW6lgMtEyRRNxwef8rCPdetsgy7f1CchdoYtbjGf1TJ+JL1qfBpAt1ndNZ0dQw6WnlOFuGMF+/GaKaHj60VMhj/2Q==",
+      "source_files": [
+        "done/1798134159490.jpg"
+      ],
+      "image_hashes": [
+        "879ef3792860c10cf0d91900c8358caf121cbd797806a40675f3b056253a8a66"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "73787492e7fd",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The Big Aaaaart Club: Holiday Special",
+      "category": "Art",
+      "collective": false,
+      "organiser": "The Art Gurr",
+      "description": "An art picnic with music, greenery and yellow mats, plus creativity stations where you can doodle away with friends. Dress code is an ugly Christmas sweater.",
+      "details": null,
+      "date": "2026-12-27",
+      "end_date": null,
+      "start_time": "12:00",
+      "end_time": "18:00",
+      "venue": "South Delhi",
+      "registration_link": "https://luma.com/137vkccp",
+      "confidence": "medium",
+      "notes": "Dress code: Ugly Christmas Sweater. Exact venue within South Delhi not stated.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e2de9d364ff2.jpg",
+      "thumb": "thumbs/e2de9d364ff2.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQDBQECBv/EACoQAAIABAUDAgcAAAAAAAAAAAECAAMEEQUSISIxE0FhFIE0NVFxcrHR/8QAGAEAAwEBAAAAAAAAAAAAAAAAAQMEAgX/xAAeEQACAgICAwAAAAAAAAAAAAABEQACAxIhMTNhsf/aAAwDAQACEQMRAD8A3w+rZQKdm5Gxvp41iao6M0NlDFk02jg+YXasl+gaSubNlUDTuPPaJKSpVaclJJM1TuCnse9oj9CdCwPkSjeHygKe7XJZr3teCEmmFmLSakoh1y5ytv794IBpz39iDZlxYzZglKb3W1huhukp6hunUNOEtTqBySIqhx7x0WEfAJ+RjQDKMtzHSjEytJTPcuQWvrewMEU+LfMJvt+oILXETXBsG5//2Q==",
+      "source_files": [
+        "done/1798134159496.jpg",
+        "done/1798134159510.jpg"
+      ],
+      "image_hashes": [
+        "e2de9d364ff21ecf1716530bb3340fb5a91f616be2da0dd6a78c0d98cb462613",
+        "302069f86c4152cfa20e7d1fc041b1c30bd00f4c9f0a15389d799cd7aee2c87d"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "513ccf1284c7",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bin Baati Ke Deep",
+      "category": "Theatre",
+      "collective": false,
+      "organiser": "Pancham Theatre",
+      "description": "A stage production of Shankar Shesh's play Bin Baati Ke Deep, directed by Noor Khan, presented by Pancham Theatre.",
+      "details": null,
+      "date": "2026-12-25",
+      "end_date": "2026-12-26",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "LTG Theatre, Blank Canvas, Mandi House, Copernicus Marg, Delhi 110001",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry free.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/4c12a05dc994.jpg",
+      "thumb": "thumbs/4c12a05dc994.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAQFAQMG/8QAKBAAAgEDAwMCBwAAAAAAAAAAAQIDABESBCExEyJhQVEUMkJxgZGh/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDAP/EABcRAQEBAQAAAAAAAAAAAAAAAAABEYH/2gAMAwEAAhEDEQA/AOcQwoQGEmd9u62Pv6VvnaOy5pIV22y3b+e9qzIUM6RovTcnLJfp28GqCaKdhpZnIC9rFWk+Y8n7elS1WRM+DdgHzIy3580VTmmjjKpCCEUWAJ4ootxI08ix6mIqTcJuQeDT+pm6Ua9EsFtZlJuLfnipsIBYAqCBxtTRjQwSsVBK2A8ULByiGPSsGKyEDLa7WopMgHlR+qKcuP/Z",
+      "source_files": [
+        "done/1798134159504.jpg"
+      ],
+      "image_hashes": [
+        "4c12a05dc9943448210f59aba2e399d61ac97dd855070911e0065698d1e81d64"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-24"
     }
   ]
 }
