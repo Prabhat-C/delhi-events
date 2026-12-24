@@ -4863,5 +4863,26 @@
     "event_id": "08dee819143d",
     "title": "4th Naad Gunjan Delhi Chapter 2026",
     "processed": "2026-12-24"
+  },
+  "52151e20d4de4211089a8abb7a482d538fa890936fb6b2e7a932f8594ceb9a4e": {
+    "file": "IMG-20261224-WA0011.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "e6a121534f73",
+    "title": "Fantastic Voyage",
+    "processed": "2026-12-24"
+  },
+  "fa88d3dc3456a4747a7240adfb9798cacafcb784daea3f8d66ae0bdfb87bbbf8": {
+    "file": "IMG-20261224-WA0012(1).jpg",
+    "outcome": "duplicate_event",
+    "event_id": "fad211c11ee6",
+    "title": "Daastan-e-Rafi",
+    "processed": "2026-12-24"
+  },
+  "345321b351b508a5435a8bc8005fae3e9dfbaa360e69ea6f7f3ecc7c14a00871": {
+    "file": "IMG-20261224-WA0015.jpg",
+    "outcome": "published",
+    "event_id": "266f8abdc469",
+    "title": "Naad Gunjan Festival",
+    "processed": "2026-12-24"
   }
 }

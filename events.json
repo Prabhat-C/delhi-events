@@ -12626,12 +12626,15 @@
       "thumb": "thumbs/5dd0c1016c01.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAECBAX/xAAiEAABBAICAQUAAAAAAAAAAAABAAIDEQQhIzESIkFRceH/xAAYAQACAwAAAAAAAAAAAAAAAAAAAQMEBf/EABsRAAICAwEAAAAAAAAAAAAAAAABERICAyFB/9oADAMBAAIRAxEAPwDBLPHEeQvAvsDS2w4xnxmTMkaGOF2TS52ViukJc31fAJK2xvmbjiEScYFBpKo5Lig2Z2Wa8KolV3R+kSJgInl3lZo+1fqOjc3Z1aqpHaOiqwNBFKIGf//Z",
       "source_files": [
-        "done/IMG-20261215-WA0007.jpg"
+        "done/IMG-20261215-WA0007.jpg",
+        "done/IMG-20261224-WA0011.jpg"
       ],
       "image_hashes": [
-        "5dd0c1016c018c1824635dbc2770605029a9744707c76daffb8d35f62c2a25d6"
+        "5dd0c1016c018c1824635dbc2770605029a9744707c76daffb8d35f62c2a25d6",
+        "52151e20d4de4211089a8abb7a482d538fa890936fb6b2e7a932f8594ceb9a4e"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
@@ -13684,16 +13687,25 @@
       "thumb": "thumbs/f23acb31af82.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYBBAUD/8QAKhAAAgEDAwAJBQAAAAAAAAAAAQIDAAQRBRIhExUiQUJRcYGxMTJhcqH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQMC/8QAHREAAgIBBQAAAAAAAAAAAAAAAAEREgIhQVFSYf/aAAwDAQACEQMRAD8A6Wus3rh3itUYFj9zt68VY64v+M2kXP7YrKjtLVNHedyZJZBlDu2lD5Dz76zUbkZ5HvWKostRlbWtRQ4Fij55yu44opdl7LADI4/IopQOEX7VJVjt4pYXMTwsrExsQpJJGcCq0dhPtz0THI+jRtx/Kd/CPU/NR30X8JQ9mJD2NyWIWBzjg7VNFPXib2+BRRdcCjLsf//Z",
       "source_files": [
-        "done/IMG-20261218-WA0001.jpg"
+        "done/IMG-20261218-WA0001.jpg",
+        "done/IMG-20261224-WA0012(1).jpg"
       ],
       "image_hashes": [
-        "f23acb31af82f3fd68a8f85f7307932a8be20e2f69ee4947b12113ca7b150bd3"
+        "f23acb31af82f3fd68a8f85f7307932a8be20e2f69ee4947b12113ca7b150bd3",
+        "fa88d3dc3456a4747a7240adfb9798cacafcb784daea3f8d66ae0bdfb87bbbf8"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
-      "added": "2026-12-18"
+      "added": "2026-12-18",
+      "extra_posters": [
+        {
+          "poster": "posters/fa88d3dc3456.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQFBgIDB//EACgQAAICAQMCBAcAAAAAAAAAAAECAxEABAUhEpEVUVJhFCIxQXLR8P/EABYBAQEBAAAAAAAAAAAAAAAAAAEDAP/EAB0RAAICAQUAAAAAAAAAAAAAAAABERJRISIxYaH/2gAMAwEAAhEDEQA/ADT6/byGPhQlF/aFBX8M3/G7aCB4OoJ+g6ExCLSvBtL6g6mRW4aNYz8tGuD7/rEk1k1gNNJX5Vk4KqGS0u4bVG1PtKgkXXQmGRUmrnVgFneq9V4ZoGEMQyI8MGlnoB9MWUs1UeSD2xOKFqDUDYsU9ZfZUQsLVe3vmHQvpHbG3RPVcMocquX5DHjzvDOgOqiqAHHlhhZYDfnw/9k="
+        }
+      ]
     },
     {
       "id": "a156becf889d",
@@ -16033,6 +16045,41 @@
       ],
       "image_hashes": [
         "20e75438c2ae319553bae7347944b5eac80830d55e0810e52ad813a9f483faa8"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "266f8abdc469",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Naad Gunjan Festival",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "Ninaad Foundation",
+      "description": "A music and dance festival featuring the artists shown on the poster.",
+      "details": null,
+      "date": "2026-12-28",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Stein Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Open to all. Entry on first come, first serve basis.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/345321b351b5.jpg",
+      "thumb": "thumbs/345321b351b5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYCAwUE/8QAJhAAAgEEAQMDBQAAAAAAAAAAAQIDAAQREiEFE2EGMUEjQnGBof/EABYBAQEBAAAAAAAAAAAAAAAAAAEDAv/EACARAAIABQUBAAAAAAAAAAAAAAABAgMEEkERExRRkfD/2gAMAwEAAhEDEQA/ALr7oEVjCJWkaXnXVIFz/TWR1GyhtprcQSNMk8YkVtdfc4AxzWj6l6jPDPcRR3EPYdgRq31EYDBHj81hC6lea12k7jJHhMnzwKFAmWdRMWTohgScMWDIUbQjA+KKtgBR51dSjdw5UnkHAopshDkTex1ktrOWRiSN2POT81GWwjjhZljMrKMhQcE+M54pXj9jUqxcV2WsjNaFmiJexZDt97Bif3RSlRReLp9c/en/2Q==",
+      "source_files": [
+        "done/IMG-20261224-WA0015.jpg"
+      ],
+      "image_hashes": [
+        "345321b351b508a5435a8bc8005fae3e9dfbaa360e69ea6f7f3ecc7c14a00871"
       ],
       "source_labels": [
         "poster"
