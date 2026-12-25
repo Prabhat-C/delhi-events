@@ -16269,41 +16269,6 @@
       "added": "2026-12-25"
     },
     {
-      "id": "4770e6db3c0a",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "Nrityajyoti Festival Performances",
-      "category": "Dance",
-      "collective": false,
-      "organiser": "Foundation for Developed India",
-      "description": "A dance festival featuring Manipuri, Bharatanatyam, Mohiniyattam, Kathak and Kuchipudi performances by artists and their gurus.",
-      "details": null,
-      "date": "2026-12-25",
-      "end_date": null,
-      "start_time": "17:00",
-      "end_time": null,
-      "venue": "Triveni Kala Sangam",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/432e35e632b0.jpg",
-      "thumb": "thumbs/432e35e632b0.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAwH/xAAkEAACAgICAQMFAAAAAAAAAAABAgARAyEEMRIiQVFhcXLB0f/EABcBAAMBAAAAAAAAAAAAAAAAAAABBAL/xAAcEQACAgIDAAAAAAAAAAAAAAAAAREhAgMSEzH/2gAMAwEAAhEDEQA/AI+HhVsPq7Fi6X9zmdlxuUxBi3W1Xf2qKgUMRbAVdAmO2kKizu/mbgUkrEuSxBP1qE1QuAQGK0erhFyigiRsq+Ga0IYWQafr+TI5bAoMAfckGWcgBeYfEAbHX4zDk6x61fde/qMnW1qijrxdkzZPE6MJ2gQLA6hB+2NJQf/Z",
-      "source_files": [
-        "done/IMG-20261225-WA0009.jpg"
-      ],
-      "image_hashes": [
-        "432e35e632b0b67fed1ad49187c20eec82efff0e7212aea13a1c5fc09ce5ac2c"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-25"
-    },
-    {
       "id": "76322aff845d",
       "status": "published",
       "grouping_uncertain": false,
