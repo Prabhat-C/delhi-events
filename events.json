@@ -16267,6 +16267,117 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-25"
+    },
+    {
+      "id": "4770e6db3c0a",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Nrityajyoti Festival Performances",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Foundation for Developed India",
+      "description": "A dance festival featuring Manipuri, Bharatanatyam, Mohiniyattam, Kathak and Kuchipudi performances by artists and their gurus.",
+      "details": null,
+      "date": "2026-12-25",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Triveni Kala Sangam",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/432e35e632b0.jpg",
+      "thumb": "thumbs/432e35e632b0.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAwH/xAAkEAACAgICAQMFAAAAAAAAAAABAgARAyEEMRIiQVFhcXLB0f/EABcBAAMBAAAAAAAAAAAAAAAAAAABBAL/xAAcEQACAgIDAAAAAAAAAAAAAAAAAREhAgMSEzH/2gAMAwEAAhEDEQA/AI+HhVsPq7Fi6X9zmdlxuUxBi3W1Xf2qKgUMRbAVdAmO2kKizu/mbgUkrEuSxBP1qE1QuAQGK0erhFyigiRsq+Ga0IYWQafr+TI5bAoMAfckGWcgBeYfEAbHX4zDk6x61fde/qMnW1qijrxdkzZPE6MJ2gQLA6hB+2NJQf/Z",
+      "source_files": [
+        "done/IMG-20261225-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "432e35e632b0b67fed1ad49187c20eec82efff0e7212aea13a1c5fc09ce5ac2c"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "76322aff845d",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Itni Si Baat",
+      "category": "Theatre",
+      "collective": false,
+      "organiser": "Sukhmanch Theatre",
+      "description": "A play written by Upendranath Ashk and directed by Shilpi Marwaha.",
+      "details": "sukhmanchtheatre CHRISTMAS SPECIAL | इतनी सी बात\n\nCelebrate Christmas with an evening of theatre, stories and meaningful performances!\n\nSukhmanch Theatre presents इतनी सी बात, a play written by the renowned playwright Upendranath Ashk, directed by Shilpi Marwaha.\n\nFREE ENTRY!\n\n25th Dec Christmas Special\n6:00 PM\nLok Kala Manch Auditorium\n\nSeating is on a first-come, first-served basis.",
+      "date": "2026-12-25",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Lok Kala Manch Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry. Seating on a first-come, first-served basis.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/5a086b0702f2.jpg",
+      "thumb": "thumbs/5a086b0702f2.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQBAwUC/8QAJhAAAgEDAgYCAwAAAAAAAAAAAQIDAAQREiETMTJBcZEFIkKB0f/EABYBAQEBAAAAAAAAAAAAAAAAAAECA//EABcRAQADAAAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/ANL5azivrcw6+Gy7hgMj91nWfwkVpcx3M93EVj30gbnHLnW8EGkq2NJbUS34jl7pI20smvS8JdmGMqCMAds1lFtMk/oQ7hV9UVMSusYEjFm7k0VQU3bzrADbtGrZ3L5xj+0tBJe8VF4tuQT9sZJx3xvTjdK+a5HUvmjTa0sMn7D3RVZ6m80Upf/Z",
+      "source_files": [
+        "done/IMG-20261225-WA0012.jpg",
+        "done/IMG-20261225-WA0013.jpg"
+      ],
+      "image_hashes": [
+        "5a086b0702f29ad100ae56ce4bf8b2d92015267c71b7c95c1545d781c4747ed5",
+        "42063922f31b97831d124bbec77c4369d7ab0f110c6e889564ffb5f7230d9808"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "c3bb0b54a161",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Lights Out",
+      "category": "Theatre",
+      "collective": false,
+      "organiser": "Sukhmanch Theatre",
+      "description": "A mystery and suspense play by Manjula Padmanabhan, directed by Shilpi Marwaha.",
+      "details": "sukhmanchtheatre CHRISTMAS SPECIAL | LIGHTS OUT\n\nThis Christmas, step into the world of mystery, suspense and theatre!\n\nSukhmanch Theatre presents\n\nLIGHTS OUT\nA play by Manjula Padmanabhan, directed by Shilpi Marwaha.\n\n25th December\n2:00 PM\nAge: 16+\nFREE ENTRY\nLok Kala Manch, Lodhi Rd, New Delhi.\n\nSeating is on a first-come, first-served basis.\nArrive early to grab your seats!",
+      "date": "2026-12-25",
+      "end_date": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "venue": "Lok Kala Manch, Lodhi Rd, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Age 16+. Free entry. Seating on a first-come, first-served basis; arrive early.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/b77875b80e82.jpg",
+      "thumb": "thumbs/b77875b80e82.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQDBv/EACEQAQACAgIBBQEAAAAAAAAAAAEAAgMRIUExEhQzceGR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAED/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAECEf/aAAwDAQACEQMRAD8A4/EDcEVXRp1KM9q3xitrFePASfB81HoRZtkqGFC23Z19wJoiIFmG5jxhTJY716B5/se5yd2261zX9iJJWm5JJxhcL2bWsq+eP2IiVm//2Q==",
+      "source_files": [
+        "done/IMG-20261225-WA0014.jpg",
+        "done/IMG-20261225-WA0015.jpg"
+      ],
+      "image_hashes": [
+        "b77875b80e828df7484db164db09fac0a921da425300115465aec8822cade0a0",
+        "490d4984f24739df8d2d3dd92a24c2bfc819c62ce66f91e265e72c849f96b5a3"
+      ],
+      "source_labels": [
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-25"
     }
   ]
 }
