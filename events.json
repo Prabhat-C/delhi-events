@@ -14789,41 +14789,6 @@
       "added": "2026-12-20"
     },
     {
-      "id": "d821de09e626",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "अलख राष्ट्रीय कवि सम्मेलन",
-      "category": "Literature",
-      "collective": false,
-      "organiser": "Alakh Rashtriya Sahitya Sanskriti evam Shiksha Trust (Regd.)",
-      "description": "A national poetry gathering held to welcome the New Year 2027, featuring invited poets and guests from several cities.",
-      "details": null,
-      "date": "2026-12-26",
-      "end_date": null,
-      "start_time": "12:00",
-      "end_time": null,
-      "venue": "Maharana Pratap Mandir, Maharana Pratap Bhawan, III F-1/5, Nehru Nagar, Ghaziabad",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "Poster is in Hindi. Supported by Akhil Bharatiya Kshatriya Sabha and Maharana Pratap Smriti Nirman Samiti.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/5a149d86c27c.jpg",
-      "thumb": "thumbs/5a149d86c27c.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQDAQX/xAAlEAACAgICAQIHAAAAAAAAAAABAgMRACEEElEiYQUTQUKBofD/xAAWAQEBAQAAAAAAAAAAAAAAAAADAgT/xAAcEQACAgIDAAAAAAAAAAAAAAAAAQIREiEDQWH/2gAMAwEAAhEDEQA/AKo/iAkeRI4gTEwBA8bFH31+8pg5BlYdo6SjbXrITEOHGvJVqY7vp/ec0V5FKMOT2UqQo6ijsbr85glW2jbj1ZXIYmP24zz+RJJFIV7sPZk6nGE1Kxlx2tM78mFY7aGQvfpHU1Xm7zEqnQXxCrELdgkX9cYx3Kg1szJ9Rvig70bbYxjGRmy69P/Z",
-      "source_files": [
-        "done/IMG-20261220-WA0014.jpg"
-      ],
-      "image_hashes": [
-        "5a149d86c27c92b1f06d7cf4d7a2b174901de4d1edd840455bb2ab64bb6da091"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-20"
-    },
-    {
       "id": "4805ea60c178",
       "status": "published",
       "grouping_uncertain": false,
