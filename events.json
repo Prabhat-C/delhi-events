@@ -16378,6 +16378,76 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-25"
+    },
+    {
+      "id": "0df83fd66c3d",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "vanavasa | वनवास",
+      "category": "Art",
+      "collective": false,
+      "organiser": "Aekam",
+      "description": "A wildlife photography exhibition exploring the bonds between birds and mammals across Indian landscapes.",
+      "details": null,
+      "date": "2026-12-27",
+      "end_date": "2026-12-30",
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "venue": "Main Hall, Bikaner House, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/de6615602c41.jpg",
+      "thumb": "thumbs/de6615602c41.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBAX/xAAhEAACAQUBAAIDAAAAAAAAAAABAgMABBESITETUSJxwf/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABIRECQf/aAAwDAQACEQMRAD8A47SWgIVo5Drw4OM1K4kiZgLeN0XHdzkk0SknJCjUt6BSvqpQo4bKgnnh+qwlhMumiJk+MbLqfqilSNdcuqZPfT/KKkN70LIEaRAMDuTytVxFHLFFicAFj3XhqF1+McWvOUo7a2v7JoRg7G1Pxg7gjYHFFUZRLq8g2Yj2ik9FUP/Z",
+      "source_files": [
+        "done/Screenshot 2026-12-25 at 3.01.25 PM.png"
+      ],
+      "image_hashes": [
+        "de6615602c4189a3d21e9a04c9bda25600d70837250ec2191215538e99bf5ffb"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "2fa43aea14e8",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "DLF Artisanal Christmas Market",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": null,
+      "description": "A Christmas market with festive finds from independent makers, Christmas carols and alfresco lunch from home chefs.",
+      "details": null,
+      "date": "2026-12-25",
+      "end_date": "2026-12-26",
+      "start_time": "11:00",
+      "end_time": "17:00",
+      "venue": "Horizon Plaza, Golf Course Road, DLF 5, Gurugram",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/83284267961f.jpg",
+      "thumb": "thumbs/83284267961f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQL/xAAkEAABBAEDBAMBAAAAAAAAAAABAAIDESEEEkETMVFhI2KBkf/EABYBAQEBAAAAAAAAAAAAAAAAAAMBAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABEQISE//aAAwDAQACEQMRAD8Ax3HSU0ZJAzdp51WkGkMTGuDxlrrJH84wpXvjwdwx39HwnySxlx6IMZ2gNrF+0azHaZeaIax0g3MkoH6IXJknJO3qOHlCf0ROGdfG8taLLb5PdXxjTlwbLG8jiyMfiy9NmRtpshO0GzdAopRGaMggY6mtkaKwDwhRb3FjCSbIQs8oqbP/2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-25 at 3.01.40 PM.png"
+      ],
+      "image_hashes": [
+        "83284267961f95c75bce6af490d62a7cde7f5a082b0c675a977f37481eeba44e"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-25"
     }
   ]
 }
