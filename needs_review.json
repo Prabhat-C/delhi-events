@@ -1,20 +1,3 @@
 {
-  "review": [
-    {
-      "id": "73787492e7fd",
-      "status": "published",
-      "title": "The Big Aaaaart Club: Holiday Special",
-      "date": "2026-12-27",
-      "confidence": "medium",
-      "reasons": [
-        "confidence is medium"
-      ],
-      "poster": "posters/e2de9d364ff2.jpg",
-      "thumb": "thumbs/e2de9d364ff2.jpg",
-      "source_files": [
-        "done/1798134159496.jpg",
-        "done/1798134159510.jpg"
-      ]
-    }
-  ]
+  "review": []
 }
