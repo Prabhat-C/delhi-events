@@ -4989,5 +4989,26 @@
     "event_id": "2fa43aea14e8",
     "title": "DLF Artisanal Christmas Market",
     "processed": "2026-12-25"
+  },
+  "742e5ecf1954f20f94bb008ff12f68ddaf9c2ba28be83601cf2fe7754637d567": {
+    "file": "IMG-20261226-WA0002.jpg",
+    "outcome": "published",
+    "event_id": "c689e8e2cd14",
+    "title": "The Nun (1967)",
+    "processed": "2026-12-26"
+  },
+  "543ff87ec71bcc281c60834a93ce257324306bc07606c81b2ce42e64bd7604be": {
+    "file": "IMG-20261226-WA0003.jpg",
+    "outcome": "published",
+    "event_id": "d1bdad631417",
+    "title": "Denis Diderot: Discussion and Readings from Rameau's Nephew",
+    "processed": "2026-12-26"
+  },
+  "5cce3d2e6b0943b9e35df5bc218b87f1618daf7b291410d2b4cb0306c31460d2": {
+    "file": "IMG-20261226-WA0004(1).jpg",
+    "outcome": "duplicate_event",
+    "event_id": "4a5f39c11d87",
+    "title": "Janma Shatabdi Samaroh",
+    "processed": "2026-12-26"
   }
 }

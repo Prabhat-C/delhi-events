@@ -13255,18 +13255,27 @@
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAMCBQQGB//EACQQAAICAgAGAgMAAAAAAAAAAAECAxEABAUSITFRkRMiQXGx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIEA//EABcRAQEBAQAAAAAAAAAAAAAAAAABEjH/2gAMAwEAAhEDEQA/ALvV1o9eOo7pqpRXu8hrbPzySK0boq9mvv1rxjwWC3yigKstWKgi5JZXRQWkNkF/5ksUUrZ4dqySlmjPMe5Bq/WGZTX05hR8XeGJTy0mRNmUhYpIREVHR4yTf7vIrBuBiyy69jvcR6nNU4Tt7IcoNiUKPxzmst9vZnSElZpFNdwxGacCrr7hV+YhnrqVBA9YZz+bYmkkLPLIx8licMGTZf/Z",
       "source_files": [
         "done/IMG-20261216-WA0016.jpg",
-        "done/IMG_20261216_032156.jpg"
+        "done/IMG_20261216_032156.jpg",
+        "done/IMG-20261226-WA0004(1).jpg"
       ],
       "image_hashes": [
         "21700e4a74be1abff8db8b506c369b86cdd306fba7599a22b1e079f789dc1214",
-        "7dc1ae5c47662ce2948e773cdb6a1c8f5faca4060fb8290f90449b7df489da3b"
+        "7dc1ae5c47662ce2948e773cdb6a1c8f5faca4060fb8290f90449b7df489da3b",
+        "5cce3d2e6b0943b9e35df5bc218b87f1618daf7b291410d2b4cb0306c31460d2"
       ],
       "source_labels": [
+        "poster",
         "poster",
         "poster"
       ],
       "rung": "haiku-low",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "extra_posters": [
+        {
+          "poster": "posters/5cce3d2e6b09.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQCAwUG/8QAJBAAAgEEAQQCAwAAAAAAAAAAAQIAAwQRIRITMUFRBWEyccH/xAAXAQEAAwAAAAAAAAAAAAAAAAABAAID/8QAGREBAQEAAwAAAAAAAAAAAAAAAAEREiEx/9oADAMBAAIRAxEAPwBKyt+SByASd7jLWiqhACkfctsl40Nbwv5KYw+sgHqDB3rUlvbZz1XNGoUGMeIS69TNwcMvb3COQnfi3zbceoUPbsNR2o4VDyb16/kw1ZkrFEYqCc6kq9SoqZ6jH9mV9GF7qopuGwdfcJAoNHyRmEeQtf/Z"
+        }
+      ]
     },
     {
       "id": "dec0c40acd14",
@@ -16378,6 +16387,76 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-25"
+    },
+    {
+      "id": "c689e8e2cd14",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The Nun (1967)",
+      "category": "Film",
+      "collective": false,
+      "organiser": "Progressive Artists' League",
+      "description": "A screening of Jacques Rivette's 1967 film The Nun, followed by no further programme details given on the poster.",
+      "details": null,
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "13:00",
+      "end_time": null,
+      "venue": "Studio Montage, 267, Third Floor, Pocket B, DDA Flats, Sukhdev Vihar, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Contact: 7038203920.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/742e5ecf1954.jpg",
+      "thumb": "thumbs/742e5ecf1954.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAEDBAUGAv/EACoQAAIBAwEHAgcAAAAAAAAAAAECAwAREgQFISIxMkFxI1ETFDRSYYGx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDOxSw8QlYr9tkyvTr/ACQD4zMxHT6Q30zpopJ5cUdlUEZYneB7gd6kNpc8F02okeUA5gN1Newt+Lbye1QV2R96KWVGSVlYgsCQSDff5oqixiJ0jLIMDYhr4cQ8HtUmXZmpRknKelK/M8Vg3uKhTdLVoNt/TaPyP4KgqZtkh5C3xbX5gRhQP0KK7k5jxRQf/9k=",
+      "source_files": [
+        "done/IMG-20261226-WA0002.jpg"
+      ],
+      "image_hashes": [
+        "742e5ecf1954f20f94bb008ff12f68ddaf9c2ba28be83601cf2fe7754637d567"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "d1bdad631417",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Denis Diderot: Discussion and Readings from Rameau's Nephew",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Progressive Artists' League",
+      "description": "A discussion on the life and works of Denis Diderot, followed by readings of excerpts from his satirical philosophical dialogue novel Rameau's Nephew.",
+      "details": null,
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "16:30",
+      "end_time": null,
+      "venue": "Studio Montage, 267, Third Floor, Pocket B, Sukhdev Vihar, Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Register by scanning the QR code on the poster. Nearest metro station: Sukhdev Vihar (Magenta Line). Contact: 7038203920.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/543ff87ec71b.jpg",
+      "thumb": "thumbs/543ff87ec71b.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUBAgME/8QAJxAAAgECBAUFAQAAAAAAAAAAAQIAAxEEEhMhMTJBUXIiM0KR0eH/xAAXAQEBAQEAAAAAAAAAAAAAAAABAgAD/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAERIf/aAAwDAQACEQMRAD8ARUqNMopJa/XYfs1IoovpZi3Yr/ZFLPpi1RALcCRtK01qYnEJSd7Ata4FwPqcyoRcwmrULMRe4BIB7jvCGhC0lOAatqDMPjNG1KQR0U6aWLMm9ouHMI9w3KviJWmxw1NZGBG6uM6gLwB6QjlvcfyhNxL/2Q==",
+      "source_files": [
+        "done/IMG-20261226-WA0003.jpg"
+      ],
+      "image_hashes": [
+        "543ff87ec71bcc281c60834a93ce257324306bc07606c81b2ce42e64bd7604be"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-26"
     }
   ]
 }
