@@ -16603,6 +16603,181 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-26"
+    },
+    {
+      "id": "e5af92a01606",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "Summer Vibes New Collection",
+      "category": "Art",
+      "collective": false,
+      "organiser": null,
+      "description": "A promotional poster for a summer clothing collection, showing a woman in a striped top and yellow shorts beside a seaside table.",
+      "details": null,
+      "date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue": null,
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "This appears to be a fashion collection advertisement rather than an event. No date, time, venue or free entry is stated, so it may not belong in a free-events listing.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/68a05559c85d.jpg",
+      "thumb": "thumbs/68a05559c85d.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAEDBAIF/8QAJBAAAgMAAQMDBQAAAAAAAAAAAQIAAxEhBBIxEyLhMkFRgaH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAH/xAAZEQADAQEBAAAAAAAAAAAAAAAAARECAzH/2gAMAwEAAhEDEQA/ANqm22v2Kxzy0gVdTY4WhuzPr7/mUmzsUVFu2/gYu8H9cSB1no2AXIztbobd04Pn+Qt9Kojc4jpda+OQjEAceTEyvX1D2MRS2bxgiMtKBvLp7j0rpfBuZ4ldda8aAYiA/RkdrWQOG+/4iIkR/9k=",
+      "source_files": [
+        "done/Screenshot 2026-12-26 at 3.36.20 AM.png"
+      ],
+      "image_hashes": [
+        "68a05559c85de51df49fa534059dec15c5064d740323570ba84fc5de85ba318d"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-high",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "c7afabc6594d",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "5th Anshuman Pandey Memorial Concert: Sitar Recital by Supriya Shah",
+      "category": "Music",
+      "collective": false,
+      "organiser": "Friends of Anshuman",
+      "description": "A sitar recital by Supriya Shah, with Durjay Bhaumik on tabla, held in memory of Anshuman Pandey.",
+      "details": null,
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "The Theatre, India Habitat Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "RSVP is required through Deepak Gupta, as printed on the poster. Entry fee is not stated.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/67c391ce846d.jpg",
+      "thumb": "thumbs/67c391ce846d.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAdABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQDAgX/xAAjEAACAgIBBAIDAAAAAAAAAAABAgARAxIhBDFBUQWhEyJh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGREBAQEAAwAAAAAAAAAAAAAAABEBAhIT/9oADAMBAAIRAxEAPwCjFjyqzlqKs1rrzUrSwvf6hBQDAbL/AAzVsuuJiBzXFcyaYaXRHmJqi0igtsQO/uIhH0iZ8TFHX9CT5FCcfJ5hjwaJWx5NCVhrbt9zxPkMmTD1btvsG4o+vUjFW6t6XrXxo41UguSPHESXBnb8KEACxcTPvyb+eP/Z",
+      "source_files": [
+        "done/Screenshot 2026-12-26 at 2.03.09 PM.png"
+      ],
+      "image_hashes": [
+        "67c391ce846d7c63e10e5102f5d829f696b3294d13813638fdee31292d543f81"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "9325747475db",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Sarai Juliana: Book Launch and Discussion",
+      "category": "Literature",
+      "collective": false,
+      "organiser": null,
+      "description": "Book launch and panel discussion on Sarai Juliana, a book on rediscovering a lost inn on Delhi's Old Agra Road, with Dr. Aqil Ahmed and a panel of conservation experts.",
+      "details": null,
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Auditorium, Humayun Tomb Museum, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Tea is served at 4:30 pm before the event.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c4b4cabff5e5.jpg",
+      "thumb": "thumbs/c4b4cabff5e5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEBQL/xAAlEAACAQMCBQUAAAAAAAAAAAABAgADBBESMQUUQVFyITNxseH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgMA/8QAGREBAQADAQAAAAAAAAAAAAAAAAECERIh/9oADAMBAAIRAxEAPwDUPH7bPotfHj+yDit/Q4nbUlpGouhyTqA7fMyDkr1jKSjlzkqrFtILd5XUx9S6tTPQZThSpHcsBCadK0t6lJHdsFhnaEfoEWgnQmk5cZXYZjaVrzVk1MYBYnBPTaTPsPES6y9k+R+otaHW9vUo0EpkglRgkGE7hAL/2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-26 at 2.03.20 PM.png"
+      ],
+      "image_hashes": [
+        "c4b4cabff5e5e04917ed90e324248f82e70d557e0de18cea7c259f3f40093bac"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "087644ded357",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Jashn-e-Dilli: Har Gali Ek Dastan",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "Sadiah Aleem",
+      "description": "A day-long cultural festival celebrating Delhi through ghazals, poetry, storytelling, kathak, history talks, photography and food, with many performers and speakers.",
+      "details": null,
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "11:00",
+      "end_time": "17:00",
+      "venue": "3, H.C. Mathur Lane, New Delhi 110001",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/48c600cd7402.jpg",
+      "thumb": "thumbs/48c600cd7402.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAAFAv/EACUQAAIBBAIBAwUAAAAAAAAAAAECAwAEESESImETQXEVMVGR0f/EABYBAQEBAAAAAAAAAAAAAAAAAAIDAP/EABgRAQEBAQEAAAAAAAAAAAAAAAEAESES/9oADAMBAAIRAxEAPwBCPLYBWjgM8jjfXITx81fUbvgyyWRZW1qM7p0TyxzhObBTDzI8/mkwSNyGAT8CohpVWw5raRH6KXQjIIH28HzVWlfqyXJ4hlDAHC1UdlcxSrNeKyHqbcj9ZplurKwI2PfrWFE7owVGZRnGjSrlnijX05JF3nTn+0h5Hzsi/u4hclSQCoANVZJUOctkk+5NVBLdL//Z",
+      "source_files": [
+        "done/Screenshot 2026-12-26 at 2.03.43 PM.png"
+      ],
+      "image_hashes": [
+        "48c600cd7402dd9ad81cdcda969f383895873c8de2b5fdf27d88b77014723795"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "4c29189856dc",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Changing Narratives: Art, Identity and Society",
+      "category": "Talks",
+      "collective": false,
+      "organiser": null,
+      "description": "A panel discussion on how art shapes and reimagines personal, cultural and social narratives, with dancer, artist, curators and a literary moderator. It is part of the Confluence group art exhibition.",
+      "details": null,
+      "date": "2026-12-26",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Visual Arts Gallery, India Habitat Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Part of the Confluence group art exhibition, which runs 25-29 December 2026.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/cbb4563e270b.jpg",
+      "thumb": "thumbs/cbb4563e270b.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABQDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAQFAQIGA//EACoQAAIBAwAIBgMAAAAAAAAAAAECAAMEEQUSEyEiMTJhBhRBVHLRcZPw/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAB/8QAFREBAQAAAAAAAAAAAAAAAAAAACH/2gAMAwEAAhEDEQA/AOme5pEMErUm1eobQDEwtQKRxJk7usSnq+Gzrl1uyhLlidmDneTjn3kqhohKZYNW2uXyusu9fQ4gKLUMp5MD+DEiWdiKFNlBcZbPF/domscql/cqeK4qkfM/c2bSFY9NaqD8z9xEIvPzt17mt+wxEST/2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-26 at 2.04.03 PM.png"
+      ],
+      "image_hashes": [
+        "cbb4563e270b094f95a92b104bbb30a35fdca27d19a5a44b3a35b21b696f6472"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-26"
     }
   ]
 }
