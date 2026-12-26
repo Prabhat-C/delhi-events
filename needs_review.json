@@ -1,21 +1,3 @@
 {
-  "review": [
-    {
-      "id": "e5af92a01606",
-      "status": "held",
-      "title": "Summer Vibes New Collection",
-      "date": null,
-      "confidence": "low",
-      "reasons": [
-        "date missing or not YYYY-MM-DD: None",
-        "confidence is low",
-        "venue missing"
-      ],
-      "poster": "posters/68a05559c85d.jpg",
-      "thumb": "thumbs/68a05559c85d.jpg",
-      "source_files": [
-        "done/Screenshot 2026-12-26 at 3.36.20 AM.png"
-      ]
-    }
-  ]
+  "review": []
 }
