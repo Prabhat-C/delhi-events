@@ -16883,44 +16883,6 @@
       ],
       "rung": "sonnet-medium",
       "added": "2026-12-26"
-    },
-    {
-      "id": "f6dcfa1aae39",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "Udyan Utsav",
-      "category": "Festivals",
-      "collective": false,
-      "organiser": null,
-      "description": "A floral festival at Rashtrapati Nilayam where flowers are on display in full bloom.",
-      "details": "A blooming celebration awaits!\n\nSomething beautiful is about to bloom at Rashtrapati Nilayam, Secunderabad.\n\nUdyan Utsav | Floral Festival\n2-10 January 2027\n\nGet ready to witness the Flowers in full bloom.\n\nFree Entry | Scan to register | Book your slot now",
-      "date": "2027-01-02",
-      "end_date": "2027-01-10",
-      "start_time": null,
-      "end_time": null,
-      "venue": "Rashtrapati Nilayam, Secunderabad",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "The caption places the venue at Rashtrapati Nilayam, Secunderabad, which is outside Delhi NCR; the poster itself names no city. Registration is by QR code only, with no written link.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/f047279f8bb5.jpg",
-      "thumb": "thumbs/f047279f8bb5.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAUDBAECBv/EACoQAAIBAwMCAwkAAAAAAAAAAAEDAgAEERIhMQUiMkFxI1FhYnORobLB/8QAFwEBAQEBAAAAAAAAAAAAAAAABAMAAf/EAB4RAQACAQQDAAAAAAAAAAAAAAEAAhEDEiExQVGh/9oADAMBAAIRAxEAPwDoFKWUGTIxJ1Y7iRWYpRI4KlgS+Y70rTfST0QtRzNsh3cnbyre16q1c4SuiTCQAOmOrHuO3HxzWbLzLGjxkkrbdcXMABxq2GeKKmZHU2ZG41GirFa46hW1/crytxKzkkKUSc4LGDtJ5qt021nBkZOerSCQfa4kMHn8Zqe28b/qUlvfG/1P7Ci3NuE8xW1pdoMYXc5TvHkXExHWcaJZGPvRSiPn6/yiuZIgsB19n//Z",
-      "source_files": [
-        "done/958843537_1793170201742245_6353736619765001157_n.png.jpg",
-        "done/IMG_20261226_130906.jpg"
-      ],
-      "image_hashes": [
-        "f047279f8bb5dfb712150af8c640e33f67a7c7620038bf938548a03f99a02127",
-        "91b9636bf5822b84d6bc4db0593b12aeac4ad6164b6d0d4507973fbed490a149"
-      ],
-      "source_labels": [
-        "poster",
-        "other"
-      ],
-      "rung": "haiku-low",
-      "added": "2026-12-26"
     }
   ]
 }
