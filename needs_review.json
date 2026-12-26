@@ -1,38 +1,3 @@
 {
-  "review": [
-    {
-      "id": "53b7e0e3b95c",
-      "status": "published",
-      "title": "Where I Belong",
-      "date": "2027-01-08",
-      "confidence": "medium",
-      "reasons": [
-        "confidence is medium"
-      ],
-      "poster": "posters/feb10aa7881f.jpg",
-      "thumb": "thumbs/13e31df51b1a.jpg",
-      "source_files": [
-        "done/zoom-53b7e0e3b95c.webp",
-        "done/Screenshot 2026-12-26 at 11.29.11 PM.png",
-        "done/thumb-53b7e0e3b95c.jpg",
-        "done/Screenshot 2026-12-26 at 11.29.25 PM.png"
-      ]
-    },
-    {
-      "id": "c08435ab6df5",
-      "status": "published",
-      "title": "Elvis (2022)",
-      "date": "2027-01-08",
-      "confidence": "high",
-      "reasons": [
-        "no poster"
-      ],
-      "poster": "posters/e0f7cb9db013.jpg",
-      "thumb": "thumbs/e0f7cb9db013.jpg",
-      "source_files": [
-        "done/Screenshot 2026-12-26 at 11.30.02 PM.png",
-        "done/Screenshot 2026-12-26 at 11.30.13 PM.png"
-      ]
-    }
-  ]
+  "review": []
 }
