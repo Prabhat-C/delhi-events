@@ -16965,6 +16965,44 @@
       ],
       "rung": "sonnet-medium",
       "added": "2026-12-26"
+    },
+    {
+      "id": "3601a46a0d24",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Raahgiri Day",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": null,
+      "description": "A car-free morning at Connaught Place with free cycling (cycles provided), Zumba, dance, fitness and sports activities.",
+      "details": "Raahgiri Day – Inner Circle, Connaught Place (CP)\n\nGet ready for a fun-filled morning at Raahgiri Day! Enjoy a car-free CP with exciting activities like Free Cycling (Cycles Provided), Zumba, Dance, Fitness and Sports Activities.\n\nBring your friends and family and enjoy a morning full of fitness, fun and entertainment!",
+      "date": "2027-01-03",
+      "end_date": null,
+      "start_time": "07:00",
+      "end_time": "10:00",
+      "venue": "Inner Circle, Connaught Place, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/22ed7cdd3a93.jpg",
+      "thumb": "thumbs/22ed7cdd3a93.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAeABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgb/xAAoEAACAgECBQIHAAAAAAAAAAABAgMRABMhBAUSMUFhgRQiMlFykaH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgP/xAAdEQACAgEFAAAAAAAAAAAAAAAAARESAhMhIjFh/9oADAMBAAIRAxEAPwCsy0WpkVO6sQWse3bMGJiPrjv8TuP3nO8qaQhx8TpA+A9E+32yvBPoVqSFxXzG7398VAvoYaEdRoYYnNz3hI3pA8gruvbDGyIEOTO6ROqNIRdnTZdtvIq8Y40T8REm8260waif4MxBw0cDl4upb7i9jjBdyDXSPUDMctRPjEDuQlhVCyydBYHy9EelYYxJymN3LahsmzYvDKqVPh//2Q==",
+      "source_files": [
+        "done/Screenshot_2026-12-27-01-23-30-039_com.instagram.android~2.jpg",
+        "done/Screenshot_2026-12-27-01-24-10-644_com.instagram.android~2.jpg"
+      ],
+      "image_hashes": [
+        "22ed7cdd3a93d5608db800a603fce81c5e10d24791010548171100ba16db34d6",
+        "b79ae096317320d21c4770db19f063ba59c9e3e2ca8426a3ef1356dbbeccc86e"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-27"
     }
   ]
 }
