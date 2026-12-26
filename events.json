@@ -16883,6 +16883,82 @@
       ],
       "rung": "sonnet-medium",
       "added": "2026-12-26"
+    },
+    {
+      "id": "53b7e0e3b95c",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Where I Belong",
+      "category": "Film",
+      "collective": false,
+      "organiser": "The Japan Foundation",
+      "description": "A Japanese film about Izumi, a burglar on the run who helps an injured elderly woman, Suma, in the mountains of Miyazaki Prefecture. The villagers think he is her grandson and take care of him, and a change takes place in him.",
+      "details": "Free Entry, but no entry without registration.",
+      "date": "2027-01-08",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Delhi",
+      "registration_link": "https://docs.google.com/forms/d/e/1FAIpQLSd3nrhXTnNSm0qIffUIGnh6-0W5JSTkwxYXRmSGVMRxydvtEw/viewform",
+      "confidence": "medium",
+      "notes": "Entry is free, but no entry without registration. Exact venue within Delhi is not stated.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/9ffee4269e37.jpg",
+      "thumb": "thumbs/9ffee4269e37.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAMFAQIGBP/EACUQAAICAgECBgMAAAAAAAAAAAECAxEABBIFMRMUFUFRkSFxwf/EABYBAQEBAAAAAAAAAAAAAAAAAAECAP/EABcRAQEBAQAAAAAAAAAAAAAAAAABETH/2gAMAwEAAhEDEQA/AOmd2DtTN3+c2E7AAVde5yul6zrJsPH5fYZgxB40Rd/vM+s6gi5nWnoGiONn6vDYcW8Tl0vGQ6+0ksdxxSBb+MZtDnN+aVXfYTVdmScLxKk8hZP8GTbs0vg6zxazl3Nkha4/j3+8YwXePT02CVEmEjTNcpIsntQxjGVE3r//2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-26 at 11.29.11 PM.png",
+        "done/Screenshot 2026-12-26 at 11.29.25 PM.png"
+      ],
+      "image_hashes": [
+        "9ffee4269e37d2c52d7665088515756aee6d7945c92b5cb8b08034a2e0584540",
+        "dc4a3410791e03250a2c3e09222cfd7223edfc9d205e0ed9d0c54ff64b68e533"
+      ],
+      "source_labels": [
+        "other",
+        "other"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "c08435ab6df5",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Elvis (2022)",
+      "category": "Film",
+      "collective": false,
+      "organiser": null,
+      "description": "Screening of Baz Luhrmann's Elvis, the life story of Elvis Presley as seen through the complicated relationship with his enigmatic manager, Colonel Tom Parker.",
+      "details": null,
+      "date": "2027-01-08",
+      "end_date": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "venue": "American Center, Kasturba Gandhi Marg, New Delhi",
+      "registration_link": "https://docs.google.com/forms/d/e/1FAIpQLSerWg_KfzGwr5Lu4fJMCuIXGwSTWermshRYsXIUZqnTn-IEgg/viewform",
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/e0f7cb9db013.jpg",
+      "thumb": "thumbs/e0f7cb9db013.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAXABQDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAAAAYCAwQH/8QAKBAAAQMDAQcFAQAAAAAAAAAAAQACAwQREgUTISJBU5HRBhQkgZOh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgEA/8QAGBEBAAMBAAAAAAAAAAAAAAAAAAEREjH/2gAMAwEAAhEDEQA/AKp0Ts3EM53vdZ3l6Y7qK1ivrPe1T4JJAyOUsNnuA3fa5qY6k+B05rJy0m2Je7zuWLMr68vTHdF52+orw4/Jqf1d5RWhUA0KtbXzThrcXzOfbMcTST/bLcdKrsdls2GM2J4wMTzsiKHueOOT09qBebMYRfccwiIrY2//2Q==",
+      "source_files": [
+        "done/Screenshot 2026-12-26 at 11.30.02 PM.png",
+        "done/Screenshot 2026-12-26 at 11.30.13 PM.png"
+      ],
+      "image_hashes": [
+        "e0f7cb9db0137dee94b8c599e03c2b14d532fd580b1016627832a5cca1352865",
+        "d04fdcbe9ba9d34b71ee2484031b2bcd7a7ceeeec55f870b34c754a29e2b63de"
+      ],
+      "source_labels": [
+        "other",
+        "other"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-26"
     }
   ]
 }
