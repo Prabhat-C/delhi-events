@@ -16851,7 +16851,7 @@
     },
     {
       "id": "6879b5b75f4f",
-      "status": "held",
+      "status": "published",
       "grouping_uncertain": false,
       "title": "The Ownsome Voice",
       "category": "Dance",
@@ -16863,7 +16863,7 @@
       "end_date": null,
       "start_time": "17:30",
       "end_time": null,
-      "venue": null,
+      "venue": "Arthshila, Delhi",
       "registration_link": null,
       "confidence": "low",
       "notes": "",
