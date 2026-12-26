@@ -17006,6 +17006,41 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-27"
+    },
+    {
+      "id": "66466a086f19",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "Empire of Threads",
+      "category": "Film",
+      "collective": false,
+      "organiser": "Arthshila Delhi",
+      "description": "Screening of the documentary Empire of Threads (Hindi and Punjabi, 2016, 52 mins) directed by Anwar Jamaal, shown alongside the ongoing exhibition. It is preceded by a guided walkthrough of the exhibition and followed by audience interaction.",
+      "details": null,
+      "date": "2026-12-27",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": null,
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "RSVP link is in the organiser's bio; no written link given.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/151f3d703490.jpg",
+      "thumb": "thumbs/151f3d703490.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAQFAgMG/8QAKRAAAQQBBAADCQAAAAAAAAAAAQACAxEEBRITIQYUIhYxQUJRVKOx4f/EABYBAQEBAAAAAAAAAAAAAAAAAAEAAv/EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAwDAQACEQMRAD8Adx/EoDC8sc7eS7a4k7b+F0sZPGEbI7EAMlD0bj+6pTIcDH8qx0jHNfxgm3Ed0tGZpJgwIJnRujfKaAuyerulm4Yqe2p+x/L/ABCh6jpkuJLHE2N7zxguc1pIJ7tC0nVy4UGVnTMGWeR7neniND69p2fT5Z4OKSZpaDYPF2CPd8ypIRMFLYUMkMJbLMZXF17ttITKEp//2Q==",
+      "source_files": [
+        "done/952326796_1475933400792002_8242713197873517913_n.png.webp"
+      ],
+      "image_hashes": [
+        "151f3d7034905fbab0b5bd438fd65f81cea14c5fb03c82feb49243cd32f9ce7e"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-27"
     }
   ]
 }
