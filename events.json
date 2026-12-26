@@ -16904,20 +16904,23 @@
       "notes": "Entry is free, but no entry without registration. Exact venue within Delhi is not stated.",
       "recurrence": null,
       "recurring": false,
-      "poster": "posters/9ffee4269e37.jpg",
+      "poster": "posters/feb10aa7881f.jpg",
       "thumb": "thumbs/13e31df51b1a.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAYABQDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAMFAQIGBP/EACUQAAICAgECBgMAAAAAAAAAAAECAxEABBIFMRMUFUFRkSFxwf/EABYBAQEBAAAAAAAAAAAAAAAAAAECAP/EABcRAQEBAQAAAAAAAAAAAAAAAAABETH/2gAMAwEAAhEDEQA/AOmd2DtTN3+c2E7AAVde5yul6zrJsPH5fYZgxB40Rd/vM+s6gi5nWnoGiONn6vDYcW8Tl0vGQ6+0ksdxxSBb+MZtDnN+aVXfYTVdmScLxKk8hZP8GTbs0vg6zxazl3Nkha4/j3+8YwXePT02CVEmEjTNcpIsntQxjGVE3r//2Q==",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMEAQX/xAAkEAACAQQBAgcAAAAAAAAAAAABAgMABBEhBRJhMTNBQlGhsf/EABYBAQEBAAAAAAAAAAAAAAAAAAIBA//EABcRAQEBAQAAAAAAAAAAAAAAAAEAAlH/2gAMAwEAAhEDEQA/AEnj4EuUEhUIzhQTrvVE3HRW8Aw5KOw2pwwzXMvdcZFgnzT69qv5BQ9lZFiTnx2fgUOWiS3vIUboNpPJ0gDqDgZ+qKy6UGUa9q/lFUyMW//Z",
       "source_files": [
+        "done/zoom-53b7e0e3b95c.webp",
         "done/Screenshot 2026-12-26 at 11.29.11 PM.png",
         "done/thumb-53b7e0e3b95c.jpg",
         "done/Screenshot 2026-12-26 at 11.29.25 PM.png"
       ],
       "image_hashes": [
+        "feb10aa7881f25a8848da92a5c6fdd5f80dd800b95ae2398b74e8c7d948cbe58",
         "9ffee4269e37d2c52d7665088515756aee6d7945c92b5cb8b08034a2e0584540",
         "13e31df51b1aea9cf7670480d75beb2d6c6129c405552226cbc28d756a79b5d5",
         "dc4a3410791e03250a2c3e09222cfd7223edfc9d205e0ed9d0c54ff64b68e533"
       ],
       "source_labels": [
+        "poster",
         "other",
         "other",
         "other"
