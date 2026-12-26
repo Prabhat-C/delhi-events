@@ -53,10 +53,11 @@
   #drop { display: block; border: 2px dashed #c9c6bd; border-radius: var(--radius); background: var(--card); padding: 36px 16px; text-align: center; cursor: pointer; }
   #drop.over { border-color: var(--accent); background: var(--ok-bg); }
   #drop strong { display: block; font-size: 16px; margin-bottom: 4px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; margin-top: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 14px; }
   .pv { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
   .pv img { display: block; width: 100%; aspect-ratio: 3/4; object-fit: cover; background: #ddd; }
   .pv .nm { font-size: 11px; padding: 4px 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pv input.lk { border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 8px 6px; font-size: 13px; }
   .pv .x { position: absolute; top: 4px; right: 4px; width: 26px; height: 26px; border-radius: 13px; border: 0;
     background: rgba(0,0,0,.65); color: #fff; cursor: pointer; font-size: 15px; line-height: 26px; padding: 0; }
   .actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 14px; }
@@ -153,6 +154,16 @@
   .seg input:checked + span { background: var(--ink); color: #fff; }
   .seg input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: -2px; }
   #wa-text { min-height: 260px; font-size: 14px; }
+  /* Unsent changes */
+  #draftbar { max-width: 980px; margin: 0 auto; padding: 0 16px 10px; font-size: 14px; }
+  #draftbar .inner { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 8px 12px; border-radius: 8px; background: var(--ink); color: #fff; }
+  #draftbar .grow { flex: 1 1 200px; }
+  #draftbar .btn.primary { background: #4c9a84; border-color: #4c9a84; }
+  .tag.new { background: var(--ink); color: #fff; }
+  .chg { padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius); margin-top: 8px; }
+  .chg ul { margin: 4px 0; padding-left: 18px; font-size: 14px; overflow-wrap: anywhere; }
+  .chg .t { font-weight: 600; }
+  .chg.bad { border-color: #efc4c0; }
 </style>
 </head>
 <body>
@@ -168,6 +179,9 @@
     <button class="btn sm" id="btn-settings" hidden>Settings</button>
   </div>
   <div id="statusbar"><div class="inner" id="statustext"></div></div>
+  <div id="draftbar" hidden><div class="inner"><span class="grow" id="d-text"></span>
+    <button class="btn sm" id="d-view" type="button">View changes</button>
+    <button class="btn sm primary" id="d-send" type="button">Send all</button></div></div>
 </header>
 
 <main>
@@ -211,10 +225,11 @@
     <div class="actions" id="pending-actions" hidden>
       <button class="btn primary" id="btn-upload">Upload</button>
       <button class="btn" id="btn-clear">Clear</button>
-      <span class="muted small">All images go up in one commit, so they're processed as one batch.</span>
+      <span class="muted small">All images go up in one commit, so they're processed as one batch. A registration link is optional: if an event has several screenshots, add it to any one of them.</span>
     </div>
     <h2>Waiting in inbox</h2>
     <ul class="plain" id="inbox"></ul>
+    <div id="lostlinks"></div>
   </section>
 
   <!-- Events -->
@@ -304,10 +319,11 @@
       <div class="meta" id="e-meta"></div>
     </div>
     <div class="dlg-foot">
-      <button class="btn danger" id="e-delete" type="button">Delete event</button>
+      <button class="btn danger" id="e-delete" type="button">Delete</button>
       <span class="spacer"></span>
       <label class="chk" id="e-resolve-wrap"><input type="checkbox" id="e-resolve" checked> Mark review as fixed</label>
-      <button class="btn primary" id="e-save" type="button">Save</button>
+      <button class="btn" id="e-save" type="button">Save</button>
+      <button class="btn primary" id="e-next" type="button">Save &amp; next</button>
     </div>
   </div>
 </dialog>
@@ -343,12 +359,23 @@
       <input type="url" id="wa-group" placeholder="https://chat.whatsapp.com/...">
       <label class="f" for="wa-text">Message (you can edit it before copying)</label>
       <textarea id="wa-text" rows="14"></textarea>
-      <p class="small muted">Only published events are listed. Changing an option above rewrites the message.</p>
+      <p class="small muted">Only published events are listed, including changes you have not sent yet. Changing an option above rewrites the message.</p>
     </div>
     <div class="dlg-foot">
       <span class="spacer"></span>
       <button class="btn" id="wa-open" type="button">Open WhatsApp</button>
       <button class="btn primary" id="wa-copy" type="button">Copy</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="changes">
+  <div class="dlg">
+    <div class="dlg-head"><h3>Changes not sent yet</h3><button class="btn sm" id="c-close" type="button">Close</button></div>
+    <div class="dlg-body"><div id="c-list"></div></div>
+    <div class="dlg-foot">
+      <button class="btn danger" id="c-discard" type="button">Discard all</button><span class="spacer"></span>
+      <button class="btn primary" id="c-send" type="button">Send all</button>
     </div>
   </div>
 </dialog>
@@ -391,7 +418,7 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&a
 const encPath = p => p.split('/').map(encodeURIComponent).join('/');
 const dump = obj => JSON.stringify(obj, null, 2) + '\n';
 const todayIST = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
-
+const copyOf = o => JSON.parse(JSON.stringify(o));
 let toastTimer;
 function toast(msg, isErr) {
   const t = $('#toast');
@@ -578,16 +605,7 @@ async function activeRuns() {
   }
 }
 
-/* Before editing JSON files, wait until processing finishes so the two don't clash. */
-async function waitForIdle(what) {
-  for (let i = 0; i < 150; i++) {
-    const runs = await activeRuns();
-    if (!runs.length) return;
-    setStatus(`Waiting for processing to finish before ${esc(what)}…`, 'busy');
-    await sleep(6000);
-  }
-  throw new Error('Processing has been running for over 15 minutes. Check the Actions tab on GitHub.');
-}
+
 
 let watchId = 0;
 async function watchProcessing(commit) {
@@ -632,7 +650,7 @@ async function watchProcessing(commit) {
 }
 
 /* ---------------- Data ---------------- */
-const state = { head: null, eventsDoc: null, events: [], review: [], inbox: [] };
+const state = { head: null, base: null, events: [], review: [], inbox: [], skipped: [] };
 const sel = { ev: new Set(), rv: new Set() };   // selected event ids / selected review-item keys
 let shownEv = [], shownRv = [];                  // what the lists currently show
 const rvKey = item => JSON.stringify(item);
@@ -645,21 +663,379 @@ const emptyEventsDoc = () => ({ events: [] });
 
 async function reload() {
   const head = await getHead();
-  const [paths, evText, rvText] = await Promise.all([
-    listPaths(head.tree), readText('events.json', head.sha), readText('needs_review.json', head.sha)
+  const [paths, evText, rvText, logText] = await Promise.all([
+    listPaths(head.tree), readText('events.json', head.sha), readText('needs_review.json', head.sha),
+    links.length ? readText('hash_log.json', head.sha) : null
   ]);
   state.head = head;
   state.inbox = [...paths].filter(p => p.startsWith('inbox/') && !/\/\.(gitkeep|keep)$/.test(p)).sort();
-  try { state.eventsDoc = evText ? JSON.parse(evText) : emptyEventsDoc(); } catch (e) { throw new Error('events.json is not valid JSON. Fix it on GitHub first.'); }
-  state.events = getEvents(state.eventsDoc);
+  let doc;
+  try { doc = evText ? JSON.parse(evText) : emptyEventsDoc(); } catch (e) { throw new Error('events.json is not valid JSON. Fix it on GitHub first.'); }
   let rv = { review: [] };
   try { rv = rvText ? JSON.parse(rvText) : rv; } catch (e) { toast('needs_review.json is not valid JSON.', true); }
-  state.review = Array.isArray(rv.review) ? rv.review : [];
+  if (!Array.isArray(rv.review)) rv.review = [];
+  state.base = { doc, rv };
+  recompute();
+  await useUploadLinks(logText);
+}
+
+/* ---------------- Unsent changes ----------------
+ * Edits, image changes, merges, deletions and "mark as fixed" are not committed one by one. Each is kept as a small
+ * step in `ops`, in this browser (IndexedDB), and "Send all" applies every step in ONE commit.
+ * The lists always show the latest repo files with the steps applied on top (recompute). Because the steps are
+ * replayed on fresh files when sending, events that the workflow added in the meantime are never overwritten.
+ *   { op: 'edit',    id, set: {field: value} }
+ *   { op: 'img',     id, act: 'thumb'|'del-thumb'|'add'|'replace'|'del-poster'|'first', path, items }
+ *   { op: 'merge',   id (main event), ids }
+ *   { op: 'delete',  id }
+ *   { op: 'resolve', id, key (the review item as JSON) }
+ */
+const NOT_SENT = 'Not on the site until you press Send.';
+let ops = [];
+let links = [];             // registration links typed on the Upload tab: { path, link, hashes, day }
+const shots = new Map();    // new images made here: path -> base64 JPEG
+let draftsFor = null;       // which repo `ops` belong to
+let draftsStored = true;    // false when this browser refused to store them
+let uploadedAt = 0;
+
+/* A separate database: admin-sw.js opens "events-admin" with a fixed version, so that one must not change. */
+const DDB = {
+  open() {
+    if (!this._p) this._p = new Promise((resolve, reject) => {
+      const r = indexedDB.open('events-admin-drafts', 1);
+      r.onupgradeneeded = () => { r.result.createObjectStore('kv'); r.result.createObjectStore('shots'); };
+      r.onsuccess = () => resolve(r.result);
+      r.onerror = () => reject(r.error);
+    });
+    return this._p;
+  },
+  async tx(mode, fn) {
+    const db = await this.open();
+    return new Promise((resolve, reject) => {
+      const t = db.transaction(['kv', 'shots'], mode);
+      const out = fn(t.objectStore('kv'), t.objectStore('shots'));
+      t.oncomplete = () => resolve(out);
+      t.onerror = () => reject(t.error); t.onabort = () => reject(t.error);
+    });
+  }
+};
+const repoKey = () => `${cfg.owner}/${cfg.repo}@${cfg.branch}`.toLowerCase();
+const shotRange = () => IDBKeyRange.bound(draftsFor + '|', draftsFor + '|\uffff');
+const opFiles = o => o.op !== 'img' ? [] : [...(o.items || []).map(x => x.poster), ...(o.act === 'thumb' ? [o.path] : [])];
+
+async function loadDrafts() {
+  if (draftsFor === repoKey()) return;
+  draftsFor = repoKey(); ops = []; links = []; shots.clear();
+  try {
+    const r = await DDB.tx('readonly', (kv, sh) => ({ kv: kv.get(draftsFor), keys: sh.getAllKeys(shotRange()), vals: sh.getAll(shotRange()) }));
+    const saved = r.kv.result || {};
+    ops = saved.ops || []; links = saved.links || [];
+    r.keys.result.forEach((k, i) => shots.set(k.slice(draftsFor.length + 1), r.vals.result[i]));
+  } catch (e) { draftsStored = false; }
+}
+/* Store the steps, the links and the images they need. Images no longer needed are dropped. */
+async function saveDrafts() {
+  const need = new Set(ops.flatMap(opFiles));
+  try {
+    await DDB.tx('readwrite', (kv, sh) => {
+      const had = sh.getAllKeys(shotRange());
+      had.onsuccess = () => {
+        const old = new Set(had.result.map(k => k.slice(draftsFor.length + 1)));
+        old.forEach(p => { if (!need.has(p)) sh.delete(draftsFor + '|' + p); });
+        need.forEach(p => { if (!old.has(p) && shots.has(p)) sh.put(shots.get(p), draftsFor + '|' + p); });
+        kv.put({ ops, links }, draftsFor);
+      };
+    });
+    draftsStored = true;
+  } catch (e) {
+    console.warn(e);
+    draftsStored = false;
+  }
+  renderDraftBar();
+}
+window.addEventListener('beforeunload', e => { if (editorDirty() || (ops.length && !draftsStored)) { e.preventDefault(); e.returnValue = ''; } });
+
+const resolveOp = item => ({ op: 'resolve', id: item.id || null, key: rvKey(item), label: item.title || '' });
+const deleteOp = ev => ({ op: 'delete', id: ev.id, label: ev.title || '' });
+function addOps(list) {
+  for (const o of list) {
+    const last = ops[ops.length - 1];
+    if (o.op === 'edit' && last && last.op === 'edit' && last.id === o.id) { Object.assign(last.set, o.set); last.label = o.label; }
+    else ops.push(o);
+  }
+  saveDrafts();
+  recompute();
+}
+
+/* ---- Applying the steps ---- */
+function applyImage(ev, o) {
+  const list = posterList(ev), at = list.findIndex(x => x.poster === o.path);
+  if (o.act === 'thumb') ev.thumb = o.path;
+  else if (o.act === 'del-thumb') ev.thumb = null;
+  else if (o.act === 'del-poster') { if (at >= 0) list.splice(at, 1); }
+  else if (o.act === 'first') { if (at > 0) list.unshift(list.splice(at, 1)[0]); }
+  else if (o.act === 'add') o.items.forEach(x => { if (!list.some(y => y.poster === x.poster)) list.push(x); });
+  else if (o.act === 'replace') {
+    const item = o.items[0], dup = list.findIndex((x, i) => i !== at && x.poster === item.poster);
+    if (at >= 0) list[at] = item; else if (dup < 0) list.push(item);
+    if (at >= 0 && dup >= 0) list.splice(dup, 1);
+  }
+  if (!['thumb', 'del-thumb'].includes(o.act)) setPosterList(ev, list);
+}
+/* Merge step: events, hash log and review list. */
+function applyMerge(f, o) {
+  const all = getEvents(f.doc), id = o.id, ids = o.ids;
+  const items = ids.map(i => all.find(e => e.id === i));
+  if (items.some(e => !e)) return false;
+  const main = items.find(e => e.id === id), others = items.filter(e => e !== main);
+  const gone = new Set(others.map(e => e.id));
+  mergeInto(main, others);
+  setEvents(f.doc, all.filter(e => !gone.has(e.id)));
+  // The hash log must point at the event that is left.
+  if (f.log) for (const rec of Object.values(f.log)) if (rec && gone.has(rec.event_id)) rec.event_id = id;
+  // Review list: one item for the merged event, without the reasons that merging settles.
+  const list = f.rv.review, mine = list.filter(r => r && ids.includes(r.id));
+  if (mine.length) {
+    const item = { ...(mine.find(r => r.id === id) || mine[0]) };
+    const link = mine.find(r => r.link_problem);
+    item.reasons = [...new Set(mine.flatMap(r => r.reasons || []))].filter(x => {
+      if (x.startsWith('grouping uncertain')) return false;
+      if (x.startsWith('possible duplicate of') && ids.some(i => x.includes('(' + i + ')'))) return false;
+      if (x === 'no poster' && hasRealPoster(main)) return false;
+      if (x === 'venue missing' && main.venue) return false;
+      if (x.startsWith('category missing') && main.category) return false;
+      if (x.startsWith('registration link failed') && main.registration_link) return false;
+      return true;
+    });
+    delete item.link_problem;
+    if (link && !main.registration_link) item.link_problem = link.link_problem;
+    Object.assign(item, { id, status: main.status, title: main.title, date: main.date, poster: main.poster, thumb: main.thumb, source_files: main.source_files });
+    const at = list.indexOf(mine[0]);
+    f.rv.review = list.filter(r => !mine.includes(r));
+    if (item.reasons.length) f.rv.review.splice(at, 0, item);
+  }
+  return true;
+}
+/* Apply steps to { doc, rv, log } in place. Returns the steps whose event no longer exists, and the originals
+   in done/ that belonged to deleted events. */
+function replay(f, list) {
+  const skipped = [], doneFiles = [];
+  for (const o of list) {
+    if (o.op === 'resolve') { f.rv.review = f.rv.review.filter(r => rvKey(r) !== o.key); continue; }
+    if (o.op === 'merge') { if (!applyMerge(f, o)) skipped.push(o); continue; }
+    const all = getEvents(f.doc), ev = all.find(e => e.id === o.id);
+    if (!ev) { skipped.push(o); continue; }
+    if (o.op === 'edit') Object.assign(ev, o.set);
+    else if (o.op === 'img') applyImage(ev, o);
+    else if (o.op === 'delete') {
+      doneFiles.push(...eventFiles(ev).filter(p => p.startsWith('done/')));
+      setEvents(f.doc, all.filter(e => e !== ev));
+      f.rv.review = f.rv.review.filter(r => !(r && r.id === o.id));
+    }
+  }
+  return { skipped, doneFiles };
+}
+function recompute() {
+  if (!state.base) return;
+  const f = { doc: copyOf(state.base.doc), rv: copyOf(state.base.rv), log: null };
+  state.skipped = replay(f, ops).skipped;
+  state.events = getEvents(f.doc);
+  state.review = f.rv.review;
   renderAll();
+}
+
+/* ---- Links typed on the Upload tab: put into their event once the screenshot has been processed ---- */
+async function fileHashes(file) {
+  try {
+    const buf = await file.arrayBuffer();
+    return await Promise.all(['SHA-256', 'SHA-1'].map(async a =>
+      [...new Uint8Array(await crypto.subtle.digest(a, buf))].map(b => b.toString(16).padStart(2, '0')).join('')));
+  } catch (e) { return []; }
+}
+async function useUploadLinks(logText) {
+  if (!links.length) return;
+  let log = {};
+  try { log = JSON.parse(logText) || {}; } catch (e) { /* no log yet */ }
+  const same = (l, h) => typeof h === 'string' && h.length >= 8 && l.hashes.some(x => x.startsWith(h.toLowerCase()));
+  const find = l => {
+    const hit = state.events.find(e => (e.image_hashes || []).some(h => same(l, h)));
+    if (hit) return hit;
+    const rec = Object.entries(log).find(([k, v]) => v && v.event_id && same(l, k));
+    if (rec) return state.events.find(e => e.id === rec[1].event_id);
+    const name = l.path.slice(6);     // last resort: the file name, but only on an event added since the upload
+    return state.events.find(e => (e.added || '') >= l.day && (e.source_files || []).some(p => p.split('/').pop() === name));
+  };
+  const add = [], done = new Map(); let clash = 0;
+  const left = links.filter(l => {
+    if (state.inbox.includes(l.path)) return true;      // not processed yet
+    const ev = find(l); if (!ev) return true;
+    if (done.has(ev.id)) { if (done.get(ev.id) !== l.link) clash++; return false; }
+    done.set(ev.id, l.link);
+    if (ev.registration_link !== l.link) add.push({ op: 'edit', id: ev.id, set: { registration_link: l.link }, label: ev.title });
+    // A review item that was only about the link is settled by this.
+    reviewFor(ev.id).filter(r => (r.reasons || []).length && [].concat(r.reasons).every(x => String(x).startsWith('registration link failed')))
+      .forEach(r => add.push(resolveOp(r)));
+    return false;
+  });
+  if (left.length === links.length) return;
+  links = left;
+  addOps(add);
+  const n = add.filter(o => o.op === 'edit').length;
+  if (n) toast(`${n} registration link${n > 1 ? 's' : ''} filled in. Press Send to put ${n > 1 ? 'them' : 'it'} on the site.`
+    + (clash ? ' One event had two different links: the first was used.' : ''));
+}
+$('#lostlinks').addEventListener('click', e => {
+  const b = e.target.closest('[data-rm-link]'); if (!b) return;
+  links = links.filter(l => l.path !== b.dataset.rmLink); saveDrafts(); renderInbox();
+});
+
+/* ---- The bar, the list of changes, and sending ---- */
+const groupKey = o => o.id || 'rv:' + o.key;
+const changedIds = () => new Set(ops.map(groupKey));
+const nEvents = n => `${n} event${n === 1 ? '' : 's'}`;
+let sendWait = null;        // set while "Send all" waits for its turn
+
+function renderDraftBar() {
+  const n = changedIds().size;
+  $('#draftbar').hidden = !n || !cfg.token;
+  if (!n) return;
+  let t = `${nEvents(n)} changed, not on the site yet.`;
+  if (sendWait) t = `${sendWait.why} ${nEvents(n)} will be sent automatically after that. You can keep editing.`;
+  else if (!draftsStored) t += ' This browser cannot store them, so keep this page open until you send.';
+  $('#d-text').textContent = t;
+  $('#d-send').textContent = sendWait ? 'Cancel sending' : 'Send all';
+}
+const FIELD_NAMES = { title: 'Title', category: 'Category', organiser: 'Organiser', description: 'Description', details: 'Details', date: 'Date',
+  end_date: 'End date', start_time: 'Start time', end_time: 'End time', venue: 'Venue', registration_link: 'Registration link',
+  recurrence: 'Recurrence', notes: 'Notes', status: 'Status', collective: 'Collective card' };
+const IMG_NAMES = { thumb: 'New thumbnail', 'del-thumb': 'Thumbnail deleted', add: 'Poster added', replace: 'Poster replaced', 'del-poster': 'Poster deleted', first: 'Main poster changed' };
+function describe(list) {
+  const out = [], set = {};
+  list.forEach(o => { if (o.op === 'edit') Object.assign(set, o.set); });
+  for (const [k, v] of Object.entries(set)) {
+    if (!FIELD_NAMES[k]) continue;
+    const s = v == null || v === '' ? '(empty)' : v === true ? 'yes' : v === false ? 'no' : String(v);
+    out.push(`${FIELD_NAMES[k]}: ${s.length > 120 ? s.slice(0, 120) + '…' : s}`);
+  }
+  list.forEach(o => {
+    if (o.op === 'img') out.push(IMG_NAMES[o.act] + (o.act === 'add' && o.items.length > 1 ? ` (${o.items.length})` : ''));
+    if (o.op === 'merge') out.push(`Merged from ${o.ids.length} events`);
+    if (o.op === 'resolve') out.push('Marked as fixed');
+    if (o.op === 'delete') out.push('Deleted');
+  });
+  return [...new Set(out)];
+}
+function renderChanges() {
+  const groups = new Map();
+  ops.forEach(o => { const k = groupKey(o); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(o); });
+  $('#c-list').innerHTML = [...groups].map(([k, list]) => {
+    const ev = state.events.find(e => e.id === k);
+    const bad = list.some(o => state.skipped.includes(o));
+    return `<div class="chg${bad ? ' bad' : ''}"><div class="t">${esc((ev && ev.title) || list[list.length - 1].label || 'Review item')}</div>
+      <ul>${describe(list).map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      ${bad ? '<div class="small" style="color:var(--danger)">This cannot be sent: the event is no longer in the list (it may have been merged or deleted). Undo it here.</div>' : ''}
+      <div class="actions" style="margin-top:6px">${ev ? `<button class="btn sm" type="button" data-edit="${esc(k)}">Edit</button>` : ''}<button class="btn sm danger" type="button" data-undo="${esc(k)}">Undo</button></div></div>`;
+  }).join('') || '<div class="empty">Nothing waiting to be sent.</div>';
+  $('#c-send').disabled = $('#c-discard').disabled = !ops.length;
+}
+/* Close a window and wait for its history step to be undone, so another window can be opened right after. */
+function closeDialog(d) {
+  return new Promise(r => {
+    const end = () => { clearTimeout(t); window.removeEventListener('popstate', end); r(); };
+    const t = setTimeout(end, 500);
+    window.addEventListener('popstate', end);
+    d.close();
+  });
+}
+$('#d-view').addEventListener('click', () => { renderChanges(); $('#changes').showModal(); });
+$('#c-close').addEventListener('click', () => $('#changes').close());
+$('#c-list').addEventListener('click', e => {
+  const b = e.target.closest('[data-undo]'); if (!b) return;
+  ops = ops.filter(o => groupKey(o) !== b.dataset.undo);
+  saveDrafts(); recompute(); renderChanges();
+});
+$('#c-discard').addEventListener('click', () => {
+  if (!confirm(`Discard the changes to ${nEvents(changedIds().size)}? This cannot be undone.`)) return;
+  ops = []; saveDrafts(); recompute(); $('#changes').close();
+});
+$('#c-send').addEventListener('click', async () => { await closeDialog($('#changes')); if (!sendWait) requestSend(); });
+$('#d-send').addEventListener('click', () => {
+  if (sendWait) { sendWait = null; renderDraftBar(); return; }
+  requestSend();
+});
+
+/* Send as soon as processing has finished. While it waits, the page stays usable. */
+async function requestSend() {
+  const dels = ops.filter(o => o.op === 'delete').length;
+  if (dels && !confirm(`This will delete ${nEvents(dels)}, along with the posters, thumbnails and original screenshots. Send all changes?`)) return;
+  const me = sendWait = { why: 'Checking that GitHub is free…' };
+  const started = Date.now();
+  renderDraftBar();
+  try {
+    for (;;) {
+      if (!ops.length) sendWait = null;
+      if (sendWait !== me) { renderDraftBar(); return; }
+      if (document.querySelector('dialog[open]')) { me.why = 'Waiting for you to close the open window.'; renderDraftBar(); await sleep(1500); continue; }
+      const runs = await activeRuns();
+      if (sendWait !== me) return;
+      if (runs.length || Date.now() - uploadedAt < 15000) {
+        if (Date.now() - started > 15 * 60 * 1000) throw new Error('Processing has been running for over 15 minutes. Check the Actions tab on GitHub, then press Send again. Your changes are kept.');
+        me.why = 'Waiting for processing to finish.'; renderDraftBar(); await sleep(6000); continue;
+      }
+      if (!busy && !document.querySelector('dialog[open]')) break;
+      await sleep(1500);
+    }
+  } catch (e) { sendWait = null; renderDraftBar(); toast(e.message || String(e), true); return; }
+  sendWait = null;
+  renderDraftBar();
+  await withBusy(sendNow);
+}
+async function sendNow() {
+  setStatus('Sending…', 'busy');
+  await reload();                                   // also fills in links from the Upload tab that became ready
+  const mine = [...ops], n = changedIds().size;
+  let left = [];
+  const labels = [...new Map(mine.map(o => [groupKey(o), o])).keys()].map(k => {
+    const list = mine.filter(o => groupKey(o) === k);
+    return `- ${list[list.length - 1].label || k.slice(0, 60)}: ${describe(list).map(x => x.split(':')[0]).join(', ')}`;
+  });
+  const commit = await commitChange(`Update ${nEvents(n)} (admin page)\n\n${labels.join('\n')}`, async ctx => {
+    const f = {
+      doc: await ctx.readJSON('events.json', emptyEventsDoc()),
+      rv: await ctx.readJSON('needs_review.json', { review: [] }),
+      log: mine.some(o => o.op === 'merge') ? await ctx.readJSON('hash_log.json', null) : null
+    };
+    if (!Array.isArray(f.rv.review)) f.rv.review = [];
+    const was = { doc: dump(f.doc), rv: dump(f.rv), log: dump(f.log) };
+    const before = getEvents(f.doc).flatMap(eventFiles);
+    const r = replay(f, mine);
+    left = r.skipped;
+    const used = new Set(getEvents(f.doc).flatMap(eventFiles));
+    const text = {}, blobs = {};
+    if (dump(f.doc) !== was.doc) text['events.json'] = dump(f.doc);
+    if (dump(f.rv) !== was.rv) text['needs_review.json'] = dump(f.rv);
+    if (f.log && dump(f.log) !== was.log) text['hash_log.json'] = dump(f.log);
+    for (const p of new Set(mine.flatMap(opFiles))) {
+      if (!used.has(p) || ctx.paths.has(p)) continue;
+      if (!shots.has(p)) throw new Error('A new image is missing from this browser. Open "View changes", undo that event and add the image again.');
+      blobs[p] = shots.get(p);
+    }
+    // Posters and thumbnails nothing uses any more, and the originals of deleted events. hash_log.json keeps deleted
+    // events on purpose, so the same screenshot uploaded again is not turned back into an event.
+    const del = [...new Set([...before.filter(p => /^(posters|thumbs)\//.test(p)), ...r.doneFiles])].filter(p => !used.has(p));
+    return { text, blobs, del };
+  }, (i, total) => setStatus(`Sending image ${i} of ${total}…`, 'busy'));
+  ops = left;
+  await saveDrafts();
+  setStatus(commit ? 'Sent. The public page updates in about a minute.' : 'There was nothing new to send.', '');
+  setTimeout(() => setStatus(''), 8000);
+  if (left.length) toast('Some changes could not be sent because their event no longer exists. See "View changes".', true);
+  await reload();
 }
 
 function imgUrl(p) {
   if (!p) return '';
+  if (shots.has(p)) return 'data:image/jpeg;base64,' + shots.get(p);     // made on this page, not sent yet
   return `https://raw.githubusercontent.com/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/${state.head.sha}/${encPath(p)}`;
 }
 function imgTag(p, alt, title) {
@@ -684,12 +1060,19 @@ function setPosterList(ev, list) {
 const eventFiles = e => [e.thumb, ...posterList(e).map(x => x.poster), ...(e.source_files || [])].filter(Boolean);
 
 /* ---------------- Rendering ---------------- */
-function renderAll() { renderInbox(); renderEvents(); renderReview(); }
+function renderAll() { renderInbox(); renderEvents(); renderReview(); renderDraftBar(); }
 
 function renderInbox() {
   const ul = $('#inbox');
-  if (!state.inbox.length) { ul.innerHTML = '<li class="muted">Nothing waiting. Everything has been processed.</li>'; return; }
-  ul.innerHTML = state.inbox.map(p => `<li><span>${esc(p.slice(6))}</span><button class="btn sm danger" data-rm-inbox="${esc(p)}">Remove</button></li>`).join('');
+  const linkOf = p => links.find(l => l.path === p);
+  ul.innerHTML = state.inbox.length
+    ? state.inbox.map(p => `<li><span>${esc(p.slice(6))}${linkOf(p) ? `<br><span class="small muted">Link: ${esc(linkOf(p).link)}</span>` : ''}</span><button class="btn sm danger" data-rm-inbox="${esc(p)}">Remove</button></li>`).join('')
+    : '<li class="muted">Nothing waiting. Everything has been processed.</li>';
+  // Links whose screenshot was processed but did not lead to an event we can recognise: never dropped silently.
+  const lost = links.filter(l => !state.inbox.includes(l.path));
+  $('#lostlinks').innerHTML = lost.length ? `<h2>Links with no event found</h2>
+    <p class="muted small">These screenshots were processed, but no event was found for them (for example, the event is already over). If you see the event in the Events tab, paste the link there.</p>
+    <ul class="plain">${lost.map(l => `<li><span>${esc(l.path.slice(6))}<br><a class="small" href="${esc(l.link)}" target="_blank" rel="noopener">${esc(l.link)}</a></span><button class="btn sm" data-rm-link="${esc(l.path)}">Remove</button></li>`).join('')}</ul>` : '';
 }
 
 function renderEvents() {
@@ -715,8 +1098,10 @@ function renderEvents() {
   sel.ev = new Set([...sel.ev].filter(id => shownEv.includes(id)));
   const box = $('#evlist');
   if (!list.length) { box.innerHTML = '<div class="empty">No events match.</div>'; renderBulk(); return; }
+  const changed = changedIds();
   box.innerHTML = list.map(ev => {
     const tags = [];
+    if (changed.has(ev.id)) tags.push('<span class="tag new">Changed, not sent</span>');
     tags.push(CATEGORIES.includes(ev.category) ? `<span class="tag">${esc(ev.category)}</span>` : '<span class="tag warn">No category</span>');
     if (ev.status !== 'published') tags.push(`<span class="tag off">${esc(ev.status || 'no status')}</span>`);
     if (reviewFor(ev.id).length) tags.push('<span class="tag warn">Needs review</span>');
@@ -744,6 +1129,7 @@ function renderReview() {
   shownRv = state.review.map(rvKey);
   sel.rv = new Set([...sel.rv].filter(k => shownRv.includes(k)));
   if (!n) { box.innerHTML = '<div class="empty">Nothing to review.</div>'; renderBulk(); return; }
+  const changed = changedIds();
   box.innerHTML = state.review.map((item, i) => {
     const ev = item && item.id ? state.events.find(e => e.id === item.id) : null;
     const reasons = Array.isArray(item.reasons) ? item.reasons : (item.reasons ? [item.reasons] : []);
@@ -753,10 +1139,11 @@ function renderReview() {
     const title = ev ? ev.title : (item.title || (item.id ? 'Event ' + item.id + ' (no longer in events.json)' : 'Not linked to an event'));
     return `<div class="rv">
       <label class="sel"><input type="checkbox" data-sel-rv="${i}"${sel.rv.has(rvKey(item)) ? ' checked' : ''} aria-label="Select review item"></label>
-      ${imgTag(item.thumb || item.poster || (ev && (ev.thumb || ev.poster)), '', ev ? ev.title : (item.title || ''))}
+      ${imgTag(ev ? (ev.thumb || ev.poster) : (item.thumb || item.poster), '', ev ? ev.title : (item.title || ''))}
       <div class="body">
         <div class="t"><b>${esc(title)}</b></div>
         ${ev ? `<div class="small muted">${esc(whenText(ev))}</div>` : ''}
+        ${ev && changed.has(ev.id) ? '<div class="tags"><span class="tag new">Changed, not sent</span></div>' : ''}
         ${reasons.length ? `<ul class="reasons">${reasons.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
         ${item.link_problem ? `<div class="small">Link problem: ${esc(typeof item.link_problem === 'string' ? item.link_problem : JSON.stringify(item.link_problem))}</div>` : ''}
         ${extra ? `<div class="extra">${extra}</div>` : ''}
@@ -832,6 +1219,9 @@ const PDB = {
   },
   add: f => PDB.tx('readwrite', st => st.add({ blob: f, name: f.name, type: f.type, size: f.size, lastModified: f.lastModified })),
   all: () => PDB.tx('readonly', st => st.getAll()),
+  setLink: (key, link) => PDB.tx('readwrite', st => {
+    const g = st.get(key); g.onsuccess = () => { if (g.result) st.put({ ...g.result, link }); }; return null;
+  }),
   del: keys => PDB.tx('readwrite', st => { keys.forEach(k => st.delete(k)); return null; })
 };
 function forgetPending(items) {
@@ -846,7 +1236,7 @@ async function loadSavedPending() {
   for (const r of recs) {
     const file = new File([r.blob], r.name || 'image.jpg', { type: r.type || r.blob.type || '', lastModified: r.lastModified || Date.now() });
     if (pending.some(p => p.key === r.key || (p.file.name === file.name && p.file.size === file.size))) continue;
-    pending.push({ file, url: URL.createObjectURL(file), key: r.key, saved: null });
+    pending.push({ file, url: URL.createObjectURL(file), key: r.key, saved: null, link: r.link || '' });
   }
   renderPending();
 }
@@ -893,9 +1283,16 @@ function addFiles(list) {
 }
 function renderPending() {
   $('#pending').innerHTML = pending.map((p, i) =>
-    `<div class="pv"><img src="${esc(p.url)}" alt=""><button class="x" data-unpend="${i}" title="Remove">×</button><div class="nm">${esc(p.file.name)}</div></div>`).join('');
+    `<div class="pv"><img src="${esc(p.url)}" alt=""><button class="x" data-unpend="${i}" title="Remove">×</button><div class="nm">${esc(p.file.name)}</div>
+      <input type="url" class="lk" data-link="${i}" value="${esc(p.link || '')}" placeholder="Registration link" aria-label="Registration link for ${esc(p.file.name)}" autocomplete="off"></div>`).join('');
   renderPendingActions();
 }
+$('#pending').addEventListener('input', e => {
+  if (!e.target.matches('[data-link]')) return;
+  const p = pending[+e.target.dataset.link]; if (!p) return;
+  p.link = e.target.value.trim();
+  Promise.resolve(p.saved).then(() => { if (p.key != null && pending.includes(p)) PDB.setLink(p.key, p.link).catch(() => {}); });
+});
 function renderPendingActions() {
   $('#pending-actions').hidden = !pending.length;
   $('#btn-upload').textContent = pending.length === 1 ? 'Upload 1 image' : `Upload ${pending.length} images`;
@@ -919,14 +1316,25 @@ function inboxName(file, used) {
 $('#btn-upload').addEventListener('click', () => withBusy(async () => {
   if (!pending.length) return;
   const batch = pending.slice();                    // images chosen while this uploads stay in the list for the next upload
-  const blobs = {}; const used = new Set();
-  for (const p of batch) blobs[inboxName(p.file, used)] = await fileToB64(p.file);
+  const blobs = {}, newLinks = []; const used = new Set();
+  for (const p of batch) {
+    const link = cleanLink(p.link);
+    if (link && !/^https?:\/\/\S+$/i.test(link)) throw new Error(`The registration link of ${p.file.name} must start with http:// or https://`);
+    const path = inboxName(p.file, used);
+    blobs[path] = await fileToB64(p.file);
+    if (link) newLinks.push({ path, link, hashes: await fileHashes(p.file), day: todayIST() });
+  }
   const n = batch.length;
   const commit = await commitChange(`Add ${n} screenshot${n > 1 ? 's' : ''} from admin page`, async () => ({ blobs }),
     (i, total) => setStatus(`Uploading image ${i} of ${total}…`, 'busy'));
+  uploadedAt = Date.now();
+  if (newLinks.length) {
+    links = links.filter(l => !newLinks.some(x => x.path === l.path)).concat(newLinks);
+    await saveDrafts();
+  }
   forgetPending(batch);
   pending = pending.filter(p => !batch.includes(p)); renderPending();
-  toast(`Uploaded ${n} image${n > 1 ? 's' : ''}.`);
+  toast(`Uploaded ${n} image${n > 1 ? 's' : ''}.` + (newLinks.length ? ' The links will be filled in once the events are ready.' : ''));
   await reload();
   watchProcessing(commit);
 }));
@@ -943,22 +1351,30 @@ $('#inbox').addEventListener('click', e => {
 
 /* ---------------- Editor ---------------- */
 const dlg = $('#editor');
-let editing = null; // { id, orig }
+let editing = null; // { id, orig (as opened), ev (working copy, for images), imgOps, nav (ids to step through), snap }
 
-document.addEventListener('click', e => {
-  const b = e.target.closest('[data-edit]'); if (b) openEditor(b.dataset.edit);
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-edit]'); if (!b) return;
+  const id = b.dataset.edit;
+  let nav = shownEv;
+  if (b.closest('#rvlist')) nav = [...new Set(state.review.map(r => r && r.id).filter(x => state.events.some(ev => ev.id === x)))];
+  if (b.closest('#changes')) { nav = [id]; await closeDialog($('#changes')); }
+  openEditor(id, nav);
 });
-$('#e-close').addEventListener('click', () => dlg.close());
+$('#e-close').addEventListener('click', closeEditor);
+dlg.addEventListener('cancel', e => { if (e.target === dlg) { e.preventDefault(); closeEditor(); } });
 $('#e-openlink').addEventListener('click', () => {
   const v = $('#e-registration_link').value.trim();
   if (v) window.open(v, '_blank', 'noopener'); else toast('No link to open.', true);
 });
 
-function openEditor(id, draft) {
+function openEditor(id, nav) {
   const ev = state.events.find(e => e.id === id);
   if (!ev) { toast('That event is no longer in events.json.', true); return; }
-  editing = { id, orig: JSON.parse(JSON.stringify(ev)) };
-  $('#e-heading').textContent = ev.title || 'Edit event';
+  editing = { id, orig: copyOf(ev), ev: copyOf(ev), imgOps: [], nav: nav && nav.includes(id) ? [...nav] : [id] };
+  const at = editing.nav.indexOf(id), many = editing.nav.length > 1;
+  $('#e-heading').textContent = (many ? `${at + 1} of ${editing.nav.length}: ` : '') + (ev.title || 'Edit event');
+  $('#e-next').hidden = !nextId();
   const statuses = new Set(['published', 'hidden', ...state.events.map(e => e.status).filter(Boolean)]);
   $('#e-status').innerHTML = [...statuses].map(s => `<option value="${esc(s)}">${esc(s === 'published' ? 'published (shown on the site)' : s + ' (not shown)')}</option>`).join('');
   const catSel = $('#e-category');
@@ -966,12 +1382,9 @@ function openEditor(id, draft) {
   if (ev.category && !CATEGORIES.includes(ev.category)) {
     const o = document.createElement('option'); o.value = ev.category; o.textContent = ev.category + ' (not one of the 8)'; o.dataset.odd = '1'; catSel.append(o);
   }
-  for (const f of FIELDS) {
-    const el = $('#e-' + f); if (!el) continue;
-    el.value = draft && f in draft ? draft[f] : (ev[f] == null ? '' : ev[f]);
-  }
-  $('#e-collective').checked = draft && 'collective' in draft ? draft.collective : !!ev.collective;
-  renderEditorImages(ev);
+  for (const f of FIELDS) $('#e-' + f).value = ev[f] == null ? '' : ev[f];
+  $('#e-collective').checked = !!ev.collective;
+  renderEditorImages(editing.ev);
   const rv = reviewFor(id);
   $('#e-review').innerHTML = rv.length
     ? `<div class="note"><b>Needs review:</b> ${esc(rv.flatMap(r => Array.isArray(r.reasons) ? r.reasons : [r.reasons]).filter(Boolean).join('; '))}${rv.some(r => r.link_problem) ? '<br>Link problem: ' + esc(rv.map(r => r.link_problem).filter(Boolean).map(x => typeof x === 'string' ? x : JSON.stringify(x)).join('; ')) : ''}</div>`
@@ -982,21 +1395,24 @@ function openEditor(id, draft) {
     `id: ${esc(ev.id)}`, ev.added ? `added: ${esc(ev.added)}` : '', ev.confidence ? `confidence: ${esc(ev.confidence)}` : '',
     ev.rung != null ? `rung: ${esc(ev.rung)}` : '', (ev.source_files || []).length ? `source files: ${esc(ev.source_files.join(', '))}` : ''
   ].filter(Boolean).join('<br>');
-  if (!dlg.open) { dlg.showModal(); dlg.querySelector('.dlg-body').scrollTop = 0; }
+  editing.snap = snapshotForm();
+  if (!dlg.open) dlg.showModal();
+  dlg.querySelector('.dlg-body').scrollTop = 0;
 }
 
 function renderEditorImages(ev) {
   const list = posterList(ev);
+  const pick = (kind, text, path) => `<label class="btn sm">${text}<input type="file" accept="image/*" data-kind="${kind}"${path ? ` data-path="${esc(path)}"` : ''} hidden></label>`;
   const thumbTile = `<div class="ptile">
       ${imgTag(ev.thumb, '', ev.thumb ? null : (list.length ? 'No thumbnail: the card uses the first poster' : ev.title))}
-      <label class="btn sm">Replace<input type="file" accept="image/*" data-kind="thumb" hidden></label>
+      ${pick('thumb', ev.thumb ? 'Replace' : 'Add')}
       ${ev.thumb ? '<button class="btn sm danger" type="button" data-img="del-thumb">Delete</button>' : ''}
     </div>`;
   const tiles = list.map((x, i) => `<div class="ptile">
       ${imgTag(x.poster, '')}
       <span class="lbl">${i === 0 ? 'Poster 1 (main)' : 'Poster ' + (i + 1)}</span>
-      ${i === 0 ? '<label class="btn sm">Replace<input type="file" accept="image/*" data-kind="zoom" hidden></label>'
-                : `<button class="btn sm" type="button" data-img="first" data-path="${esc(x.poster)}">Make main</button>`}
+      ${i === 0 ? '' : `<button class="btn sm" type="button" data-img="first" data-path="${esc(x.poster)}">Make main</button>`}
+      ${pick('replace', 'Replace', x.poster)}
       <button class="btn sm danger" type="button" data-img="del-poster" data-path="${esc(x.poster)}">Delete</button>
     </div>`).join('');
   $('#e-images').innerHTML = `<div class="imgsec">
@@ -1004,44 +1420,21 @@ function renderEditorImages(ev) {
     <div class="ptiles">${thumbTile}</div>
     <h4>Posters in the zoom view (visitors swipe through them in this order)</h4>
     <div class="ptiles">${tiles || '<div class="ptile">' + imgTag(null, '', 'No poster: the site shows the title') + '</div>'}
-      <label class="addtile">+ Add poster${list.length ? 's' : ''}<input type="file" accept="image/*" multiple id="e-addposters" hidden></label>
+      <label class="addtile">+ Add poster${list.length ? 's' : ''}<input type="file" accept="image/*" multiple data-kind="add" hidden></label>
     </div>
-    <div class="actions"><label class="btn sm">Replace main poster and thumbnail<input type="file" accept="image/*" data-kind="poster" hidden></label></div>
+    <div class="actions">${pick('both', 'Replace main poster and thumbnail', list.length ? list[0].poster : '')}</div>
     <p class="small muted">With no thumbnail, the card uses the main poster. With no thumbnail and no posters, the card shows the title instead.
-      "Replace" goes through the workflow and takes a minute or two; adding, deleting and reordering are saved straight away.</p>
+      Press Save below to keep image changes. They go to the site with everything else when you press Send.</p>
   </div>`;
 }
 
-const snapshotForm = () => ({ ...Object.fromEntries(FIELDS.map(f => [f, $('#e-' + f).value])), collective: $('#e-collective').checked });
-
-/*
- * Change the images of the open event in one commit, then reopen the editor
- * without losing text the owner typed but has not saved yet.
- * `mutate(ev)` changes the event and may return { blobs } for new files.
- * Files in posters/ and thumbs/ that the event no longer uses (and no other event uses) are deleted.
- */
-async function imageChange(message, mutate) {
-  const { id } = editing;
-  const draft = snapshotForm();
-  await waitForIdle('changing images');
-  setStatus('Saving images…', 'busy');
-  await commitChange(message, async ctx => {
-    const doc = await ctx.readJSON('events.json', emptyEventsDoc());
-    const all = getEvents(doc);
-    const ev = all.find(e => e.id === id);
-    if (!ev) throw new Error('This event is no longer in events.json (it may have been merged or deleted).');
-    const before = eventFiles(ev);
-    const extra = (await mutate(ev)) || {};
-    const after = new Set(eventFiles(ev));
-    const used = new Set();
-    all.forEach(e => { if (e !== ev) eventFiles(e).forEach(p => used.add(p)); });
-    const del = before.filter(p => !after.has(p) && !used.has(p) && /^(posters|thumbs)\//.test(p));
-    return { text: { 'events.json': dump(doc) }, blobs: extra.blobs, del };
-  });
-  setStatus('Saved. The public page updates in about a minute.', '');
-  setTimeout(() => setStatus(''), 8000);
-  await reload();
-  openEditor(id, draft);
+const snapshotForm = () => JSON.stringify([...FIELDS.map(f => $('#e-' + f).value), $('#e-collective').checked]);
+const editorDirty = () => !!(dlg.open && editing && (editing.imgOps.length || snapshotForm() !== editing.snap));
+const mayLeaveEditor = () => !editorDirty() || confirm('You have changes in this window that are not saved. Close without keeping them?');
+function closeEditor() { if (mayLeaveEditor()) dlg.close(); }
+function nextId() {
+  const { nav, id } = editing;
+  return nav.slice(nav.indexOf(id) + 1).find(x => state.events.some(e => e.id === x)) || null;
 }
 
 /* ---- Making poster copies in the browser (same size rules as process.py) ---- */
@@ -1080,50 +1473,69 @@ async function makePoster(file) {
   return { path: `posters/${await sha12(b64)}.jpg`, b64, blur };
 }
 
+/* Thumbnails should match the ones process.py makes, so copy the size of thumbnails already on the site. */
+let thumbRule = null;
+async function getThumbRule() {
+  if (thumbRule) return thumbRule;
+  const samples = state.events.filter(e => e.thumb && !shots.has(e.thumb)).slice(-6);
+  const dims = (await Promise.all(samples.map(e => new Promise(r => {
+    const i = new Image(); const t = setTimeout(() => r(null), 5000);
+    i.onload = () => { clearTimeout(t); r([i.naturalWidth, i.naturalHeight]); };
+    i.onerror = () => { clearTimeout(t); r(null); };
+    i.src = imgUrl(e.thumb);
+  })))).filter(Boolean);
+  const mode = arr => { const n = {}; arr.forEach(x => { n[x] = (n[x] || 0) + 1; }); return Object.entries(n).sort((a, b) => b[1] - a[1])[0]; };
+  if (dims.length < 2) return { side: 'w', px: 600 };
+  const w = mode(dims.map(d => d[0])), l = mode(dims.map(d => Math.max(...d)));
+  thumbRule = l[1] > w[1] ? { side: 'long', px: +l[0] } : { side: 'w', px: w[1] > 1 ? +w[0] : 600 };
+  return thumbRule;
+}
+async function makeThumb(file) {
+  const rule = await getThumbRule();
+  const img = await decodeImage(file);
+  const W = img.width || img.naturalWidth, H = img.height || img.naturalHeight;
+  if (!W || !H) throw new Error(`Could not open ${file.name}.`);
+  const s = Math.min(1, rule.px / (rule.side === 'w' ? W : Math.max(W, H)));
+  const b64 = jpegB64(img, Math.max(1, Math.round(W * s)), Math.max(1, Math.round(H * s)), 0.8);
+  return { path: `thumbs/${await sha12(b64)}.jpg`, b64 };
+}
+
+/* Image changes are shown in the editor at once, and kept (like the text) when you press Save. */
+function editorImage(ed, change) {
+  const op = { op: 'img', id: ed.id, ...change };
+  applyImage(ed.ev, op);
+  ed.imgOps.push(op);
+  if (editing === ed) renderEditorImages(ed.ev);
+}
 $('#e-images').addEventListener('click', e => {
   const b = e.target.closest('button[data-img]'); if (!b) return;
-  const act = b.dataset.img, path = b.dataset.path;
-  const title = editing.orig.title;
-  if (act === 'del-thumb') {
-    if (!confirm('Delete the thumbnail? The card will use the main poster, or the title if there is no poster.')) return;
-    withBusy(() => imageChange(`Delete thumbnail of "${title}" (admin page)`, ev => { ev.thumb = null; }));
-  } else if (act === 'del-poster') {
-    const n = posterList(editing.orig).length;
-    if (!confirm(n === 1 ? 'Delete the only poster? Without a thumbnail too, the site will show the title instead.' : 'Delete this poster?')) return;
-    withBusy(() => imageChange(`Delete a poster of "${title}" (admin page)`,
-      ev => setPosterList(ev, posterList(ev).filter(x => x.poster !== path))));
-  } else if (act === 'first') {
-    withBusy(() => imageChange(`Change main poster of "${title}" (admin page)`, ev => {
-      const list = posterList(ev); const i = list.findIndex(x => x.poster === path);
-      if (i > 0) list.unshift(list.splice(i, 1)[0]);
-      setPosterList(ev, list);
-    }));
-  }
+  editorImage(editing, { act: b.dataset.img, path: b.dataset.path || null });
 });
-
 $('#e-images').addEventListener('change', e => {
   const inp = e.target;
-  if (inp.id === 'e-addposters') {
-    const files = [...inp.files]; inp.value = '';
-    if (!files.length) return;
-    const title = editing.orig.title;
-    withBusy(async () => {
-      const made = [];
-      for (let i = 0; i < files.length; i++) {
-        setStatus(`Preparing poster ${i + 1} of ${files.length}…`, 'busy');
-        made.push(await makePoster(files[i]));
-      }
-      const blobs = Object.fromEntries(made.map(m => [m.path, m.b64]));
-      await imageChange(`Add ${made.length} poster${made.length > 1 ? 's' : ''} to "${title}" (admin page)`, ev => {
-        const list = posterList(ev);
-        for (const m of made) if (!list.some(x => x.poster === m.path)) list.push({ poster: m.path, poster_blur: m.blur });
-        setPosterList(ev, list);
-        return { blobs };
-      });
-    });
-    return;
-  }
-  if (inp.matches('input[type=file][data-kind]')) overrideUpload(inp);
+  if (!inp.matches('input[type=file]')) return;
+  const files = [...inp.files]; inp.value = '';
+  if (!files.length) return;
+  const ed = editing, kind = inp.dataset.kind, path = inp.dataset.path || null;
+  withBusy(async () => {
+    const poster = async f => {
+      const m = await makePoster(f); shots.set(m.path, m.b64);
+      return { poster: m.path, poster_blur: m.blur };
+    };
+    const thumb = async f => { const m = await makeThumb(f); shots.set(m.path, m.b64); return m.path; };
+    if (kind === 'add') {
+      const items = [];
+      for (const f of files) items.push(await poster(f));
+      editorImage(ed, { act: 'add', items });
+    } else if (kind === 'thumb') {
+      editorImage(ed, { act: 'thumb', path: await thumb(files[0]) });
+    } else {
+      const item = await poster(files[0]);
+      const t = kind === 'both' ? await thumb(files[0]) : null;
+      editorImage(ed, { act: 'replace', path, items: [item] });
+      if (t) editorImage(ed, { act: 'thumb', path: t });
+    }
+  });
 });
 
 function readForm() {
@@ -1143,109 +1555,44 @@ function readForm() {
   return out;
 }
 
-$('#e-save').addEventListener('click', () => withBusy(async () => {
+/* Put the open editor's changes into the unsent list. Returns false if there was nothing to keep. */
+function keepEditorChanges() {
   const form = readForm();
-  const { id, orig } = editing;
-  const diff = {};
+  const { id, orig, imgOps } = editing;
+  const set = {};
   for (const [k, v] of Object.entries(form)) {
     if (k === 'collective' && v === !!orig[k]) continue;   // older events have no such field: that means false
     const before = orig[k] === '' ? null : (orig[k] === undefined ? null : orig[k]);
-    if (JSON.stringify(before) !== JSON.stringify(v)) diff[k] = v;
+    if (JSON.stringify(before) !== JSON.stringify(v)) set[k] = v;
   }
-  const resolve = reviewFor(id).length && $('#e-resolve').checked;
-  if (!Object.keys(diff).length && !resolve) { dlg.close(); toast('Nothing changed.'); return; }
-
-  await waitForIdle('saving');
-  setStatus('Saving…', 'busy');
-  await commitChange(`Edit event "${form.title}" (admin page)`, async ctx => {
-    const doc = await ctx.readJSON('events.json', emptyEventsDoc());
-    const ev = getEvents(doc).find(e => e.id === id);
-    if (!ev) throw new Error('This event is no longer in events.json (it may have been merged or deleted). Your changes were not saved.');
-    Object.assign(ev, diff);
-    const text = { 'events.json': dump(doc) };
-    if (resolve) {
-      const rv = await ctx.readJSON('needs_review.json', { review: [] });
-      rv.review = (rv.review || []).filter(r => !(r && r.id === id));
-      text['needs_review.json'] = dump(rv);
-    }
-    return { text };
-  });
-  dlg.close();
-  setStatus('Saved. The public page updates in about a minute.', '');
-  setTimeout(() => setStatus(''), 8000);
-  await reload();
-}));
+  const list = imgOps.map(o => ({ ...o, label: form.title }));
+  if (Object.keys(set).length) list.push({ op: 'edit', id, set, label: form.title });
+  if ($('#e-resolve').checked) reviewFor(id).forEach(r => list.push(resolveOp(r)));
+  if (list.length) addOps(list);
+  return list.length > 0;
+}
+function saveEditor(next) {
+  let kept;
+  try { kept = keepEditorChanges(); } catch (e) { toast(e.message, true); return; }
+  if (kept) toast('Saved. ' + NOT_SENT); else if (!next) toast('Nothing changed.');
+  if (next) openEditor(next, editing.nav); else dlg.close();
+}
+$('#e-save').addEventListener('click', () => saveEditor(null));
+$('#e-next').addEventListener('click', () => saveEditor(nextId()));
 
 $('#e-delete').addEventListener('click', () => {
-  const { id, orig } = editing;
-  if (!confirm(`Delete "${orig.title}"? This removes it from the site along with its poster, thumbnail and original screenshots.`)) return;
-  withBusy(async () => {
-    await waitForIdle('deleting');
-    setStatus('Deleting…', 'busy');
-    await commitChange(`Delete event "${orig.title}" (admin page)`, async ctx => {
-      const doc = await ctx.readJSON('events.json', emptyEventsDoc());
-      const arr = getEvents(doc);
-      const idx = arr.findIndex(e => e.id === id);
-      if (idx < 0) throw new Error('This event is no longer in events.json.');
-      const [ev] = arr.splice(idx, 1);
-      setEvents(doc, arr);
-      const stillUsed = new Set();
-      arr.forEach(e => eventFiles(e).forEach(p => stillUsed.add(p)));
-      // Only files in these folders are deleted. hash_log.json is left alone on purpose,
-      // so the same screenshot uploaded again is not turned back into an event.
-      const del = eventFiles(ev)
-        .filter(p => p && /^(posters|thumbs|done)\//.test(p) && !stillUsed.has(p));
-      const rv = await ctx.readJSON('needs_review.json', { review: [] });
-      const before = (rv.review || []).length;
-      rv.review = (rv.review || []).filter(r => !(r && r.id === id));
-      const text = { 'events.json': dump(doc) };
-      if (rv.review.length !== before) text['needs_review.json'] = dump(rv);
-      return { text, del };
-    });
-    dlg.close();
-    setStatus('Deleted. The public page updates in about a minute.', '');
-    setTimeout(() => setStatus(''), 8000);
-    await reload();
-  });
+  const ev = state.events.find(e => e.id === editing.id);
+  dlg.close();
+  if (!ev) return;
+  addOps([deleteOp(ev)]);
+  toast(`"${ev.title || 'Event'}" will be deleted when you press Send. Undo in "View changes".`);
 });
-
-function overrideUpload(inp) {
-  const file = inp.files[0]; inp.value = '';
-  if (!file) return;
-  const kind = inp.dataset.kind;
-  const { id, orig } = editing;
-  withBusy(async () => {
-    const ext = ((file.name.match(/\.[A-Za-z0-9]+$/) || ['.jpg'])[0]).toLowerCase();
-    const path = `inbox/${kind}-${id}${ext}`;
-    const b64 = await fileToB64(file);
-    setStatus('Uploading image…', 'busy');
-    const commit = await commitChange(`Replace ${kind} image for "${orig.title}" (admin page)`, async () => ({ blobs: { [path]: b64 } }));
-    dlg.close();
-    toast('Image uploaded. It will appear after processing.');
-    await reload();
-    watchProcessing(commit);
-  });
-}
 
 /* ---------------- Review ---------------- */
 $('#rvlist').addEventListener('click', e => {
   const b = e.target.closest('[data-resolve]'); if (!b) return;
-  const item = state.review[+b.dataset.resolve];
-  const key = JSON.stringify(item);
-  withBusy(async () => {
-    await waitForIdle('updating the review list');
-    await commitChange('Resolve review item (admin page)', async ctx => {
-      const rv = await ctx.readJSON('needs_review.json', { review: [] });
-      const list = rv.review || [];
-      const idx = list.findIndex(r => JSON.stringify(r) === key);
-      if (idx < 0) return null; // already gone
-      list.splice(idx, 1); rv.review = list;
-      return { text: { 'needs_review.json': dump(rv) } };
-    });
-    setStatus('');
-    toast('Marked as fixed.');
-    await reload();
-  });
+  addOps([resolveOp(state.review[+b.dataset.resolve])]);
+  toast('Marked as fixed. ' + NOT_SENT);
 });
 
 /* ---------------- Bulk actions ---------------- */
@@ -1285,39 +1632,11 @@ $('#bulk-ev-clear').addEventListener('click', () => { sel.ev.clear(); renderEven
 $('#bulk-rv-clear').addEventListener('click', () => { sel.rv.clear(); renderReview(); });
 
 $('#bulk-ev-del').addEventListener('click', () => {
-  const ids = new Set(sel.ev);
-  const items = state.events.filter(e => ids.has(e.id));
+  const items = state.events.filter(e => sel.ev.has(e.id));
   if (!items.length) return;
-  const n = items.length, s = n > 1 ? 's' : '';
-  const names = items.slice(0, 8).map(e => '• ' + (e.title || e.id)).join('\n') + (n > 8 ? `\n…and ${n - 8} more` : '');
-  if (!confirm(`Delete ${n} event${s}?\n\n${names}\n\nThis removes them from the site along with their posters, thumbnails and original screenshots.`)) return;
-  withBusy(async () => {
-    await waitForIdle('deleting');
-    setStatus(`Deleting ${n} event${s}…`, 'busy');
-    await commitChange(`Delete ${n} event${s} (admin page)`, async ctx => {
-      const doc = await ctx.readJSON('events.json', emptyEventsDoc());
-      const all = getEvents(doc);
-      const removed = all.filter(e => ids.has(e.id));
-      if (!removed.length) throw new Error('None of the selected events are still in events.json.');
-      const keep = all.filter(e => !ids.has(e.id));
-      setEvents(doc, keep);
-      const stillUsed = new Set();
-      keep.forEach(e => eventFiles(e).forEach(p => stillUsed.add(p)));
-      // hash_log.json is left alone on purpose, so the same screenshots are not turned back into events.
-      const del = [...new Set(removed.flatMap(eventFiles)
-        .filter(p => p && /^(posters|thumbs|done)\//.test(p) && !stillUsed.has(p)))];
-      const rv = await ctx.readJSON('needs_review.json', { review: [] });
-      const before = (rv.review || []).length;
-      rv.review = (rv.review || []).filter(r => !(r && r.id && ids.has(r.id)));
-      const text = { 'events.json': dump(doc) };
-      if (rv.review.length !== before) text['needs_review.json'] = dump(rv);
-      return { text, del };
-    });
-    sel.ev.clear();
-    setStatus(`Deleted ${n} event${s}. The public page updates in about a minute.`, '');
-    setTimeout(() => setStatus(''), 8000);
-    await reload();
-  });
+  sel.ev.clear();
+  addOps(items.map(deleteOp));
+  toast(`${items.length} event${items.length > 1 ? 's' : ''} will be deleted when you press Send. Undo in "View changes".`);
 });
 
 /* ---------------- Merge selected events ---------------- */
@@ -1385,7 +1704,7 @@ function mergeInto(main, others) {
   setPosterList(main, slides);
 }
 
-const copyOf = o => JSON.parse(JSON.stringify(o));
+
 function renderMergeResult() {
   const id = mdlg.querySelector('input[name=m-main]:checked').value;
   const items = merging.map(i => copyOf(state.events.find(e => e.id === i)));
@@ -1409,87 +1728,22 @@ $('#bulk-ev-merge').addEventListener('click', () => {
 });
 $('#m-list').addEventListener('change', renderMergeResult);
 $('#m-close').addEventListener('click', () => mdlg.close());
-$('#m-go').addEventListener('click', () => {
+$('#m-go').addEventListener('click', async () => {
   const id = mdlg.querySelector('input[name=m-main]:checked').value, ids = [...merging];
-  mdlg.close();
-  withBusy(async () => {
-    await waitForIdle('merging');
-    setStatus('Merging…', 'busy');
-    await commitChange(`Merge ${ids.length} events (admin page)`, async ctx => {
-      const doc = await ctx.readJSON('events.json', emptyEventsDoc());
-      const all = getEvents(doc);
-      const items = ids.map(i => all.find(e => e.id === i));
-      if (items.some(e => !e)) throw new Error('One of these events is no longer in events.json. Nothing was merged.');
-      const main = items.find(e => e.id === id), others = items.filter(e => e !== main);
-      const gone = new Set(others.map(e => e.id));
-      const before = items.flatMap(eventFiles);
-      mergeInto(main, others);
-      const keep = all.filter(e => !gone.has(e.id));
-      const used = new Set(keep.flatMap(eventFiles));
-      const del = [...new Set(before)].filter(p => !used.has(p) && /^(posters|thumbs)\//.test(p));   // originals in done/ stay
-      setEvents(doc, keep);
-      const text = { 'events.json': dump(doc) };
-
-      // The hash log must point at the event that is left.
-      const log = await ctx.readJSON('hash_log.json', null);
-      if (log) {
-        let n = 0;
-        for (const rec of Object.values(log)) if (rec && gone.has(rec.event_id)) { rec.event_id = id; n++; }
-        if (n) text['hash_log.json'] = dump(log);
-      }
-      // Review list: one item for the merged event, without the reasons that merging settles.
-      const rv = await ctx.readJSON('needs_review.json', { review: [] });
-      const list = rv.review || [], mine = list.filter(r => r && ids.includes(r.id));
-      if (mine.length) {
-        const item = { ...(mine.find(r => r.id === id) || mine[0]) };
-        const link = mine.find(r => r.link_problem);
-        item.reasons = [...new Set(mine.flatMap(r => r.reasons || []))].filter(x => {
-          if (x.startsWith('grouping uncertain')) return false;
-          if (x.startsWith('possible duplicate of') && ids.some(i => x.includes('(' + i + ')'))) return false;
-          if (x === 'no poster' && hasRealPoster(main)) return false;
-          if (x === 'venue missing' && main.venue) return false;
-          if (x.startsWith('category missing') && main.category) return false;
-          if (x.startsWith('registration link failed') && main.registration_link) return false;
-          return true;
-        });
-        delete item.link_problem;
-        if (link && !main.registration_link) item.link_problem = link.link_problem;
-        Object.assign(item, { id, status: main.status, title: main.title, date: main.date, poster: main.poster, thumb: main.thumb, source_files: main.source_files });
-        const at = list.indexOf(mine[0]);
-        rv.review = list.filter(r => !mine.includes(r));
-        if (item.reasons.length) rv.review.splice(at, 0, item);
-        text['needs_review.json'] = dump(rv);
-      }
-      return { text, del };
-    });
-    sel.ev.clear();
-    setStatus('Merged. The public page updates in about a minute.', '');
-    setTimeout(() => setStatus(''), 8000);
-    await reload();
-    openEditor(id);     // so the combined dates, venue and posters can be checked straight away
-  });
+  await closeDialog(mdlg);
+  const main = state.events.find(e => e.id === id);
+  sel.ev.clear();
+  addOps([{ op: 'merge', id, ids, label: main ? main.title : id }]);
+  toast('Merged. ' + NOT_SENT);
+  openEditor(id);       // so the combined dates, venue and posters can be checked straight away
 });
 
 $('#bulk-rv-fix').addEventListener('click', () => {
-  const keys = new Set(sel.rv);
-  const n = keys.size; if (!n) return;
-  const s = n > 1 ? 's' : '';
-  if (!confirm(`Mark ${n} review item${s} as fixed? ${n > 1 ? 'They' : 'It'} will be removed from the list.`)) return;
-  withBusy(async () => {
-    await waitForIdle('updating the review list');
-    await commitChange(`Resolve ${n} review item${s} (admin page)`, async ctx => {
-      const rv = await ctx.readJSON('needs_review.json', { review: [] });
-      const list = rv.review || [];
-      const rest = list.filter(r => !keys.has(rvKey(r)));
-      if (rest.length === list.length) return null; // already gone
-      rv.review = rest;
-      return { text: { 'needs_review.json': dump(rv) } };
-    });
-    sel.rv.clear();
-    setStatus('');
-    toast(`Marked ${n} item${s} as fixed.`);
-    await reload();
-  });
+  const items = state.review.filter(r => sel.rv.has(rvKey(r)));
+  if (!items.length) return;
+  sel.rv.clear();
+  addOps(items.map(resolveOp));
+  toast(`Marked ${items.length} item${items.length > 1 ? 's' : ''} as fixed. ${NOT_SENT}`);
 });
 
 /* ---------------- WhatsApp list ---------------- */
@@ -1758,13 +2012,17 @@ document.querySelectorAll('dialog').forEach(d => {
   d.showModal = () => { show(); try { history.pushState({ dlg: d.id }, ''); } catch (e) { /* ignore */ } };
   d.addEventListener('close', () => { if (history.state && history.state.dlg === d.id) history.back(); });
 });
-window.addEventListener('popstate', () => document.querySelectorAll('dialog[open]').forEach(d => d.close()));
+window.addEventListener('popstate', () => document.querySelectorAll('dialog[open]').forEach(d => {
+  if (d === dlg && !mayLeaveEditor()) { history.pushState({ dlg: d.id }, ''); return; }
+  d.close();
+}));
 
 /* ---------------- Start ---------------- */
 async function start() {
   if (!cfg.token || !cfg.owner || !cfg.repo) { fillSettings(); showTab('settings'); return; }
   $('#tabs').hidden = false; $('#btn-settings').hidden = false; $('#btn-wa').hidden = false;
   setStatus('Loading…', 'busy');
+  await loadDrafts();
   await reload();
   setStatus('');
   showTab($('#tab-settings').hidden ? (document.querySelector('#tabs .active') || {}).dataset?.tab || 'upload' : 'upload');
