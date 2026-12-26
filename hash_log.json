@@ -5150,5 +5150,12 @@
     "event_id": "c08435ab6df5",
     "title": "Elvis (2022)",
     "processed": "2026-12-26"
+  },
+  "13e31df51b1aea9cf7670480d75beb2d6c6129c405552226cbc28d756a79b5d5": {
+    "file": "thumb-53b7e0e3b95c.jpg",
+    "outcome": "image_override",
+    "event_id": "53b7e0e3b95c",
+    "title": "Where I Belong",
+    "processed": "2026-12-26"
   }
 }
