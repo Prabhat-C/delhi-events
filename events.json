@@ -16816,7 +16816,7 @@
     },
     {
       "id": "28941e12bc83",
-      "status": "held",
+      "status": "published",
       "grouping_uncertain": false,
       "title": "Still Moving Stillness",
       "category": "Music",
@@ -16828,7 +16828,7 @@
       "end_date": null,
       "start_time": "17:00",
       "end_time": "18:00",
-      "venue": null,
+      "venue": "Arthshila, Delhi",
       "registration_link": null,
       "confidence": "low",
       "notes": "Venue is not stated on the poster. Poster is headed Ongoing Events.",
