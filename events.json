@@ -16813,6 +16813,76 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-26"
+    },
+    {
+      "id": "28941e12bc83",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "Still Moving Stillness",
+      "category": "Music",
+      "collective": false,
+      "organiser": "Arthshila Delhi",
+      "description": "A Dagarbani Drupad presentation by S. Anand and Aishvary Arya on pakhawaj.",
+      "details": null,
+      "date": "2027-01-10",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": "18:00",
+      "venue": null,
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "Venue is not stated on the poster. Poster is headed Ongoing Events.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/b5cf0c1ae20e.jpg",
+      "thumb": "thumbs/b5cf0c1ae20e.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgQG/8QAJRAAAQQBAwIHAAAAAAAAAAAAAQACESEDEjFBYXEEM1FigZGx/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOn0kggGvSFQtD6aS33Jxy1x8KGMDzqFRuUA3GSLE9TyhNJPApCDBk8IXZ3ZJyTM090fUrW0PDQ2ZeegTDsoHmM7n8QWAoTv3Qg7oQf/2Q==",
+      "source_files": [
+        "done/958137533_1675635847578482_7017078361653336504_n.png.jpg"
+      ],
+      "image_hashes": [
+        "b5cf0c1ae20e477d371c7657078db777a2cde7f506ca95ef6f8a259a4359dba0"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-26"
+    },
+    {
+      "id": "6879b5b75f4f",
+      "status": "held",
+      "grouping_uncertain": false,
+      "title": "The Ownsome Voice",
+      "category": "Dance",
+      "collective": false,
+      "organiser": "Arthshila Delhi",
+      "description": "A performance of radical Bharatanatyam by Vinay Tiwari.",
+      "details": null,
+      "date": "2027-01-17",
+      "end_date": null,
+      "start_time": "17:30",
+      "end_time": null,
+      "venue": null,
+      "registration_link": null,
+      "confidence": "low",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/f74732463f29.jpg",
+      "thumb": "thumbs/f74732463f29.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAACBf/EACcQAAEDAwMCBwEAAAAAAAAAAAEAAhEDBCEFEjEyQRMiMzRRcYGx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEAf/EABsRAAMAAgMAAAAAAAAAAAAAAAABEQISITEy/9oADAMBAAIRAxEAPwAd/SbXuj3kDM4has7dlDUGAEPDacOPaey1LXDABj4S6OxjJaInknlWuQo1VrNPbLjAAUgnWrWSB4hg8hvKks3bEHo98c0trdoZnyj+pz67Ggl/TxyuFp/W/wCk259mUC80Vi+ANajbNqGK7mg5A2ypGr+p+BSUwX2f/9k=",
+      "source_files": [
+        "done/964700553_2468950397182251_8932941424659928563_n.png.jpg"
+      ],
+      "image_hashes": [
+        "f74732463f29f25c872c82adf145e8cc0c7d6d67e36810af3f22e02aa378c613"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "sonnet-medium",
+      "added": "2026-12-26"
     }
   ]
 }
