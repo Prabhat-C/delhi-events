@@ -17082,6 +17082,41 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-27"
+    },
+    {
+      "id": "9cd3b60f4409",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Trishul Sangam",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": null,
+      "description": "A unique evening of music, dance and culture celebrating 35 years of diplomatic relations between Ukraine and India.",
+      "details": null,
+      "date": "2027-01-06",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "The Stein Auditorium, India Habitat Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "RSVP via the registration link provided; no written link is visible in the screenshot.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c58834503543.jpg",
+      "thumb": "thumbs/c58834503543.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAIDBAUG/8QAJhAAAgEEAQMDBQAAAAAAAAAAAQIAAxESITEEE0EFFVIiMlFhcf/EABcBAAMBAAAAAAAAAAAAAAAAAAADBAH/xAAdEQACAQQDAAAAAAAAAAAAAAAAAQIDEiFBIjEy/9oADAMBAAIRAxEAPwD0PcNLp0IQsuFzZrW1EpdbTJKt9A+TVAZQMVo0rAfaOTFB3fBLzGBR9EW8i/5hCpyP5CRz9Mcujmt6olKgCxwOIUMdjgcDz5i+6HsEnT53BKlbr+rzL20DUQFGxkb7uQOZqqUaYZXxBZkJJO4+c2nZsKcLuWha/qHUdw2KoPiUuRCS6PdJiecjCTt5yNVNM//Z",
+      "source_files": [
+        "done/IMG-20261227-WA0001.jpg"
+      ],
+      "image_hashes": [
+        "c588345035433132d345637a36372395146968f9ad7aa78fef51fbcd1e97a1f0"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-27"
     }
   ]
 }
