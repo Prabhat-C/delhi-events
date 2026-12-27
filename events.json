@@ -13136,7 +13136,7 @@
       "title": "Milan: Baithak Edition-2026",
       "category": "Music",
       "organiser": "Swar Saanjh Music Academy",
-      "description": "A Baithak Edition music evening by Swar Saanjh Music Academy featuring traditional instrumental performances.",
+      "description": "A music recital by Swar Saanjh Music Academy, the Baithak Edition 2026, featuring performers on traditional instruments including sitar and tabla.",
       "details": null,
       "date": "2026-12-27",
       "end_date": null,
@@ -13152,12 +13152,15 @@
       "thumb": "thumbs/3d72a87ade1f.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQCAwEFBv/EACgQAAICAQEGBgMAAAAAAAAAAAECAAMRBBIhIjE0QQUTUWFxgTNisf/EABUBAQEAAAAAAAAAAAAAAAAAAAME/8QAGhEAAwEAAwAAAAAAAAAAAAAAAAERMQIhYf/aAAwDAQACEQMRAD8A52mi3UWvhyqg+vvL7tE6LwvYCOeZmhzU52dxyd/eMPqeE7XHn9os5XwnolRtBCGJyD6wk6yCCfeERIN6XVaO1qW1RGKlfBOM98cpOzwuwWKqWKysAQc9u+YxpunHzLK/w/cN26Mmphq/KeiyypxvViPmEZ1nUN9fyERYC32f/9k=",
       "source_files": [
-        "done/IMG-20261216-WA0013.jpg"
+        "done/IMG-20261216-WA0013.jpg",
+        "done/IMG-20261227-WA0000.jpg"
       ],
       "image_hashes": [
-        "3d72a87ade1fc5e5c48c742cfee219f689f8f5c85afef604a23d37a44e3e205c"
+        "3d72a87ade1fc5e5c48c742cfee219f689f8f5c85afef604a23d37a44e3e205c",
+        "d8acf69364726ef9d1cc6b6944d5690dceb5eda501a8e2250eba7a702fd06335"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
