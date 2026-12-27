@@ -17044,6 +17044,44 @@
       ],
       "rung": "sonnet-medium",
       "added": "2026-12-27"
+    },
+    {
+      "id": "c7e85d71f6ca",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Sangeet Sudha Public Outreach Initiative",
+      "category": "Music",
+      "collective": false,
+      "organiser": "SPIC MACAY",
+      "description": "A Hindustani vocal recital by Vidushi Shruti Sadolikar, accompanied by Pt. Vinod Lele on tabla and Pt. Vinay Mishra on harmonium.",
+      "details": "SPIC MACAY, with HCL Concerts, Humayun's Tomb World Heritage Site Museum, and Sudha\nSangini Foundation, presents Sangeet Sudha Public Outreach Initiative featuring Vidushi Shruti Sadolikar ji.\n\nAccompanied by:\nPt. Vinod Lele Ji - Tabla\nDr. Vinay Mishra ji- Harmonium\n\nFriday, 15th January 2027\n4:30 PM onwards\nHumayun's Tomb World Heritage Site Museum Auditorium, Nizamuddin, New Delhi\n\nEntry is free for all, first come, first served basis.",
+      "date": "2027-01-15",
+      "end_date": null,
+      "start_time": "16:30",
+      "end_time": null,
+      "venue": "Humayun's Tomb World Heritage Site Museum Auditorium, Nizamuddin, New Delhi",
+      "registration_link": "https://bit.ly/sangeetsudhajan15",
+      "confidence": "high",
+      "notes": "Entry is free and complimentary, first come, first served. Registration is through the QR code or the bit.ly link on the poster.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/30ffe5fe2795.jpg",
+      "thumb": "thumbs/30ffe5fe2795.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQBAgMFBv/EACYQAAICAQMDAwUAAAAAAAAAAAECAxEABBIhEyJBBVFxMTNhgqH/xAAXAQEBAQEAAAAAAAAAAAAAAAAEAQMF/8QAGhEAAgMBAQAAAAAAAAAAAAAAAAECAyERMf/aAAwDAQACEQMRAD8Acl1Wj0+tEJEssz0TGihgL+cdCQhvtMf0Gc9Au71LVySMwnLkKB59q/FVm+mkkQrtdmPntvOTbUowTT0T2XdLoiotKGUHnuFHDMJnY8tyfNisMI0zRdFNPHJDMZRp93JKkkH+YwaMPTj0rbK+m8DBHbaVviyMuGN35+MVK6x88wsouT0LZyTJF029twOGSpL2W5N1hhG90nmH/9k=",
+      "source_files": [
+        "done/972722836_2790901321325347_5431766659539818910_n.png.webp",
+        "done/Screenshot_2026-12-27-16-44-21-621_com.instagram.android.jpg"
+      ],
+      "image_hashes": [
+        "30ffe5fe2795c30776d5f45ff5e8f21f9771a68996c0a33252ce6304fd8e8fe5",
+        "8833b92cb66cf34c701440254e8487a0fe7dcc6051fbc66a18e1ee1335b23aeb"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-27"
     }
   ]
 }
