@@ -5220,5 +5220,19 @@
     "event_id": "9cd3b60f4409",
     "title": "Trishul Sangam",
     "processed": "2026-12-27"
+  },
+  "4d2b112ff3ec877f2e826566733de4e10205f097eef1274e2577f8d91376aad4": {
+    "file": "IMG-20261228-WA0003.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "4a5f39c11d87",
+    "title": "Janma Shatabdi Samaroh",
+    "processed": "2026-12-28"
+  },
+  "9f03eead168f97104b028fba94adec085c2ea266f85acfa22637d4b3c7f01b1c": {
+    "file": "IMG-20261228-WA0004.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "4a5f39c11d87",
+    "title": "Janma Shatabdi Samaroh",
+    "processed": "2026-12-28"
   }
 }
