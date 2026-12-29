@@ -17194,6 +17194,82 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-29"
+    },
+    {
+      "id": "e29d69ced98c",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Kavita Path",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Janam",
+      "description": "A poetry reading remembering Safdar and celebrating his love for poetry, with poems by Rahi Masoom Raza and Gopaldas Neeraj.",
+      "details": "Safdar loved poetry, and to remember him and his love for it, Janam gathers every year on January 3rd at Studio Safdar.\nCome join us as we read and share poems in his memory.",
+      "date": "2027-01-03",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Studio Safdar",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/1823d8cebcfa.jpg",
+      "thumb": "thumbs/1823d8cebcfa.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUBAgQG/8QAKRAAAQMCAwcFAQAAAAAAAAAAAQACAwQREjFBBRMhIjJxsRQkNXOB4f/EABcBAAMBAAAAAAAAAAAAAAAAAAIDBAX/xAAcEQACAwADAQAAAAAAAAAAAAAAAQIDERIyQXH/2gAMAwEAAhEDEQA/AMVLDTOhjLw4vI4gNyV9xS3N2vA0OFTTBraeMkG5be91bHHriPY/1S59HSk+TFVW1rZ3BuWiFNaPcG2VhmhEaNfRGyKR26js4jlTz01O9sD4WcALbwuvjPbRcvH0tTHZ/XB9p8Il6Q2V49017QqqWKowTDmDRpi4ISfa/wAjL+eEIR8ak0np/9k=",
+      "source_files": [
+        "done/1798537087607.jpg",
+        "done/1798537087624.jpg"
+      ],
+      "image_hashes": [
+        "1823d8cebcfa942e52adb807a38b41184826ceda63811c8b574dc56f4d5f6b59",
+        "03ec58dd3a5ec60cc5ee34a036ec89dfcc8b41cb80c6be4acaccce63f4737f8b"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "edd9b41c78a1",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Nayak",
+      "category": "Film",
+      "collective": false,
+      "organiser": "IHC 35mm Film Club",
+      "description": "A popular film star, Arindam, meets a journalist during a train journey and reflects on his past, fears, secrets and the realities behind his success. Directed by Satyajit Ray.",
+      "details": "Join us for the IHC 35mm Film Club Screening of \"Nayak\" (35mm/1966/Bengali with English subtitles/117 mins) Dir. Satyajit Ray. En route to Delhi to receive an award, Arindam, a popular film star, encounters a journalist who interviews him during the train journey. As their conversation unfolds, he reflects on his past, fears, secrets and the realities behind his success.",
+      "date": "2027-01-20",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "The Stein Auditorium",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Entry free; limited seating on first come, first basis. Open to all.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/527076dde9c0.jpg",
+      "thumb": "thumbs/527076dde9c0.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAQADAAAAAAAAAAAAAAAAAAQCAwX/xAAgEAACAgICAwEBAAAAAAAAAAABAgADBBESISIxQRNx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAEDAv/EABcRAQEBAQAAAAAAAAAAAAAAAAABEQL/2gAMAwEAAhEDEQA/AO2MmpLrA+RUeyOPMdRVl0IdPk1lfnkNCRj8rsywLUoK26flWO+5bdh0KwCU0gfdqJGXVc5Z4WQMmpn8R5EdNyibaqaqV41IFUnehEGanqwq67rLFLbduRGx7lgXrsk/2IgE+MjKjBrrLDy9udmIiOk//9k=",
+      "source_files": [
+        "done/1798537087618.jpg",
+        "done/1798537087612.jpg"
+      ],
+      "image_hashes": [
+        "527076dde9c0385af2b77c9c9211371555c30d9ad1bc90729164a81e0b435fe9",
+        "9e1c48728be149f8c86f40afa1e831ec2fdad3ccb611dc0488c0905e5bb190ad"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-29"
     }
   ]
 }
