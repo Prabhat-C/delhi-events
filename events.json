@@ -17194,6 +17194,41 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-29"
+    },
+    {
+      "id": "7a1fd182a6e0",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "भारत की साहित्यिक परंपरा और राही मासूम रज़ा",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Sahitya Akademi",
+      "description": "A Sahitya Akademi literary forum on the Indian literary tradition, held on the birth anniversary of Urdu-Hindi writer Rahi Masoom Raza. Speakers include Akhtar Farooqui, Chandrabhan Khayal, Salim Farooqui and others.",
+      "details": null,
+      "date": "2026-12-30",
+      "end_date": null,
+      "start_time": "15:30",
+      "end_time": null,
+      "venue": "सभाकक्ष, साहित्य अकादमी, तृतीय तल, रवीन्द्र भवन, 35 फिरोजशाह मार्ग, नई दिल्ली-110001",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Tea will be served after the programme.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/cd769dbbd79f.jpg",
+      "thumb": "thumbs/cd769dbbd79f.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAfABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAECAwQF/8QAKBAAAQMDAgUEAwAAAAAAAAAAAQACEQMEIRLRBRMiMVEVMzRhcYKx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDAP/EABkRAQADAQEAAAAAAAAAAAAAAAABESESQf/aAAwDAQACEQMRAD8A69G3saxfoFA8t0O0saZx/Fa63tGn41CPPLGylbNa0VC1rZcZMDv+UiwHOg47KMTivpU7S1DTNCi6TOaYwhWAuAgNgfSELNyhS1Q7RIym3W6q+D2xMLJS4lZAHVXB8dLtk/U7KZ5ozk9LtkmhcNwmM5KFlHFLGPfA/R2yENa4f//Z",
+      "source_files": [
+        "done/IMG-20261229-WA0000~2.jpg"
+      ],
+      "image_hashes": [
+        "cd769dbbd79fd1f4469869ed3519fd447b107e3aef6422bed0608b8a8caa40d0"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-29"
     }
   ]
 }
