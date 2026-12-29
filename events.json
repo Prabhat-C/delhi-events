@@ -16650,41 +16650,6 @@
       "added": "2026-12-26"
     },
     {
-      "id": "e5af92a01606",
-      "status": "held",
-      "grouping_uncertain": false,
-      "title": "Summer Vibes New Collection",
-      "category": "Art",
-      "collective": false,
-      "organiser": null,
-      "description": "A promotional poster for a summer clothing collection, showing a woman in a striped top and yellow shorts beside a seaside table.",
-      "details": null,
-      "date": null,
-      "end_date": null,
-      "start_time": null,
-      "end_time": null,
-      "venue": null,
-      "registration_link": null,
-      "confidence": "low",
-      "notes": "This appears to be a fashion collection advertisement rather than an event. No date, time, venue or free entry is stated, so it may not belong in a free-events listing.",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/68a05559c85d.jpg",
-      "thumb": "thumbs/68a05559c85d.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAVABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAEDBAIF/8QAJBAAAgMAAQMDBQAAAAAAAAAAAQIAAxEhBBIxEyLhMkFRgaH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAH/xAAZEQADAQEBAAAAAAAAAAAAAAAAARECAzH/2gAMAwEAAhEDEQA/ANqm22v2Kxzy0gVdTY4WhuzPr7/mUmzsUVFu2/gYu8H9cSB1no2AXIztbobd04Pn+Qt9Kojc4jpda+OQjEAceTEyvX1D2MRS2bxgiMtKBvLp7j0rpfBuZ4ldda8aAYiA/RkdrWQOG+/4iIkR/9k=",
-      "source_files": [
-        "done/Screenshot 2026-12-26 at 3.36.20 AM.png"
-      ],
-      "image_hashes": [
-        "68a05559c85de51df49fa534059dec15c5064d740323570ba84fc5de85ba318d"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-high",
-      "added": "2026-12-26"
-    },
-    {
       "id": "c7afabc6594d",
       "status": "published",
       "grouping_uncertain": false,
