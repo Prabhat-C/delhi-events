@@ -5234,5 +5234,54 @@
     "event_id": "4a5f39c11d87",
     "title": "Janma Shatabdi Samaroh",
     "processed": "2026-12-28"
+  },
+  "d0cce10c1e0568cb39617546ddadcac56b1f07faf644c229bb14539a0df48991": {
+    "file": "1798529506450.jpg",
+    "outcome": "published",
+    "event_id": "41c0c6f5a8ad",
+    "title": "Bharat ki Sahityik Parampara aur Rahi Masoom Raza",
+    "processed": "2026-12-29"
+  },
+  "6138bb4155391e327461733549c4c0eb48319b3894db3eff4c5703421d51c070": {
+    "file": "1798529506458.jpg",
+    "outcome": "expired",
+    "event_id": null,
+    "title": "Nayak",
+    "processed": "2026-12-29"
+  },
+  "3e95e174d9ea90253dbce7587ae9acaf84f4e5ce616f57052ae52dc3211320a9": {
+    "file": "1798529506492.jpg",
+    "outcome": "expired",
+    "event_id": null,
+    "title": "Nayak",
+    "processed": "2026-12-29"
+  },
+  "6bdf60f87365a76e9f3ca6448c34f7b5c8194d589a5845aee2190c3422b23fb5": {
+    "file": "1798529506468.jpg",
+    "outcome": "published",
+    "event_id": "b0195090dfd5",
+    "title": "Navarasa Kalinga Nartana",
+    "processed": "2026-12-29"
+  },
+  "a977c91f884a2a76f9945e2f7e4499ac9d5364df811812321a63c42a3758f96a": {
+    "file": "1798529506475.jpg",
+    "outcome": "published",
+    "event_id": "b0195090dfd5",
+    "title": "Navarasa Kalinga Nartana",
+    "processed": "2026-12-29"
+  },
+  "a5721dba8be991e1009cf4d27105f7bf1c4fff49301333af7a842854fd57f688": {
+    "file": "1798529506481.jpg",
+    "outcome": "duplicate_event",
+    "event_id": "4a5f39c11d87",
+    "title": "Janma Shatabdi Samaroh",
+    "processed": "2026-12-29"
+  },
+  "88c50a5e13421ceca2f3a5d9a273ca06e50851112edffdbcd32ae77b092a7fdc": {
+    "file": "1798529506487.jpg",
+    "outcome": "published",
+    "event_id": "db1f26a7b08e",
+    "title": "Rashtriya Natya Samaroh",
+    "processed": "2026-12-29"
   }
 }

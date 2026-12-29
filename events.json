@@ -13261,16 +13261,19 @@
         "done/IMG_20261216_032156.jpg",
         "done/IMG-20261226-WA0004(1).jpg",
         "done/IMG-20261228-WA0003.jpg",
-        "done/IMG-20261228-WA0004.jpg"
+        "done/IMG-20261228-WA0004.jpg",
+        "done/1798529506481.jpg"
       ],
       "image_hashes": [
         "21700e4a74be1abff8db8b506c369b86cdd306fba7599a22b1e079f789dc1214",
         "7dc1ae5c47662ce2948e773cdb6a1c8f5faca4060fb8290f90449b7df489da3b",
         "5cce3d2e6b0943b9e35df5bc218b87f1618daf7b291410d2b4cb0306c31460d2",
         "4d2b112ff3ec877f2e826566733de4e10205f097eef1274e2577f8d91376aad4",
-        "9f03eead168f97104b028fba94adec085c2ea266f85acfa22637d4b3c7f01b1c"
+        "9f03eead168f97104b028fba94adec085c2ea266f85acfa22637d4b3c7f01b1c",
+        "a5721dba8be991e1009cf4d27105f7bf1c4fff49301333af7a842854fd57f688"
       ],
       "source_labels": [
+        "poster",
         "poster",
         "poster",
         "poster",
@@ -13291,6 +13294,10 @@
         {
           "poster": "posters/9f03eead168f.jpg",
           "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQCBQYD/8QAIhAAAgICAQQDAQAAAAAAAAAAAQIAAwQREgUiMUEhUZFh/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEAf/EABgRAAMBAQAAAAAAAAAAAAAAAAABEQIS/9oADAMBAAIRAxEAPwC5oprx6ERFGz5Psyexv4UnXr5kmICL2BiRBOXLSqQD97k2UuR2tOi1+BRbZz4lSfIU6hHH2D7/AGEnco5a1BWzNSvlUy3HtA7a2I/ROdeVjVkMK8gMPYpYzNdOzMpTWoybgoOgA51LvqWTemMpS6xSR5DER1ihjyky1puGQnNA+t670KmEwt+XktYS2RaT/XMIPND4P//Z"
+        },
+        {
+          "poster": "posters/a5721dba8be9.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQCAwUG/8QAJRAAAgEEAQMEAwAAAAAAAAAAAQIRAAMEMQUSEyEyQVFxYZHx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgQD/8QAHREBAAICAgMAAAAAAAAAAAAAAQACESEDIgQxQf/aAAwDAQACEQMRAD8Ab420O0rH1N51NNnHVFaBAYkmV2ahx4LYY7bCO2RDD3j+/umAkMTaTsiCD1AGZHj3PvW17JbUoXc57MBs5BVdb3RVnJFDlsQxP0NUVUcVLGUmpH+M7TYgW5ZVgwhpG/unwLdoHpCtIA8ALrVZGHaS9Nu4oZAZAPzTL4eOil1soGUyCBo1LbtYT7AhmZfJODlt0iB+BRUmUMxLeTPzRTfLK9Q9R5n/2Q=="
         }
       ]
     },
@@ -14043,7 +14050,7 @@
       "category": "Theatre",
       "collective": false,
       "organiser": "Uttar Madhya Kshetra Sanskritik Kendra, Prayagraj, with National School of Drama, New Delhi",
-      "description": "A multi-day Hindi theatre festival with four plays: Swaha, Lachhi, Dhruvswamini and Sant Tukaram.",
+      "description": "A national theatre festival with plays, including the play Swaha by Darpan, Lucknow, written and directed by Shubhadeep Raha.",
       "details": null,
       "date": "2026-12-29",
       "end_date": "2027-01-01",
@@ -14059,16 +14066,25 @@
       "thumb": "thumbs/d084a58dd8f1.jpg",
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAARABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAEEBQP/xAAkEAACAgIBBAEFAAAAAAAAAAABAgADBBESBSExNHITQVFxsf/EABcBAQEBAQAAAAAAAAAAAAAAAAMBAgT/xAAeEQACAQMFAAAAAAAAAAAAAAAAARECEiEyQVGRof/aAAwDAQACEQMRAD8A0sOlfoUtbSGsI2H4DYB7jR/UtCxgDsOfPYzLWrJyGtXFz1YbDACwnS7/ABqDg9RVuT54VFG2IY9l0d/aE03mToO+Tju9nOviisN6NYiThZFVFTLkdQrsYtsF32QIhW17PwsRz2yeleyfgf6JbyvRyPiYiMR6jCbzERNCn//Z",
       "source_files": [
-        "done/IMG-20261219-WA0000.jpg"
+        "done/IMG-20261219-WA0000.jpg",
+        "done/1798529506487.jpg"
       ],
       "image_hashes": [
-        "d084a58dd8f1999998e63b38b4213241d569f9e7fbc1de59abc4390f9b83b347"
+        "d084a58dd8f1999998e63b38b4213241d569f9e7fbc1de59abc4390f9b83b347",
+        "88c50a5e13421ceca2f3a5d9a273ca06e50851112edffdbcd32ae77b092a7fdc"
       ],
       "source_labels": [
+        "poster",
         "poster"
       ],
       "rung": "haiku-low",
-      "added": "2026-12-19"
+      "added": "2026-12-19",
+      "extra_posters": [
+        {
+          "poster": "posters/88c50a5e1342.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQGBQP/xAAoEAACAgIABAQHAAAAAAAAAAABAgMEABEFITFhEhQzciIyQVFxkbH/xAAYAQEAAwEAAAAAAAAAAAAAAAADAAECBP/EAB8RAQEAAQIHAAAAAAAAAAAAAAEAEgJRAxETIUGRof/aAAwDAQACEQMRAD8A0qnDo4IUkliWSdxsluZHYfTQx0TMT8vIbBG+X8xSzdowWmSSZRIDzXfQ52rrBahEkDK8ZPUE/rCdSz8h7snb4WWnLRkqG5kDpvDNaGMQp4V++zhh4u/wryTy+2m7qixekeKakUL+JGZ/i3odu2aVGeCCoq2Zq8ThjsRHSnv065NR+onuGOXvSX3nOjAmeECFRjiNIDXm4j+WwyOwyYFrom9//9k="
+        }
+      ]
     },
     {
       "id": "b0195090dfd5",
@@ -14078,32 +14094,44 @@
       "category": "Dance",
       "collective": false,
       "organiser": "Jayanthi Raman Dance Company",
-      "description": "A dance production conceptualised and choreographed by Dr. Jayanthi Raman, presented by the Jayanthi Raman Dance Company.",
-      "details": null,
+      "description": "A Bharatanatyam and Chhau dance production by Dr. Jayanthi Raman, exploring the nine emotional states of the Natya Sastra through the story of Krishna's victory over the serpent Kaliya.",
+      "details": "Navarasa Kalinga Nartana. Conceptualised & Choreographed by Dr. Jayanthi Raman. The performance explores the nine emotional states described in the Natya Sastra, woven around the story of Krishna's victory over the serpent Kaliya. Blending Bharatanatyam, Chhau and folk elements, the presentation draws the expressions of Navarasas through the unfolding story. Performing Artistes: Dr. Jayanthi Raman with Govind Godiyal & Pradeep Kumar (Chhau) and Bharatanatyam Ensemble - Arpita Saril, Harini Sriram, Krupa Rao, & Varsha Kotary.",
       "date": "2026-12-29",
       "end_date": null,
-      "start_time": "19:00",
+      "start_time": "19:15",
       "end_time": null,
-      "venue": "Stein Auditorium",
+      "venue": "Stein Auditorium, India Habitat Centre, Delhi",
       "registration_link": null,
       "confidence": "high",
-      "notes": "Entry on first come first serve basis. Open to all.",
+      "notes": "",
       "recurrence": null,
       "recurring": false,
-      "poster": "posters/2cc3ee5f9842.jpg",
-      "thumb": "thumbs/2cc3ee5f9842.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAYEBQECA//EACIQAAICAgEEAwEAAAAAAAAAAAECAxEABBIGITFhBRNBof/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwD/xAAgEQABAwQCAwAAAAAAAAAAAAAAAQIDERIUQSExYZHw/9oADAMBAAIRAxEAPwCPHo6U6207oUYq44qKA/ffjJUXT+pNEsibE/Fu4uMC8u9j4qFAxGuJVr9kbkfWdYzMwCDXUBV7fYzD+1gc1mkLNmlpypRv05r2L2J/A8RDDGc64ajyde3hW7YZkYzYqzzaUyZoWPEspN1RzWVRFGzxRCRwOy3V+rOIcXg4DFvLY9F7HjX2p5ELSapiN0B9gNjDEDDBePjefvZ//9k=",
+      "poster": "posters/a977c91f884a.jpg",
+      "thumb": "thumbs/a977c91f884a.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAdABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAnEAACAgIBAgQHAAAAAAAAAAABAgMRAAQhEhMxQVFhFCIyQqHh8f/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAGhEAAwADAQAAAAAAAAAAAAAAAAERAhITYf/aAAwDAQACEQMRAD8AI2heNH7QIYWKHN++MRmJbqI8Hxqsl6crxOdYiiTwWX6fUY3Fs/Dx9xizp1FSCL/mR4xwSdQ3K/SVolbW6wyfLtvMVdWABHAAwxcmHojimrPMySV01yD5n9ZqTQmZAiKvSGDVdgn0N4/GvyLz9o8s2o9/xh2rokooSp42VwG1mU14ISBhlDYYq683xhj6+B0P/9k=",
       "source_files": [
+        "done/1798529506475.jpg",
+        "done/1798529506468.jpg",
         "done/IMG-20261219-WA0004.jpg"
       ],
       "image_hashes": [
+        "a977c91f884a2a76f9945e2f7e4499ac9d5364df811812321a63c42a3758f96a",
+        "6bdf60f87365a76e9f3ca6448c34f7b5c8194d589a5845aee2190c3422b23fb5",
         "2cc3ee5f984276b1e884c8864844b96ba1d82d20c8a35e8a20086fff028b6873"
       ],
       "source_labels": [
+        "poster",
+        "text_caption",
         "poster"
       ],
       "rung": "haiku-low",
-      "added": "2026-12-19"
+      "added": "2026-12-29",
+      "extra_posters": [
+        {
+          "poster": "posters/2cc3ee5f9842.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAYEBQECA//EACIQAAICAgEEAwEAAAAAAAAAAAECAxEABBIGITFhBRNBof/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwD/xAAgEQABAwQCAwAAAAAAAAAAAAAAAQIDERIUQSExYZHw/9oADAMBAAIRAxEAPwCPHo6U6207oUYq44qKA/ffjJUXT+pNEsibE/Fu4uMC8u9j4qFAxGuJVr9kbkfWdYzMwCDXUBV7fYzD+1gc1mkLNmlpypRv05r2L2J/A8RDDGc64ajyde3hW7YZkYzYqzzaUyZoWPEspN1RzWVRFGzxRCRwOy3V+rOIcXg4DFvLY9F7HjX2p5ELSapiN0B9gNjDEDDBePjefvZ//9k="
+        }
+      ]
     },
     {
       "id": "61247a890857",
@@ -17131,6 +17159,41 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-27"
+    },
+    {
+      "id": "41c0c6f5a8ad",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Bharat ki Sahityik Parampara aur Rahi Masoom Raza",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Sahitya Akademi",
+      "description": "A Sahitya Akademi literary gathering on the literary tradition of India and the works of Urdu-Hindi writer Rahi Masoom Raza, marking his birth centenary, with speakers including Alhar Farooqui and Salim Farooqui.",
+      "details": null,
+      "date": "2026-12-30",
+      "end_date": null,
+      "start_time": "15:30",
+      "end_time": null,
+      "venue": "Rabindra Bhawan, 35 Firozshah Marg, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/d0cce10c1e05.jpg",
+      "thumb": "thumbs/d0cce10c1e05.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAfABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAECAwQF/8QAKBAAAQMDAgUEAwAAAAAAAAAAAQACEQMEIRLRBRMiMVEVMzRhcYKx/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDAP/EABkRAQADAQEAAAAAAAAAAAAAAAABESESQf/aAAwDAQACEQMRAD8A69G3saxfoFA8t0O0saZx/Fa63tGn41CPPLGylbNa0VC1rZcZMDv+UiwHOg47KMTivpU7S1DTNCi6TOaYwhWAuAgNgfSELNyhS1Q7RIym3W6q+D2xMLJS4lZAHVXB8dLtk/U7KZ5ozk9LtkmhcNwmM5KFlHFLGPfA/R2yENa4f//Z",
+      "source_files": [
+        "done/1798529506450.jpg"
+      ],
+      "image_hashes": [
+        "d0cce10c1e0568cb39617546ddadcac56b1f07faf644c229bb14539a0df48991"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-29"
     }
   ]
 }
