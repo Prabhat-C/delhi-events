@@ -17069,7 +17069,7 @@
       "venue": "Humayun's Tomb World Heritage Site Museum Auditorium, Nizamuddin, New Delhi",
       "registration_link": "https://bit.ly/sangeetsudhajan15",
       "confidence": "high",
-      "notes": "Entry is free and complimentary, first come, first served. Registration is through the QR code or the bit.ly link on the poster.",
+      "notes": "Entry is free and complimentary, first come, first served. Registration is through the QR code or the bit.ly link on the poster. Registration required by scanning the QR code or using the link.",
       "recurrence": null,
       "recurring": false,
       "poster": "posters/30ffe5fe2795.jpg",
@@ -17077,15 +17077,18 @@
       "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAAAAQBAgMFBv/EACYQAAICAQMDAwUAAAAAAAAAAAECAxEABBIhEyJBBVFxMTNhgqH/xAAXAQEBAQEAAAAAAAAAAAAAAAAEAQMF/8QAGhEAAgMBAQAAAAAAAAAAAAAAAAECAyERMf/aAAwDAQACEQMRAD8Acl1Wj0+tEJEssz0TGihgL+cdCQhvtMf0Gc9Au71LVySMwnLkKB59q/FVm+mkkQrtdmPntvOTbUowTT0T2XdLoiotKGUHnuFHDMJnY8tyfNisMI0zRdFNPHJDMZRp93JKkkH+YwaMPTj0rbK+m8DBHbaVviyMuGN35+MVK6x88wsouT0LZyTJF029twOGSpL2W5N1hhG90nmH/9k=",
       "source_files": [
         "done/972722836_2790901321325347_5431766659539818910_n.png.webp",
-        "done/Screenshot_2026-12-27-16-44-21-621_com.instagram.android.jpg"
+        "done/Screenshot_2026-12-27-16-44-21-621_com.instagram.android.jpg",
+        "done/IMG-20261230-WA0019.jpg"
       ],
       "image_hashes": [
         "30ffe5fe2795c30776d5f45ff5e8f21f9771a68996c0a33252ce6304fd8e8fe5",
-        "8833b92cb66cf34c701440254e8487a0fe7dcc6051fbc66a18e1ee1335b23aeb"
+        "8833b92cb66cf34c701440254e8487a0fe7dcc6051fbc66a18e1ee1335b23aeb",
+        "9324f89ffda976c75d673d8619eeed7227c337aea7e4ea68fa8fbda83c918cc0"
       ],
       "source_labels": [
         "poster",
-        "other"
+        "other",
+        "poster"
       ],
       "rung": "haiku-low",
       "added": "2026-12-27"
@@ -17305,6 +17308,200 @@
       "source_labels": [
         "poster",
         "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "410542693b70",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "राष्ट्रीय कवि सम्मेलन",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Uttar Madhya Kshetra Sanskritik Kendra, Prayagraj, with Hansraj College, Delhi University",
+      "description": "A national kavi sammelan in memory of Bharat Ratna Atal Bihari Vajpayee, with poets including Dr. Kirti Kale, Mohini Roy, Priyanka Rai, Neha Sharma Maman, Arun Jaimini, Rajesh Chetan and Kushal Kushalendra. Presided over by Prof. Dr. Rama.",
+      "details": null,
+      "date": "2026-12-30",
+      "end_date": null,
+      "start_time": "14:00",
+      "end_time": null,
+      "venue": "Madan Mohan Malaviya Sabhagar, Hansraj College, Delhi University",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/a3b256a0ebe9.jpg",
+      "thumb": "thumbs/a3b256a0ebe9.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAALABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEDAgT/xAAhEAACAQQCAgMAAAAAAAAAAAABAgMAERIhBDEFIlGBsf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAAf/EABkRAAMAAwAAAAAAAAAAAAAAAAABIQIREv/aAAwDAQACEQMRAD8A5eLnJxlBkCl03Y9HVLBcAMjf5IqCkxwu6MysDYFTakksi2AdgF2u+jW9ajLJWGfJqF5ViA3oLEa/KKjyZZJWRnclse/s0UBH/9k=",
+      "source_files": [
+        "done/IMG-20261230-WA0011.jpg"
+      ],
+      "image_hashes": [
+        "a3b256a0ebe9dfdeb9dd00745698968f9cbfb05da48b448afe20a247b6b82040"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "1b861bb96af7",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Legacy 2027",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "Akanksha Foundation for Music and Performing Arts (AFMPA)",
+      "description": "A three-day showcase of Indian classical vocal and instrumental music and Bharatanatyam by disciples of Pandit Gaurav Mazumdar and Guru Nanditha Mazumdar, closing with a recital by Pandit Gaurav Mazumdar. A Lifetime Achievement Award will be conferred on Pandit Janardan Mitta.",
+      "details": "LEGACY 2027\nPresented by Akanksha Foundation for Music and Performing Arts (AFMPA), a celebration of Indian classical music and dance, where tradition lives on through learning, dedication and artistic expression.\n\nFeaturing performances by the disciples of Pandit Gaurav Mazumdar and Guru Nanditha Mazumdar, culminating in a special recital by Sitar Maestro Pandit Gaurav Mazumdar himself!\n\nThis year also marks the introduction of the Lifetime Achievement Award, being conferred upon the nonagenarian Sitar Maestro Pandit Janardan Mitta, in recognition of his invaluable contribution to Indian Classical and Film Music.\n\n[EVENT SCHEDULE]\n\nFriday, 1 January | 6:00 PM onwards\nVocal & Instrumental Music\n\nSaturday, 2 January | 6:30 PM onwards\nBharatanatyam\n\nSunday, 3 January | 6:00 PM onwards\nVocal & Instrumental Music\n\nVenue: Triveni Auditorium\nTriveni Kala Sangam, Tansen Marg, New Delhi",
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Triveni Auditorium, Triveni Kala Sangam, Tansen Marg, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Guests asked to be seated by 5:45 pm. Electronic devices on silent; no audio or video recording during the programme. RSVP: 9811639713 / 98111 58641.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/f731882177a5.jpg",
+      "thumb": "thumbs/f731882177a5.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAECBQME/8QAJBABAAICAQMDBQAAAAAAAAAAAQACAxEhEjFBBRORMmFxgfD/xAAXAQEBAQEAAAAAAAAAAAAAAAADAAIE/8QAGBEBAQEBAQAAAAAAAAAAAAAAAAERAgP/2gAMAwEAAhEDEQA/AJKXTZVT8R0X12gyJUNvzIbL5fmKBWIiSVxXMmOthHZyD2lTPjeS2zeth5/mZnVarqqgU7D9pxfp350wb3XRPOa9eb1DL7tjFVpU41Y5/cTP2vKqvmJjaTI//9k=",
+      "source_files": [
+        "done/IMG-20261230-WA0012.jpg",
+        "done/IMG-20261230-WA0013.jpg",
+        "done/IMG-20261230-WA0014.jpg",
+        "done/IMG-20261230-WA0015.jpg"
+      ],
+      "image_hashes": [
+        "f731882177a51c3a918172c1905f9c30dd68f5e15ed3cf0555368f6e15d1d76c",
+        "e892f393884b8438d060db1dfcd2138fed26e4d00d61c71170f6a474f1c284f9",
+        "b2b4217582dde50c5c64723bb1e6dd91cd8347fb68fc16da6e2315a53af8efe8",
+        "ca9947d3e640997e473b25d1f0530840b7a6e2662af1b763127c8097b966b907"
+      ],
+      "source_labels": [
+        "poster",
+        "poster",
+        "poster",
+        "text_caption"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-30",
+      "extra_posters": [
+        {
+          "poster": "posters/e892f393884b.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIDBAUB/8QAJxAAAgEDAwIGAwAAAAAAAAAAAQIAAxEhEhNBBCIFMVFhcZEyM4H/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwT/xAAYEQADAQEAAAAAAAAAAAAAAAAAAQIRIf/aAAwDAQACEQMRAD8Ayqmtq7gOwGo8nEbqnVwmzdCq2azHuPrEdiK9Sxt3GK2Bm31aaTHpb6HVtNqJJ1cn2EIdCDsknljCEoirUQmrVIGQ3qJw1KSW3FJIPIup98Z/k0x+w/EjPkPmSbp80qlC7hB4dUapQZmFyW+sDEJbp/jCJLgarWf/2Q=="
+        },
+        {
+          "poster": "posters/b2b4217582dd.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIBAwQF/8QAJhAAAQQBAgQHAAAAAAAAAAAAAQACAxEhQVESE0KSIjJSU4GRsf/EABYBAQEBAAAAAAAAAAAAAAAAAAEABP/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDlSOeZXgSEeI9RCV3MrEp7ime7hlkGfMdUpfjq+1pY6mF0nCbe673QiE2HE7oUah8oE0jT6z+pTKNBfwtb4ozI4mNt2dEvJj9tnaEGKITbTplC1xxsANMaM7IVTH//2Q=="
+        }
+      ]
+    },
+    {
+      "id": "628f6447725b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "व्यक्तिगत ही राजनीतिक",
+      "category": "Literature",
+      "collective": false,
+      "organiser": null,
+      "description": "A book launch and discussion of Aruna Roy's memoir of a social worker, with remarks by Ashok Vajpeyi and translator Arvind Mohan, and a conversation between Aruna Roy and Apoorvanand.",
+      "details": null,
+      "date": "2027-01-07",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "Jawahar Bhawan, Rajendra Prasad Marg, New Delhi-01",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/688f8e9e74ba.jpg",
+      "thumb": "thumbs/688f8e9e74ba.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEDAgb/xAAgEAACAgICAgMAAAAAAAAAAAAAAQMRAiESQRMjUWGh/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOsky8bTqTJN9VSMZT3pRy7+EtfpcnD36uAG0qvbdu99AMAFk0sXZOPistVv7ZZAAgAAP//Z",
+      "source_files": [
+        "done/IMG-20261230-WA0016.jpg"
+      ],
+      "image_hashes": [
+        "688f8e9e74ba5d430f901a84cca8ac9e3ce84a30bcfcda50538c2a6be22d413e"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "cc667a3a7b84",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "परबत के उस पार",
+      "category": "Music",
+      "collective": false,
+      "organiser": "Malhar Sangeet Kala Kendra along with Jeevan Sangeet and Nidaan Foundation",
+      "description": "An evening of soulful melodies with Indu Thakur and Ankita Pathak, with singers Jaya Sharma, Pradeep Sharma, Bhupinder Chawla, Suman Sharma, Ajit Singh and Girish Khanna.",
+      "details": null,
+      "date": "2027-01-11",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "India Islamic Culture Centre, Lodhi Road, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "High tea at 4:30 pm; event starts at 5:00 pm.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/42db00118734.jpg",
+      "thumb": "thumbs/42db00118734.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQDAQX/xAAjEAACAgEEAgIDAAAAAAAAAAABAgADERIhIjEEQQUUI3GB/8QAFQEBAQAAAAAAAAAAAAAAAAAABAX/xAAbEQACAwADAAAAAAAAAAAAAAAAAQIRMQMTQf/aAAwDAQACEQMRAD8ApShkDtYukF9izZz+pr9dVcZQ4zjBm9i+KzWpfcHOoEI/SHHr+TldtNjflurbThhgHYn3BriuIzsIlqbU+oEcjjn6iU01q1eUsNoJPIxAyTsQmqPWdQlvjhdgzZOw32knxdj3+PebGDFLiq8QMAdDqIllYifPw1atQSAAAD0IiJOlohYf/9k=",
+      "source_files": [
+        "done/IMG-20261230-WA0017(1).jpg"
+      ],
+      "image_hashes": [
+        "42db001187341ef4eb56d9e0338485659587b366e55430ab6ffc144a9290ffa7"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "c9021ce2d914",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Akshara Mushayra",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Khabargaon",
+      "description": "Season 1 of the Akshara mushayra, titled \"Anjuman Anjuman Sukhan Mera\", featuring several poets reciting Urdu and Hindi poetry.",
+      "details": null,
+      "date": "2027-01-10",
+      "end_date": null,
+      "start_time": "15:00",
+      "end_time": null,
+      "venue": "Laxmipat Singhania Auditorium, Hauz Khas, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/4804e78761d4.jpg",
+      "thumb": "thumbs/4804e78761d4.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAECAwT/xAAhEAACAQUAAgMBAAAAAAAAAAABAgMABBESISIxE0Fhsf/EABcBAAMBAAAAAAAAAAAAAAAAAAECBAX/xAAbEQEAAgMBAQAAAAAAAAAAAAABAAIDESExUf/aAAwDAQACEQMRAD8AyLMSFTPr6q5tlVCu3B5HB7+1Ecywzb5YMAMaHo5Wst1IVIkeQo44Ns8/aYDk3F0kUZ3XNFK3IMeV9ZoqW/LOoH3k4mmkja4ZI/JQApCnvPeakTO728ayswePz1HQK7/jSSPVhkMO1CWdvGSUjCkjBIJpm3ySOHI23vku2kE1vG+2WI8uY6Dj+YopoixIEjGqr6FFI9lFKpUGf//Z",
+      "source_files": [
+        "done/IMG-20261230-WA0018.jpg"
+      ],
+      "image_hashes": [
+        "4804e78761d4d8260ccddb283418de0bdffa36f03bb67cc7f3bcc3cd0c43f6f8"
+      ],
+      "source_labels": [
+        "poster"
       ],
       "rung": "haiku-low",
       "added": "2026-12-30"
