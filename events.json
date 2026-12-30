@@ -17505,6 +17505,41 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-30"
+    },
+    {
+      "id": "600e971081fe",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Golden Jubilee Inaugural Ceremony",
+      "category": "Music",
+      "collective": false,
+      "organiser": "SPIC MACAY",
+      "description": "The inaugural ceremony of SPIC MACAY's Golden Jubilee, featuring Musical Confluences with Dr. L. Subramaniam on Carnatic violin, Dr. Sonal Mansingh in Bharatanatyam and Odissi, and Dr. N. Rajam on Hindustani violin.",
+      "details": null,
+      "date": "2027-01-17",
+      "end_date": null,
+      "start_time": "11:00",
+      "end_time": null,
+      "venue": "Plenary Hall, Bharat Mandapam, New Delhi",
+      "registration_link": "https://tinyurl.com/SMGoldenJubilee",
+      "confidence": "high",
+      "notes": "Entry from Gate 7. Photo ID and Aadhaar number required for every person.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/dda4c6d61681.jpg",
+      "thumb": "thumbs/dda4c6d61681.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIBBAUD/8QAIxAAAgICAgICAwEAAAAAAAAAAQIDEQASBCEFMUFRIlJxkf/EABYBAQEBAAAAAAAAAAAAAAAAAAMEBf/EABwRAAIDAQADAAAAAAAAAAAAAAABAgMRMRJBYf/aAAwDAQACEQMRAD8A1hFHQLVZHyciOOK7bUi/RI7GZvL5nOgJbSIw7lVtbNV795wi8jzH01HHbeu9DQ/veZapsa0tcvpsyqFYCMFBXdH2fvDK/DnflRF5SpIYgFRQI+DhhSTTx9EXC+vjeO4G0cRZ1tiQe7++8YeKiCktDBrX6/H+5WPOmRioK/j0OsG8lO6FG0KkURrminHPZM65aPJxE4xVIVREI2pBQwxY3aZAWNajUBRQAGGR2OPkx46lh//Z",
+      "source_files": [
+        "done/IMG-20261231-WA0000.jpg"
+      ],
+      "image_hashes": [
+        "dda4c6d6168191e5818d39305a77ea89565b7283cc15e6df5d3a27be9b8e87a4"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-31"
     }
   ]
 }
