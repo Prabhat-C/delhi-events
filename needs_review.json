@@ -1,3 +1,22 @@
 {
-  "review": []
+  "review": [
+    {
+      "id": "c854d558b9fb",
+      "status": "published",
+      "title": "Trishul Sangam: Meet the Artists",
+      "date": "2027-01-06",
+      "confidence": "high",
+      "reasons": [
+        "possible duplicate of 'Trishul Sangam' (9cd3b60f4409): same date and venue but different start time (18:00 and 19:00)"
+      ],
+      "poster": "posters/5c3cb9b6d668.jpg",
+      "thumb": "thumbs/5c3cb9b6d668.jpg",
+      "source_files": [
+        "done/IMG-20261231-WA0002.jpg",
+        "done/IMG-20261231-WA0004(1).jpg",
+        "done/IMG-20261231-WA0005.jpg",
+        "done/IMG-20261231-WA0006.jpg"
+      ]
+    }
+  ]
 }

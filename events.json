@@ -17540,6 +17540,99 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-31"
+    },
+    {
+      "id": "c854d558b9fb",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Trishul Sangam: Meet the Artists",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "Embassy of Ukraine in the Republic of India",
+      "description": "An evening marking 35 years of diplomatic relations between Ukraine and India, with music, dance and culture. The artists include Kathak and Bharatanatyam dancers, vocalists and instrumentalists.",
+      "details": null,
+      "date": "2027-01-06",
+      "end_date": null,
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "The Stein Auditorium, India Habitat Centre, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry. RSVP is required via a registration link, but no written link appears in the screenshots.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/5c3cb9b6d668.jpg",
+      "thumb": "thumbs/5c3cb9b6d668.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIDBAUG/8QAKRAAAgEDAgQFBQAAAAAAAAAAAQIDAAQREiEFEzFBFSJRYYEjMnGRsf/EABYBAQEBAAAAAAAAAAAAAAAAAAIDBP/EABsRAAIDAQEBAAAAAAAAAAAAAAACARESIRMy/9oADAMBAAIRAxEAPwDpE1C3QqM+UbZxSQz6yUKsp7ZyagW5LKIgTHpAy5YDpSeJRRl4y/NZeug77+nv3oaWR4YvOMEfjNFRpIs0auhYrjALDBNFZX+pHHOSczxG/XRpt5A3TS4OMeo+aqWt20Klw31T9ylcq4P8PvSXcSRxRMigEqM1Hw9FmvI0kUMpzkfFbfJEW4JejM1G5Y8ds7a1SKQS5Xsq5A/dFZc4HM6AbdtqKjhJ7RSd2f/Z",
+      "source_files": [
+        "done/IMG-20261231-WA0002.jpg",
+        "done/IMG-20261231-WA0004(1).jpg",
+        "done/IMG-20261231-WA0005.jpg",
+        "done/IMG-20261231-WA0006.jpg"
+      ],
+      "image_hashes": [
+        "5c3cb9b6d668404cbf1da131d0e5c285a7fd0ab1b1f395572d1823ade72c469c",
+        "afce9adeb6364fac736928d9eb658888f309bf41dd0015ea4ff5b23aff0fc94d",
+        "83794bc42c0b5a8a59e76f945ffd1337bd7d527d8ff7e65f385023ce83bc99a9",
+        "7a238fd6a7c021419c7fc11a4904889ea16b4dd286781e38b7fa42edaf21a583"
+      ],
+      "source_labels": [
+        "poster",
+        "poster",
+        "poster",
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-31",
+      "extra_posters": [
+        {
+          "poster": "posters/afce9adeb636.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFBgL/xAAlEAACAQQCAQMFAAAAAAAAAAABAgMABBEhEjEFQUKBFJGh0eH/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwT/xAAbEQEAAwADAQAAAAAAAAAAAAABAAIRBBMhA//aAAwDAQACEQMRAD8A0QYrbqEBZggOB9q6hkLKAUdT656HzU27u5IgBbsMiIKSfb/aVc+bMBjRFjDt2WHet9dVLsFSV67YMsOMH87opNvIZbeORmDF1yCOsZ1RWe3rFmeSNJcrDzklAZh7VxvWqg3V3PPefUKnABeKro4H7pCaDY1qulJEZwTWunFrSzbdWRt92wB5NXZ+Y8eLWMc0tyFwYz6H4orI0UnjVXdg7Wf/2Q=="
+        },
+        {
+          "poster": "posters/83794bc42c0b.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAYBAwQF/8QAJhAAAgEEAQIGAwAAAAAAAAAAAQIDAAQRIRIiMQUTQVFhoTKR8P/EABcBAAMBAAAAAAAAAAAAAAAAAAIDBAX/xAAcEQABBAMBAAAAAAAAAAAAAAAAAQIRExQxUSH/2gAMAwEAAhEDEQA/AGMFltVKDkeI1mpil5dJjkB9z2/dcaSa5t7h5kkCxqyAxsowwwOrOf7FZbq7vrby4YpXZ5X2zjt7kfWhQK6Jka1iroZHGD97orPZSSzWqPcBQ+x0g4IBxndFSu2FEeGXxc272biNkDshT8hnHpSrd3FzNPFK7NzjGB1A4xVAJ4HdTyI4YNaNfSazgz2fjcC2yLcSKHAxrRx8/NFLErEv39KKXjtUK5eH/9k="
+        },
+        {
+          "poster": "posters/7a238fd6a7c0.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGwAAAgEFAAAAAAAAAAAAAAAAAAUDAQIEBgf/xAAoEAACAQMCBQMFAAAAAAAAAAABAwIABBESIQUTMUFRInGRUmGh0fH/xAAXAQADAQAAAAAAAAAAAAAAAAABAgQD/8QAGxEBAQACAwEAAAAAAAAAAAAAAQACEQMTMTL/2gAMAwEAAhEDEQA/ANgWycRCJXIr0D1R9qvDgI7Lcd/FJ7jjVtFq7eTymSpATljIxjv+qmuuLL5YkpkVANwSQDqj59vzSKbnMWZk5wcSGRnEutFRqeu7WGoOpZ2B80VLn9M55c/vVTW6alQnKMScz+s+aybV45clXFvEggCM5dsdv5UBkdI3PzVTI4G5+aveETW7A5UZpY3bbJc1W1zbrVrJAZIk9B0+1FKpkkjJ7UUOjFh2t//Z"
+        }
+      ]
+    },
+    {
+      "id": "aac7b64ab14b",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "IIC Double Bill: Dance & Music Recitals",
+      "category": "Music",
+      "collective": false,
+      "organiser": "India International Centre",
+      "description": "A double bill of a Kathak dance recital by Nayanika Gangani and a Hindustani vocal recital by Varun Mishra.",
+      "details": null,
+      "date": "2027-01-07",
+      "end_date": null,
+      "start_time": "17:30",
+      "end_time": null,
+      "venue": "C.D. Deshmukh Auditorium, India International Centre, 40 Max Mueller Marg, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Two recitals: Kathak at 5:30 PM, followed by Hindustani vocal at 6:30 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/4377b3715a60.jpg",
+      "thumb": "thumbs/4377b3715a60.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIFAwb/xAAjEAACAQMDBAMAAAAAAAAAAAABAgMABBETITEFEjJRQUKR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGBEBAQEBAQAAAAAAAAAAAAAAAQACEhH/2gAMAwEAAhEDEQA/AOaMcSxoxDN3DfB4NOLQywayKe0tprx5bUpmVkVSpBUYyNqtpHFD0e2ABLStqsT7+PzFHVs58oM9vJbytFJ5LsQDxRW14S9wzr99zn3RT01GRL//2Q==",
+      "source_files": [
+        "done/IMG-20261231-WA0003(1).jpg"
+      ],
+      "image_hashes": [
+        "4377b3715a6088747a0ab5e3b06ff5efeabda5b3ab2364e3e877c211666344ee"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-31"
     }
   ]
 }
