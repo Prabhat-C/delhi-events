@@ -17663,6 +17663,79 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-31"
+    },
+    {
+      "id": "59887e127a37",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The IHC Free Book X'Change",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "habitatworld",
+      "description": "A free book exchange where people can browse, take up to two books, drop off books they no longer need, and meet fellow book lovers.",
+      "details": "\"The IHC Free Book X'Change\"; a 'book flea market' where the books are free. A book lovers' 'adda'. Meet fellow bookworms and exchange books and recommendations. Browse and pick up a read of your choice, or drop off books that you may no longer have space for and let others enjoy them. You are requested to limit the number of books to take away to a Maximum of 2 books at every X'Change Sunday.\n\n3rd Jan | 11:00am - 4:00pm\nVenue: Near the IHC Information Centre",
+      "date": "2027-01-03",
+      "end_date": null,
+      "start_time": "11:00",
+      "end_time": "16:00",
+      "venue": "Near the IHC Information Centre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Books are free; take away a maximum of 2 books.",
+      "recurrence": "Every X'Change Sunday (per caption)",
+      "recurring": true,
+      "poster": "posters/ed49ecdd5bcc.jpg",
+      "thumb": "thumbs/ed49ecdd5bcc.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAIDBAb/xAAjEAACAgEDBAMBAAAAAAAAAAABAgADBBESITFBUXEFE0Jh/8QAFwEBAQEBAAAAAAAAAAAAAAAAAQMAAv/EABgRAQADAQAAAAAAAAAAAAAAAAABETFR/9oADAMBAAIRAxEAPwDp7awwJLlQOSQdJmD47IzrkuyrwdreZOx7MlWSsmlehZhy3qVfH4bY32C4owOmmh1kNier1WpAZf5pTb2Nlh3Ef3iJt3DyIhThmsXcOpBB7GVrUN3LOR7iIldERBn/2Q==",
+      "source_files": [
+        "done/958519520_1863717611509190_5078845186145041350_n.png.jpg",
+        "done/IMG_20270101_032811.jpg"
+      ],
+      "image_hashes": [
+        "ed49ecdd5bcc1314211faaacc66d9eed1a87649b0ec4f17b3ad1f3b2979dfede",
+        "8aa9e34e5bf2f0408b6cee5608bc70b77e33b0a4e26455edb6e71a64a99be0e0"
+      ],
+      "source_labels": [
+        "poster",
+        "other"
+      ],
+      "rung": "haiku-low",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "1d323fd6e433",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Artworks & Mural Making and Art Exhibition",
+      "category": "Art",
+      "collective": false,
+      "organiser": "Progressive Artists League",
+      "description": "Artworks, mural making and an art exhibition taking the legacy of Savitribai Phule and Fatima Sheikh to the working people of Delhi, marking their birth anniversaries.",
+      "details": null,
+      "date": "2027-01-03",
+      "end_date": null,
+      "start_time": "10:00",
+      "end_time": "19:00",
+      "venue": "Shahbad Dairy, Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Register by scanning the QR code on the poster or calling 7038203920.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c044087e2bb8.jpg",
+      "thumb": "thumbs/c044087e2bb8.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBAH/xAApEAABAwMCAgsAAAAAAAAAAAABAAIDBBETEiEiMzEyQVFhcXKxwdHw/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMFBP/EABoRAQADAQEBAAAAAAAAAAAAAAEAAhESIVH/2gAMAwEAAhEDEQA/AMlO0OJaQwns1K5hAbqMcQHjdThhdiMzfjdWqtUcO4a2+2wC12Vt4yeVSupMB3N7WQlMjQbXQm6ROMtS1uOmxOPCbgkno/XSVUrnPi1WwucCd+9YRyj5lM/lD1/antnZX4ORnKpzcxw9Ue6FBCLpgcnyf//Z",
+      "source_files": [
+        "done/986997613_18158159176557636_4005442015692145291_n.jpg"
+      ],
+      "image_hashes": [
+        "c044087e2bb826bebe3536470770f98bea817ce3a4342c8972aee9d2a2317279"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2027-01-01"
     }
   ]
 }
