@@ -17593,6 +17593,76 @@
       ],
       "rung": "haiku-low",
       "added": "2026-12-31"
+    },
+    {
+      "id": "d03cdd959269",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The Future of Education",
+      "category": "Talks",
+      "collective": false,
+      "organiser": "IC Centre for Governance",
+      "description": "The first lecture in the 23rd Lecture Series 'Imagining the Future', by Prof. Dinesh Singh, Former Vice-Chancellor, University of Delhi, on the future of education.",
+      "details": null,
+      "date": "2027-01-04",
+      "end_date": null,
+      "start_time": "17:00",
+      "end_time": null,
+      "venue": "India International Centre, Annexe Lecture Room II",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/713293405807.jpg",
+      "thumb": "thumbs/713293405807.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABQDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAEEBv/EACQQAAEDAgUFAQAAAAAAAAAAAAEAAjEDEQQhIkGxEjNicXLB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwIE/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAExAjL/2gAMAwEAAhEDEQA/AOrp6aTCDmWiYhUPcZ6QN5Vp50GCNI4RjC03vyjULdMmNFqrR47+yiY7vN+f0ojZpxyj/9k=",
+      "source_files": [
+        "done/IMG-20261231-WA0007.jpg"
+      ],
+      "image_hashes": [
+        "713293405807a24f185276193f6c8458e53f372ffeed40ba4c9dd621aa99e566"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "23916928ba14",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The Human Moment",
+      "category": "Art",
+      "collective": false,
+      "organiser": "India International Centre",
+      "description": "A photography exhibition by Dipankar Mukherjee of Calgary, Canada, with a formal opening, an inauguration by Githa Hariharan and an artist talk.",
+      "details": null,
+      "date": "2027-01-05",
+      "end_date": "2027-01-15",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Art Gallery Annexe, India International Centre Annexe, 11 Max Mueller Marg, Lodhi Estate, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Exhibition runs 6-15 January 2027, 11:00 AM to 7:00 PM. Artist talk on 6 January 2027 at 5:00 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/4e7d5b1e679a.jpg",
+      "thumb": "thumbs/4e7d5b1e679a.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAIDBQb/xAAkEAABBAIBAgcAAAAAAAAAAAABAAIDEQQFMRIiFCEjQUJRcf/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDptpK7GwZshgLnRtsNugVnYGxfk5cMLzH3tLvTe6xX6tPYxeJwpoQQHObQJ4WJp9NLh7NuQ+aJzGhwpt2bQXSDyCIDfCJCLx2mgbP0FVGD1fIhWSchQHugruEQcIkP/9k=",
+      "source_files": [
+        "done/IMG-20261231-WA0008.jpg"
+      ],
+      "image_hashes": [
+        "4e7d5b1e679ae669609a613dd8c1db19e48544fb20dfdf583640b5d236c60cf1"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2026-12-31"
     }
   ]
 }
