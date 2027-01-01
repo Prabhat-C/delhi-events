@@ -17806,6 +17806,76 @@
       ],
       "rung": "haiku-low",
       "added": "2027-01-01"
+    },
+    {
+      "id": "d09a8e2df7ef",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Extension Lecture & Short Story Readings",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Urdu Academy, Delhi",
+      "description": "An extension lecture and short story readings on the journey of the Urdu short story, with Dr. Naeema Jafri Pasha presiding, Dr. Zaki Tariq as speaker, and readings by invited creative writers.",
+      "details": null,
+      "date": "2027-01-08",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Qamar Rais Silver Jubilee Auditorium, Urdu Academy, CPO Building, Kashmere Gate, Delhi-110006",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/5c46402508a6.jpg",
+      "thumb": "thumbs/5c46402508a6.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAAAAIDAQQG/8QAJBAAAgEEAQIHAAAAAAAAAAAAAAECAxEhMRITQSIyUWFxscH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgT/xAAYEQADAQEAAAAAAAAAAAAAAAAAARECMf/aAAwDAQACEQMRAD8A6ajCVC/UcZSndu3b0t7E1UxJNtcntNXRbOClv6KqdNSb5LWNAlBtLoppeZy+QLpY/ANAivHe/Y1nUknjABOuFYMxqzeWwAZG3Sz/2Q==",
+      "source_files": [
+        "done/Screenshot 2027-01-02 at 3.17.18 AM.png"
+      ],
+      "image_hashes": [
+        "5c46402508a63462fa1f015f599267da568dbd89afbe4766cf8d61515079f0f3"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "abb77c4f800a",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "सुनता है कोई",
+      "category": "Theatre",
+      "collective": false,
+      "organiser": "Shri Ram Centre for Performing Arts",
+      "description": "A play written by Harisuman Bisht, presented by students of a two-month weekly acting course and directed by Daksha Sharma, about red tape and bureaucracy.",
+      "details": null,
+      "date": "2027-01-06",
+      "end_date": null,
+      "start_time": "16:00",
+      "end_time": null,
+      "venue": "Shri Ram Centre Auditorium (श्री राम सेंटर ऑडिटोरियम), Safdar Hashmi Marg, Todarmal Road Area, Mandi House, New Delhi-110001",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Two shows on the day: 4:00 PM and 7:00 PM. Entry by invitation only.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/7149e13c51ec.jpg",
+      "thumb": "thumbs/7149e13c51ec.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAcABQDASIAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAAMEAgUG/8QAIRAAAgMAAgEFAQAAAAAAAAAAAQIAAxEhMQQSEyJRYUH/xAAWAQEBAQAAAAAAAAAAAAAAAAABAgD/xAAYEQEBAAMAAAAAAAAAAAAAAAAAEQEhQf/aAAwDAQACEQMRAD8A532g9KgvVuA9gGN8WoU+56vS3AAI5ET41D2VfEJh3sjZVWAAFBOAfIdaOIVoksrAbgd8wjXQq5XSM/DCVRMsfCQB1ZwM6lFhUG1NwIeP7s1S2suYevuMsufQeN+5KtcVG4DhmYH8MJAzFjrHTCMFf//Z",
+      "source_files": [
+        "done/Screenshot 2027-01-02 at 3.17.41 AM.png"
+      ],
+      "image_hashes": [
+        "7149e13c51ec6926fad878867cd2ecfe117c3eba39ca4be7e105a34145f596a6"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2027-01-02"
     }
   ]
 }
