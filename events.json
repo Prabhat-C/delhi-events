@@ -17773,41 +17773,6 @@
       "added": "2027-01-01"
     },
     {
-      "id": "1c2a45ee957e",
-      "status": "published",
-      "grouping_uncertain": false,
-      "title": "IIC Double Bill: Hindustani Vocal Recital by Varun Mishra",
-      "category": "Music",
-      "collective": false,
-      "organiser": "India International Centre",
-      "description": "A Hindustani vocal recital by Varun Mishra, a disciple of Guru Pandit Vidyadhar Mishra, accompanied by Amritesh Shandilya on tabla and Ravi Pal on harmonium.",
-      "details": null,
-      "date": "2027-01-07",
-      "end_date": null,
-      "start_time": "18:30",
-      "end_time": null,
-      "venue": "C.D. Deshmukh Auditorium, India International Centre",
-      "registration_link": null,
-      "confidence": "high",
-      "notes": "",
-      "recurrence": null,
-      "recurring": false,
-      "poster": "posters/7bc202a31038.jpg",
-      "thumb": "thumbs/7bc202a31038.jpg",
-      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQCAwUG/8QAJxAAAQQBAwIGAwAAAAAAAAAAAQACAxESBCExE1EUIjRBYXGBscH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAgD/xAAbEQACAgMBAAAAAAAAAAAAAAAAAREhAgNhEv/aAAwDAQACEQMRAD8A57TRGgctiOyZfGXViG8e239SkTgGCqv5aE9ooGzvd1XCNoF3SR1Y2OVQUmMtNEITAY2t3UhWG0Ux6aLwwk6gzxvG97TTXOZEDkAMdgHUQODazo+VHX+u/I/QUuUZwaWxYwseX23fy8HshXR8H7Qk8dJWzh//2Q==",
-      "source_files": [
-        "done/981860789_1232248399755914_2564585760975294681_n.jpg"
-      ],
-      "image_hashes": [
-        "7bc202a31038c9697c4e3125667c8cf2a9da690b306ec9d644caf624fb69e082"
-      ],
-      "source_labels": [
-        "poster"
-      ],
-      "rung": "haiku-low",
-      "added": "2027-01-01"
-    },
-    {
       "id": "d09a8e2df7ef",
       "status": "published",
       "grouping_uncertain": false,
@@ -17856,7 +17821,7 @@
       "end_date": null,
       "start_time": "16:00",
       "end_time": null,
-      "venue": "Shri Ram Centre Auditorium (श्री राम सेंटर ऑडिटोरियम), Safdar Hashmi Marg, Todarmal Road Area, Mandi House, New Delhi-110001",
+      "venue": "Shri Ram Centre Auditorium, Safdar Hashmi Marg, Todarmal Road Area, Mandi House, New Delhi-110001",
       "registration_link": null,
       "confidence": "high",
       "notes": "Two shows on the day: 4:00 PM and 7:00 PM. Entry by invitation only.",
