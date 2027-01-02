@@ -17841,6 +17841,190 @@
       ],
       "rung": "haiku-low",
       "added": "2027-01-02"
+    },
+    {
+      "id": "a1691ad97dca",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Agyeya's असाध्य वीणा",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Shoonya Theatre Group",
+      "description": "A two-day programme of poetry recitation and a lecture on Agyeya's Asadhya Veena, with a featured lecture by Dr. Rama Yadav.",
+      "details": null,
+      "date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Shoonya Theatre Group, Under the Tree Near Shri Ram Centre, Mandi House, New Delhi - 110001",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Contact: 9999172183.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6b6cc39359fd.jpg",
+      "thumb": "thumbs/6b6cc39359fd.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAAAAMBAgQF/8QAIxAAAgIBAwMFAAAAAAAAAAAAAQIAAwQREmEFIZETMUFRcf/EABcBAQEBAQAAAAAAAAAAAAAAAAEAAwT/xAAXEQEAAwAAAAAAAAAAAAAAAAAAARFB/9oADAMBAAIRAxEAPwD3AjVnXWsIDz7eZzV5F+TlNWFFVQ7hh3ZpTqeOcrF9IPs1YHgj6mcVBQu0uG/FM5Mb6s1CMxY7tTzEpELk1CVjEEAGaF2HyfJiIpdTqIiIJ//Z",
+      "source_files": [
+        "done/IMG-20270102-WA0004.jpg"
+      ],
+      "image_hashes": [
+        "6b6cc39359fdea7017e9719da04ebad73bfcf5e6a58d24bd39e5867dd7201ba7"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "d8461e20a512",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "DDA's Patang Utsav: International Kite Fest 2027",
+      "category": "Festivals",
+      "collective": false,
+      "organiser": "Delhi Development Authority (DDA)",
+      "description": "An international kite festival with regional folk dances, live music and Sufi performances.",
+      "details": null,
+      "date": "2027-01-15",
+      "end_date": "2027-01-17",
+      "start_time": null,
+      "end_time": null,
+      "venue": "Baansera, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free entry.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/392eb4f6acd3.jpg",
+      "thumb": "thumbs/392eb4f6acd3.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAWABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMEBQEC/8QAJRAAAgICAQIGAwAAAAAAAAAAAQIAAwQREiIxBRMhQVHBMnGB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIEA//EABwRAQEAAgIDAAAAAAAAAAAAAAEAAhEDBBRRYf/aAAwDAQACEQMRAD8A16kc8bQWTXrpl3sT1bW94K7Yb7Fk19SrjZuO6tj5ANScRx6+o/uS2eIY9Vim63mwJcLWG769yYry5OQjM8ZiIlU4orMFt9/Xq1Ejtz7LG51U28WG9IoIH9+YlB2X1ZeL9ueEZOC58tqLLLT2d9HUu3HCoosF9T3VN3Q/URJnE3UK71YDMldjil7VqLEqpb8R8RER47v/2Q==",
+      "source_files": [
+        "done/IMG-20270102-WA0005.jpg"
+      ],
+      "image_hashes": [
+        "392eb4f6acd38f002a586bd456c7d1c099fc8673c83a55149f80f461b9cbc244"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "bdf1e9cb253e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "नवरस प्रकाशन स्थापना दिवस एवं लोकार्पण समारोह",
+      "category": "Literature",
+      "collective": false,
+      "organiser": "Navras Prakashan",
+      "description": "A foundation day and book launch ceremony for three new Navras Prakashan titles, with an author-led critical discussion and poetry reading by Asad Zaidi, Ashok Tiwari, Savita Pathak, Ritu Dimri Nautiyal and others.",
+      "details": null,
+      "date": "2027-01-09",
+      "end_date": null,
+      "start_time": "16:30",
+      "end_time": null,
+      "venue": "Surjeet Bhawan, I.T.O., New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Refreshments at 4:00 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/ff4c85eab584.jpg",
+      "thumb": "thumbs/ff4c85eab584.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMGBAL/xAAoEAACAQQBAQcFAAAAAAAAAAABAwIABBESIRMFFDEyQVFhM3OBkdH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGhEAAwEBAQEAAAAAAAAAAAAAAAERAiEDMf/aAAwDAQACEQMRAD8A2316ez7srIjNkoFstF8Rj+ZfHhW9c2ORBkGomtkd4y6MvD91xd2dvc3YcSOoBqQQDkeoptsu0iuKlq4THUZj6e1S+fS7TuKrjUazt8fbP9opyZrK8KjrGPAGMUUUVJS2QY3u/UQIkMye8ROcg44Hya2/Tt24arYxAjq4D19zU+vzims8ho23t3RqsLPEUfZ17CCJC5bbQnuSAHg8cUVKUUoC8kj/2Q==",
+      "source_files": [
+        "done/IMG-20270102-WA0006.jpg",
+        "done/IMG-20270102-WA0009.jpg"
+      ],
+      "image_hashes": [
+        "ff4c85eab5846452b0f3168e9326c0585c6c6536aa96d37a9089f26960d123b9",
+        "e512e31e18b5a9941eb5e6c67e6c5a969ca2ca2df29dca27b406d857efd0e12f"
+      ],
+      "source_labels": [
+        "poster",
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2027-01-02",
+      "extra_posters": [
+        {
+          "poster": "posters/e512e31e18b5.jpg",
+          "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAZABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMCBAYF/8QAKhAAAgEDAgQEBwAAAAAAAAAAAQIDAAQRBSESEyIxFDJBYTNRgZGx0eH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQMC/8QAHBEAAgICAwAAAAAAAAAAAAAAAAERYQISE1FS/9oADAMBAAIRAxEAPwDrrIRdOiz23OJJKhSSNvlmmJcyyqwD25A3JKf2qq2tuNVa58SM4L4yuMkEYz396I4YRbXCc8DI4RllOQPUD3rOT8lFZeie4dAUNvjt8M/uil6e0cFoitOHJ6iXZQRn02opSxJdkFOnEjE1gepjgKm4PYfSlypamIiO4sIm4VHHy1O4O/3rKR+cUyTyGmU0s1kT6aDJzJ9PcFsp0r0rgbfmisZRRIcdn//Z"
+        }
+      ]
+    },
+    {
+      "id": "812cd150fd82",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "Taal Malang: Tribute to Ustad Alla Rakha Khansahab",
+      "category": "Music",
+      "collective": false,
+      "organiser": null,
+      "description": "A tabla solo tribute to Ustad Alla Rakha Khansahab performed by Shri Yashwant Vaishnav and Ustad Akram Khan.",
+      "details": null,
+      "date": "2027-02-04",
+      "end_date": null,
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "India International Centre, 40 Max Mueller Marg, Lodhi Estate, New Delhi 110003",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Free parking available.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/6a5b51fb26c9.jpg",
+      "thumb": "thumbs/6a5b51fb26c9.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAbABQDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAQCAwUG/8QAJhAAAQQBAwQBBQAAAAAAAAAAAQACAxEEBRIxExQhQVEiQmFxkf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAAf/EABgRAQEBAQEAAAAAAAAAAAAAAAABETFR/9oADAMBAAIRAxEAPwDld1xtbtA/PytjRsA5cM0kcjQ9tMAIvn2sYSlrQATaf0zUzgNfu3U4g0OCjeFOqs/Gkwcl0Mw+oCwRwR8oTGTq0eTL1HscTVefX6Qs2+NyFII4WwmV8jS4tI2cm/4o4XT7gGVwa0D2qgB0wa80os8tdaWDqeW2NmQ8REFn20UJwRR9vjnY2zHZNc+ShSf/2Q==",
+      "source_files": [
+        "done/IMG-20270102-WA0007.jpg"
+      ],
+      "image_hashes": [
+        "6a5b51fb26c9a0e0f22afee8cc877cd1c71ed89c8686568cee4f0c3ebea3679b"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "35a0e5544d1e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "The Tuesday Brief: Women in Conversation - A Year in Leadership: The Press Club Diaries",
+      "category": "Talks",
+      "collective": false,
+      "organiser": "Press Club of India",
+      "description": "A women in conversation session with journalist and author Sangeeta Barooah Pisharoty on her year in leadership.",
+      "details": null,
+      "date": "2027-01-05",
+      "end_date": null,
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Press Club of India, New Delhi",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "Tea at 6:00 PM.",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/c55441f95cab.jpg",
+      "thumb": "thumbs/c55441f95cab.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAaABQDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAAAAECAwQFBv/EACQQAAICAgEEAQUAAAAAAAAAAAECAxEAIRIEE1GRMQUiI8Hh/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABkRAAMBAQEAAAAAAAAAAAAAAAABEQISIf/aAAwDAQACEQMRAD8A5mMIVosFN3sfvJh0vJA6hih1yCXZ8YkcUJiDSOVJzT6NIJoOmhtZmCuOBb42SDVjZzTeuVRZXThjSR9qRkZWBB+GFH1hlj6q0cnXu0UnNKUBvNADDNM+qkPxkcfaKDkCTW9/3JY2WNrQMpoiw1a94kCgzICARfjHuq9sfaPWDVClObgZPx6WsMsUPAwyoI//2Q==",
+      "source_files": [
+        "done/IMG-20270102-WA0008.jpg"
+      ],
+      "image_hashes": [
+        "c55441f95cabb4263323d1de5fe4556f56fc27ce0703e2ca31e6fe2028e9bfc9"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2027-01-02"
     }
   ]
 }
