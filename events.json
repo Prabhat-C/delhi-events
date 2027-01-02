@@ -18025,6 +18025,41 @@
       ],
       "rung": "haiku-low",
       "added": "2027-01-02"
+    },
+    {
+      "id": "867fdc32f02e",
+      "status": "published",
+      "grouping_uncertain": false,
+      "title": "IHC Morning Ragas",
+      "category": "Music",
+      "collective": false,
+      "organiser": "India Habitat Centre & ITC Sangeet Research Academy",
+      "description": "A Hindustani vocal recital by Shatavisha Mukherjee, accompanied by Debjit Patitundi on tabla and Vinay Mishra on harmonium.",
+      "details": null,
+      "date": "2027-01-24",
+      "end_date": null,
+      "start_time": "10:30",
+      "end_time": null,
+      "venue": "Amphitheatre, India Habitat Centre",
+      "registration_link": null,
+      "confidence": "high",
+      "notes": "",
+      "recurrence": null,
+      "recurring": false,
+      "poster": "posters/32295a236c01.jpg",
+      "thumb": "thumbs/32295a236c01.jpg",
+      "poster_blur": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABQDASIAAhEBAxEB/8QAGgABAAIDAQAAAAAAAAAAAAAAAAEGAgMEBf/EACcQAAIBBAECBQUAAAAAAAAAAAECAwAEESESBRMxMjNB0VFSYXGi/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGBEBAQEBAQAAAAAAAAAAAAAAAQARAhL/2gAMAwEAAhEDEQA/APXm61023meN71FdCVYHnkHOxoV3P3uCtCEcNvcpGsVT7mygueoXSiRA7SPzLZ1v2/IFXLgqwoExpQMkDeqg6LRGmKJQuXALttt5wfoDSsY/Kdgb9jSp9E41fWQpI5VYwzEliI1yf3qt7X9zgDu/yPilKI2mO7uCvrHx+0fFKUownW//2Q==",
+      "source_files": [
+        "done/988577717_4750333091958236_3076451362804655964_n.png.jpg"
+      ],
+      "image_hashes": [
+        "32295a236c010ee969a67c8bfad47f947b339873675b0eb7727159581bfb3a36"
+      ],
+      "source_labels": [
+        "poster"
+      ],
+      "rung": "haiku-low",
+      "added": "2027-01-02"
     }
   ]
 }
